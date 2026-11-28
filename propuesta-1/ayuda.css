@@ -1,0 +1,76 @@
+/* Centro de ayuda, cancelaciones, pagos y contacto: heredan styles.css (y reserva.css para formularios) */
+
+.h-hero__lead { margin-top: var(--space-14); font-size: var(--fs-lead); color: var(--ink-2); max-width: 58ch; }
+
+.h-search { display: flex; gap: var(--space-8); margin-top: var(--space-28); max-width: 640px; padding: var(--space-6); background: var(--surface); border-radius: var(--radius-pill); box-shadow: var(--shadow-lg); }
+.h-search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 0 var(--space-20); font: inherit; font-size: var(--fs-body); color: var(--ink); outline: none; }
+.h-search:focus-within { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+
+.h-body { background: var(--morning); padding: var(--space-fluid-2xl) 0 var(--space-section-lg); }
+.h-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-fluid-lg); align-items: start; }
+
+.h-side { position: sticky; top: 100px; display: grid; gap: var(--space-4); background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-12); }
+.h-side a { display: flex; align-items: center; gap: var(--space-10); padding: var(--space-12) var(--space-14); border-radius: var(--radius-md); font-size: var(--fs-sm); font-weight: var(--fw-medium); color: var(--ink-2); transition: background-color var(--dur-xs) var(--ease), color var(--dur-xs) var(--ease); }
+.h-side a:hover { background: var(--morning); color: var(--ink); }
+.h-side a[aria-current="page"] { background: var(--ink); color: var(--surface); }
+.h-side .ic { width: 18px; height: 18px; }
+
+.h-main { display: grid; gap: var(--space-16); }
+.h-card { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-fluid-xs); display: grid; gap: var(--space-16); }
+.h-card h2 { font-size: var(--fs-h4); line-height: var(--lh-110); letter-spacing: var(--ls-snug); }
+.h-card > p, .h-card li { font-size: var(--fs-body); line-height: var(--lh-160); }
+.h-muted { color: var(--ink-2); }
+
+/* Temas del centro de ayuda */
+.h-topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-16); }
+.h-topics a { display: grid; gap: var(--space-8); align-content: start; padding: var(--space-24); background: var(--surface); border-radius: var(--radius-lg); transition: transform var(--dur-md) var(--ease), box-shadow var(--dur-md) var(--ease); }
+.h-topics a:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.h-topics .ic { width: 26px; height: 26px; }
+.h-topics strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-xl); line-height: var(--lh-115); }
+.h-topics span { font-size: var(--fs-sm); color: var(--ink-2); }
+
+/* Preguntas frecuentes */
+.h-card .faq:first-of-type { border-top: 0; }
+.h-empty { color: var(--ink-2); }
+.h-empty[hidden] { display: none; }
+
+/* Tabla de plazos */
+.h-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-12); }
+.h-tiers li { padding: var(--space-20); border-radius: var(--radius-lg); background: var(--morning); display: grid; gap: var(--space-6); }
+.h-tiers strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-num-sm); line-height: var(--lh-100); }
+.h-tiers span { font-size: var(--fs-xs); color: var(--ink-2); }
+.h-tiers b { font-size: var(--fs-sm); }
+
+/* Pasos numerados */
+
+/* Rasgos con icono */
+
+.h-pay { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.h-pay li { padding: var(--space-10) var(--space-16); border: var(--border); border-radius: var(--radius-pill); font-size: var(--fs-xs); font-weight: var(--fw-semibold); }
+
+/* Contacto */
+.h-channels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-16); }
+.h-channels li { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-24); display: grid; gap: var(--space-8); align-content: start; }
+.h-channels .ic { width: 24px; height: 24px; }
+.h-channels strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-lg); }
+.h-channels p { font-size: var(--fs-sm); color: var(--ink-2); }
+.h-channels a { font-weight: var(--fw-semibold); text-decoration: underline; text-underline-offset: 3px; }
+.h-ok { display: grid; gap: var(--space-10); justify-items: center; text-align: center; padding: var(--space-16) 0; outline: none; }
+.h-ok[hidden] { display: none; }
+.h-ok h3 { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-2xl); }
+.h-ok p { color: var(--ink-2); }
+
+.h-help { display: flex; justify-content: space-between; align-items: center; gap: var(--space-16); flex-wrap: wrap; background: var(--dusk); color: var(--surface); border-radius: var(--radius-lg); padding: var(--space-24) var(--space-28); }
+.h-help strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-xl); }
+.h-help p { color: color-mix(in srgb, var(--surface) 80%, transparent); font-size: var(--fs-sm); margin-top: var(--space-2); }
+.h-help .btn { background: var(--surface); color: var(--ink); }
+
+@media (max-width: 1080px) {
+  .h-grid { grid-template-columns: 1fr; }
+  .h-side { position: static; display: flex; overflow-x: auto; padding: var(--space-6); scrollbar-width: none; }
+  .h-side::-webkit-scrollbar { display: none; }
+  .h-side a { flex: none; }
+  .h-channels { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+}

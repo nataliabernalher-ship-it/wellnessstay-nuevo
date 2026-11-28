@@ -1,0 +1,50 @@
+/* Tarjeta regalo: solo lo propio. Cabecera, tarjetas, campos, resumen, pasos y FAQ vienen de styles.css */
+.t-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--space-fluid-3xl); align-items: center; }
+.t-hero__lead { margin: var(--space-20) 0 var(--space-28); font-size: var(--fs-lead); color: var(--ink-2); max-width: 48ch; }
+
+/* La tarjeta: color de la paleta + el círculo de la newsletter */
+.gift { position: relative; overflow: hidden; isolation: isolate; aspect-ratio: 1.6; border-radius: var(--radius-lg); padding: var(--space-fluid-xs); display: grid; align-content: space-between; background: var(--g, var(--dawn)); color: var(--ink); box-shadow: var(--shadow-lg); transition: background-color var(--dur-md) var(--ease); }
+.gift::before {
+  content: ""; position: absolute; z-index: var(--z-below); right: -90px; top: -120px; width: 300px; height: 300px; border-radius: var(--radius-full);
+  background: radial-gradient(circle, color-mix(in srgb, var(--surface) 40%, transparent), color-mix(in srgb, var(--surface) 0%, transparent) 70%);
+  box-shadow: 0 0 0 40px color-mix(in srgb, var(--surface) 10%, transparent), 0 0 0 80px color-mix(in srgb, var(--surface) 6%, transparent);
+}
+.gift--dawn { --g: var(--dawn); }
+.gift--morning { --g: var(--morning); }
+.gift--afternoon { --g: var(--afternoon); }
+.gift__brand { font-family: var(--display); font-size: var(--fs-lg); }
+.gift__amount { font-family: var(--display); font-size: var(--fs-num-fluid); line-height: var(--lh-100); }
+.gift__to { font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
+.t-hero .gift { max-width: 460px; justify-self: end; width: 100%; transform: rotate(-3deg); }
+
+/* Opciones de importe y diseño */
+[data-amounts] { display: flex; flex-wrap: wrap; gap: var(--space-10); }
+.t-opt { cursor: pointer; }
+.t-opt input, .t-designs input { position: absolute; opacity: 0; pointer-events: none; }
+.t-opt span { display: inline-flex; align-items: center; height: 44px; padding: 0 var(--space-20); border-radius: var(--radius-pill); border: var(--border); background: var(--surface); font-size: var(--fs-sm); font-weight: var(--fw-semibold); transition: background-color var(--dur-xs) var(--ease), color var(--dur-xs) var(--ease), border-color var(--dur-xs) var(--ease); }
+.t-opt:hover span { border-color: var(--ink); }
+.t-opt input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.t-opt input:focus-visible + span, .t-designs input:focus-visible + .gift { outline: var(--focus-ring); outline-offset: var(--focus-offset-lg); }
+
+.t-designs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-12); }
+.t-designs label { display: grid; gap: var(--space-8); justify-items: center; cursor: pointer; font-size: var(--fs-xs); }
+.t-designs b { font-weight: var(--fw-medium); }
+.gift--mini { width: 100%; padding: 0; box-shadow: none; border-radius: var(--radius-md); outline: var(--focus-w) solid transparent; outline-offset: var(--focus-offset-lg); }
+.gift--mini::before { width: 120px; height: 120px; right: -40px; top: -50px; box-shadow: 0 0 0 16px color-mix(in srgb, var(--surface) 10%, transparent), 0 0 0 32px color-mix(in srgb, var(--surface) 6%, transparent); }
+.t-designs input:checked + .gift { outline-color: var(--ink); }
+
+.sum .gift { width: 100%; max-width: 420px; }
+.t-msg { font-family: var(--display); font-size: var(--fs-lead); line-height: var(--lh-135); color: var(--ink-2); }
+.t-done { max-width: 620px; margin: 0 auto; text-align: center; justify-items: center; }
+.t-done p { color: var(--ink-2); max-width: 46ch; }
+.t-done strong { color: var(--ink); }
+.done__actions { display: flex; flex-wrap: wrap; gap: var(--space-10); justify-content: center; }
+
+.t-how { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-fluid-3xl); align-items: start; }
+.t-how h2 { font-size: var(--fs-h3); line-height: var(--lh-106); margin-bottom: var(--space-20); }
+.t-how .h-steps { font-size: var(--fs-body); line-height: var(--lh-155); }
+
+@media (max-width: 760px) {
+  .t-hero, .t-how { grid-template-columns: 1fr; }
+  .t-hero .gift { justify-self: start; transform: none; }
+}

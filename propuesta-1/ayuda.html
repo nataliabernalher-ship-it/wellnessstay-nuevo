@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WellnessStay · Centro de ayuda</title>
+<meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="ayuda.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.5 6.5 0 0 0 11 11Z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5s6.5 7.2 6.5 12a6.5 6.5 0 0 1-13 0c0-4.8 6.5-12 6.5-12Z"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2 20 7-12 4 6.5 2.5-3.5L22 20Z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect width="19" height="19" x="2.5" y="2.5" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M17 2.5h-3a5 5 0 0 0-5 5v3H6v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3Z"/></symbol>
+    <symbol id="i-pinterest" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M11.2 9.6 8.8 21"/><path d="M9.7 15.4c.7.6 1.6.9 2.6.9 2.6 0 4.2-2.2 4.2-4.8 0-2.4-2-4.3-4.6-4.3-3 0-4.9 2.1-4.9 4.6 0 1 .4 2 1 2.5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav" data-nav>
+  <div class="wrap nav__inner">
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="resultados.html?tipo=Yoga">Yoga</a>
+      <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
+      <a href="resultados.html?tipo=Detox">Detox</a>
+      <a href="resultados.html?tipo=Naturaleza">Naturaleza</a>
+      <a href="resultados.html?tipo=Spa">Spa</a>
+      <a href="resultados.html?tipo=Healthy%20Ageing">Healthy Ageing</a>
+      <a href="blog.html">Inspiración</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="icon-btn" href="#" aria-label="Retiros guardados"><svg class="ic"><use href="#i-heart"/></svg></a>
+      <a class="btn btn--ghost nav__login" href="#"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>
+      <button class="icon-btn nav__menu" type="button" aria-label="Abrir menú"><svg class="ic"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero h-hero" aria-labelledby="h-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Centro de ayuda</span></nav>
+      <h1 id="h-title">¿En qué podemos ayudarte?</h1>
+      <p class="h-hero__lead">Respuestas sobre reservas, pagos, cancelaciones y qué esperar de tu retiro.</p>
+      <form class="h-search" role="search" data-h-search>
+        <label class="sr-only" for="h-q">Buscar en la ayuda</label>
+        <input id="h-q" type="search" placeholder="Busca una pregunta, por ejemplo «cambiar fechas»" autocomplete="off">
+        <button class="btn btn--primary" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="h-body">
+    <div class="wrap h-grid">
+        <nav class="h-side" aria-label="Ayuda">
+          <a href="ayuda.html" data-k="ayuda" aria-current="page"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
+          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
+          <a href="pagos.html" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
+          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
+        </nav>
+      <div class="h-main">
+        <div class="h-topics">
+          <a href="cancelaciones.html"><svg class="ic"><use href="#i-cal"/></svg><strong>Cancelar o cambiar fechas</strong><span>Plazos, reembolsos y cómo hacerlo paso a paso.</span></a>
+          <a href="pagos.html"><svg class="ic"><use href="#i-lock"/></svg><strong>Pagos seguros</strong><span>Métodos de pago, señal del 30 % y facturas.</span></a>
+          <a href="resultados.html"><svg class="ic"><use href="#i-sun"/></svg><strong>Elegir un retiro</strong><span>Tipos, niveles y qué incluye cada retiro.</span></a>
+          <a href="contacto.html"><svg class="ic"><use href="#i-users"/></svg><strong>Hablar con nosotros</strong><span>Correo, chat y teléfono, todos los días.</span></a>
+        </div>
+
+        <section class="h-card" aria-labelledby="faq-title" data-faqs>
+          <h2 id="faq-title">Preguntas frecuentes</h2>
+          <div>
+            <details class="faq"><summary>¿Cómo sé que mi reserva está confirmada?</summary><p>Al pagar verás la página de confirmación con tu código de reserva y recibirás un correo con todos los detalles. El organizador te escribirá en menos de 48 horas.</p></details>
+            <details class="faq"><summary>¿Puedo cambiar las fechas de mi retiro?</summary><p>Sí, si hay plazas en otra fecha del mismo retiro. Escríbenos con tu código de reserva y lo gestionamos sin coste hasta 30 días antes del inicio.</p></details>
+            <details class="faq"><summary>¿Qué pasa si el organizador cancela?</summary><p>Te devolvemos el 100 % de lo pagado en un máximo de 5 días hábiles, o te ayudamos a encontrar un retiro parecido si lo prefieres.</p></details>
+            <details class="faq"><summary>¿Necesito experiencia previa?</summary><p>La mayoría de los retiros son para todos los niveles. En cada ficha indicamos el nivel recomendado y si hay alternativas más suaves.</p></details>
+            <details class="faq"><summary>¿Los vuelos están incluidos?</summary><p>No. Los retiros incluyen alojamiento, comidas y actividades. Algunos organizadores ofrecen traslados desde el aeropuerto con coste adicional.</p></details>
+            <details class="faq"><summary>¿Puedo ir solo o sola?</summary><p>Claro. Más de la mitad de las personas que reservan viajan solas. Puedes elegir habitación compartida o individual.</p></details>
+            <details class="faq"><summary>¿Cómo pido una factura?</summary><p>La factura se envía automáticamente al correo de la reserva. Si necesitas datos de empresa, escríbenos y la emitimos de nuevo.</p></details>
+            <details class="faq"><summary>¿Se adaptan a dietas o alergias?</summary><p>Indícalo al reservar en el campo «Alergias o dieta». El organizador lo confirmará contigo antes del retiro.</p></details>
+          </div>
+          <p class="h-empty" data-h-empty hidden>No hay preguntas que coincidan. Prueba con otras palabras o <a href="contacto.html"><u>escríbenos</u></a>.</p>
+        </section>
+          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
+        <div class="footer__social">
+          <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+          <a class="icon-btn icon-btn--line" href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+          <a class="icon-btn icon-btn--line" href="#" aria-label="YouTube"><svg class="ic"><use href="#i-yt"/></svg></a>
+          <a class="icon-btn icon-btn--line" href="#" aria-label="Pinterest"><svg class="ic"><use href="#i-pinterest"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Explorar">
+        <h3>Explorar</h3>
+        <a href="resultados.html?tipo=Yoga">Yoga</a><a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a><a href="resultados.html?tipo=Detox">Detox</a><a href="resultados.html?tipo=Naturaleza">Retiros de naturaleza</a><a href="resultados.html?tipo=Spa">Spa</a><a href="resultados.html?tipo=Healthy%20Ageing">Healthy Ageing</a>
+      </nav>
+      <nav class="footer__col" aria-label="WellnessStay">
+        <h3>WellnessStay</h3>
+        <a href="quienes.html">Quiénes somos</a><a href="publica.html">Publica tu retiro</a><a href="tarjeta.html">Tarjeta regalo</a><a href="blog.html">Blog</a>
+      </nav>
+      <nav class="footer__col" aria-label="Ayuda">
+        <h3>Ayuda</h3>
+        <a href="ayuda.html">Centro de ayuda</a><a href="cancelaciones.html">Cancelaciones</a><a href="pagos.html">Pagos seguros</a><a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 WellnessStay · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></p>
+      <p class="footer__note">Retiros, precios, reservas y valoraciones de ejemplo.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="ayuda.js"></script></body></html>

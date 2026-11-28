@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WellnessStay · Retiros de bienestar</title>
+<meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y mindfulness.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect width="19" height="19" x="2.5" y="2.5" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M17 2.5h-3a5 5 0 0 0-5 5v3H6v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav" data-nav>
+  <div class="wrap nav__inner">
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="40"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#recomendados">Retiros</a>
+      <a href="#tipos">Tipos</a>
+      <a href="#mas-vendidos">Más vendidos</a>
+      <a href="#">Organizadores</a>
+      <a href="#">Inspiración</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__locale" type="button" aria-label="Idioma y moneda: español, euros"><svg class="ic"><use href="#i-globe"/></svg>ES · EUR</button>
+      <a class="icon-btn" href="#" aria-label="Retiros guardados"><svg class="ic"><use href="#i-heart"/></svg></a>
+      <a class="btn btn--ghost nav__login" href="#"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>
+      <button class="icon-btn nav__menu" type="button" aria-label="Abrir menú"><svg class="ic"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__top">
+      <h1 id="hero-title">Encuentra el retiro que te devuelve <span class="hero__accent">a ti</span></h1>
+      <div class="hero__aside">
+        <p>Retiros de bienestar seleccionados en España, Latinoamérica y el resto del mundo. Compara programas, elige fechas y reserva en minutos.</p>
+        <a class="link-arrow" href="#">Cómo funciona<svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="wrap hero__stage">
+      <figure class="hero__media">
+        <img src="../assets/hero-image.jpg.png" alt="Esterillas de yoga sobre una terraza de madera frente al mar turquesa" fetchpriority="high">
+      </figure>
+
+      <form class="search" role="search" aria-label="Buscar retiros" data-search>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-pin"/></svg>Destino</span>
+          <input type="text" name="destino" placeholder="¿Adónde quieres ir?" autocomplete="off">
+        </label>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-cal"/></svg>Fechas</span>
+          <select name="fechas">
+            <option>Cualquier fecha</option>
+            <option>Este mes</option>
+            <option>Próximo mes</option>
+            <option>Próximos 3 meses</option>
+          </select>
+        </label>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-leaf"/></svg>Tipo de retiro</span>
+          <select name="tipo">
+            <option>Todos los tipos</option>
+            <option>Yoga</option>
+            <option>Meditación</option>
+            <option>Detox</option>
+            <option>Retiros de naturaleza</option>
+            <option>Spa</option>
+            <option>Mindfulness</option>
+          </select>
+        </label>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-users"/></svg>Personas</span>
+          <select name="personas">
+            <option>1 persona</option>
+            <option selected>2 personas</option>
+            <option>3 personas</option>
+            <option>4 o más</option>
+          </select>
+        </label>
+        <button class="btn btn--primary search__submit" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar retiros</button>
+      </form>
+    </div>
+
+    <div class="wrap hero__chips">
+      <span class="hero__chips-label">Lo más buscado</span>
+      <a class="chip" href="#">Yoga en la playa</a>
+      <a class="chip" href="#">Detox de fin de semana</a>
+      <a class="chip" href="#">Meditación en silencio</a>
+      <a class="chip" href="#">Spa en pareja</a>
+      <a class="chip" href="#">Montaña y senderismo</a>
+    </div>
+  </section>
+
+  <section class="section" id="recomendados" aria-labelledby="rec-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 id="rec-title">Recomendados para ti</h2>
+          <p>Elegidos por nuestro equipo por su programa, su entorno y las opiniones de quienes ya fueron.</p>
+        </div>
+        <div class="section__tools">
+          <button class="icon-btn icon-btn--line" type="button" aria-label="Anteriores" data-scroll="-1"><svg class="ic"><use href="#i-arrow-l"/></svg></button>
+          <button class="icon-btn icon-btn--line" type="button" aria-label="Siguientes" data-scroll="1"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          <a class="link-arrow" href="#">Ver todos<svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <ul class="rail" data-rail>
+        <li class="card">
+          <a class="card__link" href="#">
+            <div class="card__media">
+              <img src="../assets/card-4.png" alt="Terraza con esterillas de yoga al amanecer frente al mar" loading="lazy">
+              <span class="tag">Yoga</span>
+            </div>
+            <div class="card__body">
+              <p class="card__place"><svg class="ic"><use href="#i-pin"/></svg>Ibiza, España</p>
+              <h3>Amanecer en el Mediterráneo</h3>
+              <p class="card__meta"><svg class="ic"><use href="#i-clock"/></svg>5 días · 12–17 may</p>
+              <div class="card__foot">
+                <span class="rating"><svg class="ic ic--fill"><use href="#i-star"/></svg>4,9 <span>(128)</span></span>
+                <span class="price">desde <strong>890 €</strong></span>
+              </div>
+            </div>
+          </a>
+          <button class="fav" type="button" aria-label="Guardar Amanecer en el Mediterráneo" aria-pressed="false"><svg class="ic"><use href="#i-heart"/></svg></button>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#">
+            <div class="card__media">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=900&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza de madera al atardecer" loading="lazy">
+              <span class="tag">Meditación</span>
+            </div>
+            <div class="card__body">
+              <p class="card__place"><svg class="ic"><use href="#i-pin"/></svg>Valle Sagrado, Perú</p>
+              <h3>Silencio en el Valle Sagrado</h3>
+              <p class="card__meta"><svg class="ic"><use href="#i-clock"/></svg>7 días · 2–9 jun</p>
+              <div class="card__foot">
+                <span class="rating"><svg class="ic ic--fill"><use href="#i-star"/></svg>4,8 <span>(86)</span></span>
+                <span class="price">desde <strong>1.240 €</strong></span>
+              </div>
+            </div>
+          </a>
+          <button class="fav" type="button" aria-label="Guardar Silencio en el Valle Sagrado" aria-pressed="false"><svg class="ic"><use href="#i-heart"/></svg></button>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#">
+            <div class="card__media">
+              <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=900&q=75&auto=format&fit=crop" alt="Puente de madera entre la selva tropical" loading="lazy">
+              <span class="tag">Naturaleza</span>
+            </div>
+            <div class="card__body">
+              <p class="card__place"><svg class="ic"><use href="#i-pin"/></svg>Nosara, Costa Rica</p>
+              <h3>Bosque que respira</h3>
+              <p class="card__meta"><svg class="ic"><use href="#i-clock"/></svg>6 días · 20–26 jun</p>
+              <div class="card__foot">
+                <span class="rating"><svg class="ic ic--fill"><use href="#i-star"/></svg>4,9 <span>(64)</span></span>
+                <span class="price">desde <strong>1.090 €</strong></span>
+              </div>
+            </div>
+          </a>
+          <button class="fav" type="button" aria-label="Guardar Bosque que respira" aria-pressed="false"><svg class="ic"><use href="#i-heart"/></svg></button>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#">
+            <div class="card__media">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=75&auto=format&fit=crop" alt="Bol de verduras frescas y legumbres" loading="lazy">
+              <span class="tag">Detox</span>
+            </div>
+            <div class="card__body">
+              <p class="card__place"><svg class="ic"><use href="#i-pin"/></svg>Lanzarote, España</p>
+              <h3>Reset detox junto al volcán</h3>
+              <p class="card__meta"><svg class="ic"><use href="#i-clock"/></svg>4 días · 4–8 jul</p>
+              <div class="card__foot">
+                <span class="rating"><svg class="ic ic--fill"><use href="#i-star"/></svg>4,7 <span>(102)</span></span>
+                <span class="price">desde <strong>720 €</strong></span>
+              </div>
+            </div>
+          </a>
+          <button class="fav" type="button" aria-label="Guardar Reset detox junto al volcán" aria-pressed="false"><svg class="ic"><use href="#i-heart"/></svg></button>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#">
+            <div class="card__media">
+              <img src="../assets/card-1.jpg" alt="Superficie del mar en calma en tonos turquesa" loading="lazy">
+              <span class="tag">Mindfulness</span>
+            </div>
+            <div class="card__body">
+              <p class="card__place"><svg class="ic"><use href="#i-pin"/></svg>Bacalar, México</p>
+              <h3>La laguna de los siete colores</h3>
+              <p class="card__meta"><svg class="ic"><use href="#i-clock"/></svg>5 días · 15–20 jul</p>
+              <div class="card__foot">
+                <span class="rating"><svg class="ic ic--fill"><use href="#i-star"/></svg>4,8 <span>(57)</span></span>
+                <span class="price">desde <strong>960 €</strong></span>
+              </div>
+            </div>
+          </a>
+          <button class="fav" type="button" aria-label="Guardar La laguna de los siete colores" aria-pressed="false"><svg class="ic"><use href="#i-heart"/></svg></button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="mas-vendidos" aria-labelledby="best-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 id="best-title">Los más reservados</h2>
+          <p>Los retiros que más personas han reservado en los últimos 12 meses.</p>
+        </div>
+        <a class="link-arrow" href="#">Ver ranking completo<svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="best">
+        <a class="best__feature" href="#">
+          <img src="../assets/card-2.jpg" alt="Grupo practicando la postura del árbol en una playa" loading="lazy">
+          <div class="best__feature-body">
+            <span class="best__rank" aria-label="Puesto 1">1</span>
+            <div>
+              <p class="best__place">Tulum, México · Yoga · 7 días</p>
+              <h3>Yoga frente al mar Caribe</h3>
+              <p class="best__stats">412 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,9</p>
+            </div>
+            <span class="price price--light">desde <strong>1.350 €</strong></span>
+          </div>
+        </a>
+
+        <ol class="best__list" start="2">
+          <li>
+            <a class="row" href="#">
+              <span class="row__rank" aria-hidden="true">2</span>
+              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Termas y calma en Sierra Nevada</h3>
+                <p>Granada, España · Spa · 3 días</p>
+                <p class="row__stats">356 reservas</p>
+              </div>
+              <span class="price">desde <strong>480 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="#">
+              <span class="row__rank" aria-hidden="true">3</span>
+              <img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Mindfulness en la montaña</h3>
+                <p>Sierra de Gredos, España · Mindfulness · 4 días</p>
+                <p class="row__stats">298 reservas</p>
+              </div>
+              <span class="price">desde <strong>560 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="#">
+              <span class="row__rank" aria-hidden="true">4</span>
+              <img src="../assets/card-3.jpg" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>El jardín del silencio</h3>
+                <p>Ubud, Bali · Meditación · 8 días</p>
+                <p class="row__stats">241 reservas</p>
+              </div>
+              <span class="price">desde <strong>1.490 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="#">
+              <span class="row__rank" aria-hidden="true">5</span>
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Noches de estrellas en Atacama</h3>
+                <p>San Pedro de Atacama, Chile · Naturaleza · 5 días</p>
+                <p class="row__stats">207 reservas</p>
+              </div>
+              <span class="price">desde <strong>980 €</strong></span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tipos" aria-labelledby="types-title">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2 id="types-title">Elige tu forma de descansar</h2>
+          <p>Seis maneras de parar. Empieza por la que más te llama.</p>
+        </div>
+      </div>
+
+      <ul class="types">
+        <li class="types__item types__item--yoga">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=1000&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Yoga</strong><span>128 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li class="types__item types__item--med">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Meditación</strong><span>74 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li class="types__item types__item--detox">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Detox</strong><span>39 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li class="types__item types__item--nat">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Retiros de naturaleza</strong><span>96 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li class="types__item types__item--spa">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1000&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Spa</strong><span>52 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li class="types__item types__item--mind">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?w=1000&q=75&auto=format&fit=crop" alt="" loading="lazy">
+            <span class="types__label"><strong>Mindfulness</strong><span>61 retiros</span></span>
+            <svg class="ic types__go"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="news">
+        <div class="news__copy">
+          <h2 id="news-title">Una idea para desconectar, cada mes</h2>
+          <p>Retiros nuevos, plazas que se liberan y escapadas de fin de semana. Un correo al mes, sin ruido.</p>
+        </div>
+        <form class="news__form" novalidate data-news>
+          <label class="sr-only" for="news-email">Tu correo electrónico</label>
+          <div class="news__row">
+            <input id="news-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required aria-describedby="news-msg">
+            <button class="btn btn--light" type="submit">Apuntarme</button>
+          </div>
+          <p class="news__msg" id="news-msg" aria-live="polite">Puedes darte de baja cuando quieras. Lee nuestra <a href="#">política de privacidad</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="../assets/logo.svg" alt="WellnessStay" width="150" height="40">
+        <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
+        <div class="footer__social">
+          <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+          <a class="icon-btn icon-btn--line" href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+          <a class="icon-btn icon-btn--line" href="#" aria-label="YouTube"><svg class="ic"><use href="#i-yt"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Explorar">
+        <h3>Explorar</h3>
+        <a href="#">Yoga</a><a href="#">Meditación</a><a href="#">Detox</a><a href="#">Retiros de naturaleza</a><a href="#">Spa</a><a href="#">Mindfulness</a>
+      </nav>
+      <nav class="footer__col" aria-label="WellnessStay">
+        <h3>WellnessStay</h3>
+        <a href="#">Quiénes somos</a><a href="#">Publica tu retiro</a><a href="#">Tarjeta regalo</a><a href="#">Blog</a>
+      </nav>
+      <nav class="footer__col" aria-label="Ayuda">
+        <h3>Ayuda</h3>
+        <a href="#">Centro de ayuda</a><a href="#">Cancelaciones</a><a href="#">Pagos seguros</a><a href="#">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 WellnessStay · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></p>
+      <p class="footer__note">Retiros, precios, reservas y valoraciones de ejemplo.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
