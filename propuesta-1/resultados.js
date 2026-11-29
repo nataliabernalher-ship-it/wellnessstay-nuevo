@@ -90,6 +90,7 @@ function setTipo(v) {
   tipo = v;
   chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.type === v)));
   typeSelect.value = v;
+  window.markNav?.(v);
   render();
 }
 
