@@ -9,6 +9,7 @@
 .f-actions { display: flex; gap: var(--space-8); flex: none; }
 [data-save][aria-pressed="true"] .ic { fill: currentColor; }
 
+.f-hero { background: var(--morning); }
 .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 230px 230px; gap: var(--space-12); margin-top: var(--space-28); }
 .gallery figure { margin: 0; border-radius: var(--radius-md); overflow: hidden; background: var(--dawn); }
 .gallery__main { grid-row: span 2; }
