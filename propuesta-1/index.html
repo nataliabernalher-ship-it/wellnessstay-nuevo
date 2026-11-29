@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
@@ -67,7 +67,7 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero__top">
-      <h1 id="hero-title">Encuentra el retiro que te devuelve <span class="hero__accent">a ti</span></h1>
+      <h1 id="hero-title">Encuentra el retiro <em>que te devuelve <span class="hero__accent">a ti</span></em></h1>
       <div class="hero__aside">
         <p>Retiros de bienestar seleccionados en España, Latinoamérica y el resto del mundo. Compara programas, elige fechas y reserva en minutos.</p>
       </div>
@@ -105,21 +105,11 @@
             <option>Healthy Ageing</option>
           </select>
         </label>
-        <label class="search__field">
-          <span class="search__label"><svg class="ic"><use href="#i-users"/></svg>Personas</span>
-          <select name="personas">
-            <option>1 persona</option>
-            <option selected>2 personas</option>
-            <option>3 personas</option>
-            <option>4 o más</option>
-          </select>
-        </label>
         <button class="btn btn--primary search__submit" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar retiros</button>
       </form>
     </div>
 
     <div class="wrap hero__chips">
-      <span class="hero__chips-label">Lo más buscado</span>
       <a class="chip" href="resultados.html?tipo=Yoga"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>Yoga en la playa</a>
       <a class="chip" href="resultados.html?tipo=Detox"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Detox de fin de semana</a>
       <a class="chip" href="resultados.html?tipo=Meditaci%C3%B3n"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg>Meditación en silencio</a>
