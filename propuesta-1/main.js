@@ -74,17 +74,10 @@ news.querySelector("input").addEventListener("input", () => {
   msg.innerHTML = original;
 });
 
-// Vídeo del hero: pausa manual y respeta "reducir movimiento"
+// Vídeo del hero: respeta "reducir movimiento"
 const heroVideo = document.querySelector("[data-hero-video]");
-const heroPlay = document.querySelector("[data-hero-play]");
-if (heroVideo && heroPlay) {
-  const setState = (paused) => {
-    heroPlay.setAttribute("aria-pressed", String(paused));
-    heroPlay.setAttribute("aria-label", paused ? "Reproducir vídeo" : "Pausar vídeo");
-    heroPlay.firstElementChild.textContent = paused ? "▶" : "❚❚";
-  };
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { heroVideo.removeAttribute("autoplay"); heroVideo.pause(); setState(true); }
-  heroPlay.addEventListener("click", () => { heroVideo.paused ? heroVideo.play() : heroVideo.pause(); setState(heroVideo.paused); });
+if (heroVideo) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { heroVideo.removeAttribute("autoplay"); heroVideo.pause(); }
   // Alterna los vídeos de data-videos al terminar cada uno
   const clips = (heroVideo.dataset.videos || "").split(" ").filter(Boolean);
   let clip = 0;
