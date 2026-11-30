@@ -18,16 +18,49 @@
   --dusk: #2e4b57;
   --night: #0f2328;
 
-  --bg: var(--dawn);
+  /* Fondos (bg): cada uno nombra su uso, no su color */
+  --bg-page: var(--dawn);      /* fondo base del body */
+  --bg-warm: var(--dawn);      /* secciones cálidas: cabeceras de página, cita, precios */
+  --bg-cool: var(--morning);   /* secciones frías (azul clarito): listados, ayuda, reserva, hero de la home */
+  --bg-sun: var(--afternoon);  /* secciones doradas: newsletter, CTA */
+  --bg-plain: var(--noon);     /* secciones blancas: cuerpo de artículo y de retiro */
+  --bg-deep: var(--dusk);      /* bloques oscuros destacados */
+  --bg-footer: var(--night);   /* footer */
+  --bg-subtle: var(--morning); /* bloques dentro de una superficie y hovers suaves */
+  --bg-media: var(--dawn);     /* relleno mientras carga una imagen */
+  --bg-accent: var(--dawn);    /* círculos de número y marcas */
+  --bg-field: #fbeee7;         /* campos de formulario */
+  --bg-error: #fff3ef;         /* mensajes de error */
+
   --nav-bg: var(--surface);
   --surface: #ffffff;
   --ink: #1f2b2c;
   --ink-2: #4f5d5d;
   --line: color-mix(in srgb, var(--ink) 14%, transparent);
-  --field: #fbeee7;
   --error: #a3341a;
-  --error-bg: #fff3ef;
   --success: #1f5a44;
+
+  /* Botones: cada variante tiene fondo (bg), texto (fg), borde y su hover. Apuntan a tokens de arriba. */
+  --btn-primary-bg: var(--ink);             /* Reservar, Buscar retiros */
+  --btn-primary-fg: var(--surface);
+  --btn-primary-bg-hover: var(--night);
+  --btn-light-bg: var(--surface);           /* botón claro sobre fondos oscuros o de color */
+  --btn-light-fg: var(--ink);
+  --btn-light-bg-hover: var(--bg-subtle);
+  --btn-ghost-bg: transparent;              /* «Ver más», acciones secundarias */
+  --btn-ghost-fg: var(--ink);
+  --btn-ghost-border: var(--line);
+  --btn-ghost-border-hover: var(--ink);
+  --btn-soft-bg: var(--bg-subtle);          /* stepper + / − */
+  --btn-soft-fg: var(--ink);
+  --btn-soft-bg-hover: var(--ink);
+  --btn-soft-fg-hover: var(--surface);
+  --btn-icon-bg: transparent;               /* iconos de la navegación */
+  --btn-icon-fg: var(--ink);
+  --btn-icon-bg-hover: var(--bg-subtle);
+  --btn-icon-line-bg: var(--surface);       /* icono con borde: favorito, redes */
+  --btn-icon-line-border: var(--line);
+  --btn-icon-line-border-hover: var(--ink);
   /* Elevaciones: de menos a más separación del fondo */
   --shadow-sm: 0 6px 24px -12px color-mix(in srgb, var(--ink) 25%, transparent);   /* nav al hacer scroll */
   --shadow-md: 0 24px 40px -28px color-mix(in srgb, var(--ink) 45%, transparent);  /* hover de tarjetas pequeñas */

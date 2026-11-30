@@ -65,7 +65,7 @@ y los scripts `nav.js` primero, luego el de la página.
 **Reglas:**
 
 - **Siempre tokens.** Nada de hex, sombras, radios o tamaños de fuente sueltos; usa `var(--token)`. Si falta un valor, se añade a `tokens.css` y a Figma a la vez, con el mismo nombre.
-- **Paleta del día.** Cada sección toma el color de una hora: `--dawn`, `--morning`, `--noon`, `--afternoon`, `--dusk`, `--night`. El footer usa `--night`.
+- **Fondos por uso, no por color.** Las secciones usan `--bg-*` (`--bg-cool`, `--bg-warm`, `--bg-footer`…), que apuntan a la paleta del día (`--dawn` … `--night`). No uses las primitivas directamente para fondos.
 - **Variantes de página por clase en `<body>`.** La home usa `body.home` para sobrescribir fondos de sección (`.home #tipos { … }`). No dupliques componentes para cambiar un color.
 - **Breakpoints:** `max-width: 1080px` (tablet) y `max-width: 760px` (móvil). No añadas otros sin documentarlos aquí.
 - **Movimiento:** duraciones con `--dur-*` y curva con `--ease`. Todo lo animado debe respetar `prefers-reduced-motion: reduce`.
@@ -79,11 +79,13 @@ Grupos en [`tokens.css`](tokens.css):
 | Grupo | Prefijo | Ejemplo |
 | --- | --- | --- |
 | Paleta del día | `--dawn` … `--night` | `--morning` |
-| Color de interfaz | `--surface`, `--ink`, `--ink-2`, `--line`, `--field`, `--error`, `--success` | `--ink-2` |
+| Fondos | `--bg-page`, `--bg-warm`, `--bg-cool`, `--bg-sun`, `--bg-plain`, `--bg-deep`, `--bg-footer`, `--bg-subtle`, `--bg-media`, `--bg-accent`, `--bg-field`, `--bg-error` | `--bg-cool` |
+| Color de interfaz | `--surface`, `--ink`, `--ink-2`, `--line`, `--error`, `--success` | `--ink-2` |
 | Sombras | `--shadow-*` | `--shadow-lg` |
 | Radios | `--radius-*` | `--radius-pill` |
 | Espaciado | `--space-*`, `--space-fluid-*`, `--space-section-*` | `--space-section-md` |
 | Tipografía | `--fs-*`, `--lh-*`, `--ls-*`, `--fw-*`, `--display`, `--text` | `--fs-h2` |
+| Botones | `--btn-{primary,light,ghost,soft,icon,icon-line}-{bg,fg,border}` y su `-hover` | `--btn-primary-bg-hover` |
 | Bordes y foco | `--border*`, `--focus-*` | `--border-strong` |
 | Movimiento | `--ease`, `--dur-*` | `--dur-md` |
 | Capas | `--z-*` | `--z-nav` |

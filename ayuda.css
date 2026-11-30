@@ -6,12 +6,12 @@
 .h-search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 0 var(--space-20); font: inherit; font-size: var(--fs-body); color: var(--ink); outline: none; }
 .h-search:focus-within { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
 
-.h-body { background: var(--morning); padding: var(--space-fluid-2xl) 0 var(--space-section-lg); }
+.h-body { background: var(--bg-cool); padding: var(--space-fluid-2xl) 0 var(--space-section-lg); }
 .h-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-fluid-lg); align-items: start; }
 
 .h-side { position: sticky; top: 100px; display: grid; gap: var(--space-4); background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-12); }
 .h-side a { display: flex; align-items: center; gap: var(--space-10); padding: var(--space-12) var(--space-14); border-radius: var(--radius-md); font-size: var(--fs-sm); font-weight: var(--fw-medium); color: var(--ink-2); transition: background-color var(--dur-xs) var(--ease), color var(--dur-xs) var(--ease); }
-.h-side a:hover { background: var(--morning); color: var(--ink); }
+.h-side a:hover { background: var(--bg-subtle); color: var(--ink); }
 .h-side a[aria-current="page"] { background: var(--ink); color: var(--surface); }
 .h-side .ic { width: 18px; height: 18px; }
 
@@ -36,7 +36,7 @@
 
 /* Tabla de plazos */
 .h-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-12); }
-.h-tiers li { padding: var(--space-20); border-radius: var(--radius-lg); background: var(--morning); display: grid; gap: var(--space-6); }
+.h-tiers li { padding: var(--space-20); border-radius: var(--radius-lg); background: var(--bg-subtle); display: grid; gap: var(--space-6); }
 .h-tiers strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-num-sm); line-height: var(--lh-100); }
 .h-tiers span { font-size: var(--fs-xs); color: var(--ink-2); }
 .h-tiers b { font-size: var(--fs-sm); }
@@ -60,10 +60,10 @@
 .h-ok h3 { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-2xl); }
 .h-ok p { color: var(--ink-2); }
 
-.h-help { display: flex; justify-content: space-between; align-items: center; gap: var(--space-16); flex-wrap: wrap; background: var(--dusk); color: var(--surface); border-radius: var(--radius-lg); padding: var(--space-24) var(--space-28); }
+.h-help { display: flex; justify-content: space-between; align-items: center; gap: var(--space-16); flex-wrap: wrap; background: var(--bg-deep); color: var(--surface); border-radius: var(--radius-lg); padding: var(--space-24) var(--space-28); }
 .h-help strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-xl); }
 .h-help p { color: color-mix(in srgb, var(--surface) 80%, transparent); font-size: var(--fs-sm); margin-top: var(--space-2); }
-.h-help .btn { background: var(--surface); color: var(--ink); }
+.h-help .btn { background: var(--btn-light-bg); color: var(--btn-light-fg); }
 
 @media (max-width: 1080px) {
   .h-grid { grid-template-columns: 1fr; }
