@@ -1,4 +1,4 @@
-// Servidor estático mínimo para comparar las propuestas de home.
+// Servidor estático mínimo de WellnessStay (la raíz redirige a /propuesta-1/).
 // Uso: node server.js  →  http://localhost:4321/
 const http = require("http");
 const fs = require("fs");

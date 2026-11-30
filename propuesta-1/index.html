@@ -222,78 +222,71 @@
         <a class="btn btn--ghost" href="resultados.html">Ver ranking completo</a>
       </div>
 
-      <ol class="tide" data-tide>
-        <li class="tide__item is-open">
-          <a href="retiro.html" aria-label="Puesto 1: Yoga frente al mar Caribe, Tulum, México, desde 1.350 €">
-            <img src="../assets/card-2.jpg" alt="" loading="lazy">
-            <span class="tide__rank" aria-hidden="true">1</span>
-            <span class="tide__name">Yoga frente al mar Caribe</span>
-            <span class="tide__more">
-              <span class="tide__info">
-                <span>Tulum, México · Yoga · 7 días</span>
-                <span class="tide__stats">412 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,9</span>
-              </span>
-              <span class="price price--light">desde <strong>1.350 €</strong></span>
-            </span>
-          </a>
-        </li>
-        <li class="tide__item">
-          <a href="retiro.html" aria-label="Puesto 2: Termas y calma en Sierra Nevada, Granada, España, desde 480 €">
-            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy">
-            <span class="tide__rank" aria-hidden="true">2</span>
-            <span class="tide__name">Termas y calma en Sierra Nevada</span>
-            <span class="tide__more">
-              <span class="tide__info">
-                <span>Granada, España · Spa · 3 días</span>
-                <span class="tide__stats">356 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,8</span>
-              </span>
-              <span class="price price--light">desde <strong>480 €</strong></span>
-            </span>
-          </a>
-        </li>
-        <li class="tide__item">
-          <a href="retiro.html" aria-label="Puesto 3: Vitalidad en la montaña, Sierra de Gredos, España, desde 560 €">
-            <img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy">
-            <span class="tide__rank" aria-hidden="true">3</span>
-            <span class="tide__name">Vitalidad en la montaña</span>
-            <span class="tide__more">
-              <span class="tide__info">
-                <span>Sierra de Gredos, España · Healthy Ageing · 4 días</span>
-                <span class="tide__stats">298 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,9</span>
-              </span>
-              <span class="price price--light">desde <strong>560 €</strong></span>
-            </span>
-          </a>
-        </li>
-        <li class="tide__item">
-          <a href="retiro.html" aria-label="Puesto 4: El jardín del silencio, Ubud, Bali, desde 1.490 €">
-            <img src="../assets/card-3.jpg" alt="" loading="lazy">
-            <span class="tide__rank" aria-hidden="true">4</span>
-            <span class="tide__name">El jardín del silencio</span>
-            <span class="tide__more">
-              <span class="tide__info">
-                <span>Ubud, Bali · Meditación · 8 días</span>
-                <span class="tide__stats">241 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,7</span>
-              </span>
-              <span class="price price--light">desde <strong>1.490 €</strong></span>
-            </span>
-          </a>
-        </li>
-        <li class="tide__item">
-          <a href="retiro.html" aria-label="Puesto 5: Noches de estrellas en Atacama, San Pedro de Atacama, Chile, desde 980 €">
-            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy">
-            <span class="tide__rank" aria-hidden="true">5</span>
-            <span class="tide__name">Noches de estrellas en Atacama</span>
-            <span class="tide__more">
-              <span class="tide__info">
-                <span>San Pedro de Atacama, Chile · Naturaleza · 5 días</span>
-                <span class="tide__stats">207 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,8</span>
-              </span>
-              <span class="price price--light">desde <strong>980 €</strong></span>
-            </span>
-          </a>
-        </li>
-      </ol>
+      <div class="best">
+        <a class="best__feature" href="retiro.html">
+          <img src="../assets/card-2.jpg" alt="Grupo practicando la postura del árbol en una playa" loading="lazy">
+          <div class="best__feature-body">
+            <span class="best__rank" aria-label="Puesto 1">1</span>
+            <div>
+              <p class="best__place">Tulum, México · Yoga · 7 días</p>
+              <h3>Yoga frente al mar Caribe</h3>
+              <p class="best__stats">412 reservas · <svg class="ic ic--fill"><use href="#i-star"/></svg>4,9</p>
+            </div>
+            <span class="price price--light">desde <strong>1.350 €</strong></span>
+          </div>
+        </a>
+
+        <ol class="best__list" start="2">
+          <li>
+            <a class="row" href="retiro.html">
+              <span class="row__rank" aria-hidden="true">2</span>
+              <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Termas y calma en Sierra Nevada</h3>
+                <p>Granada, España · Spa · 3 días</p>
+                <p class="row__stats">356 reservas</p>
+              </div>
+              <span class="price">desde <strong>480 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="retiro.html">
+              <span class="row__rank" aria-hidden="true">3</span>
+              <img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Vitalidad en la montaña</h3>
+                <p>Sierra de Gredos, España · Healthy Ageing · 4 días</p>
+                <p class="row__stats">298 reservas</p>
+              </div>
+              <span class="price">desde <strong>560 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="retiro.html">
+              <span class="row__rank" aria-hidden="true">4</span>
+              <img src="../assets/card-3.jpg" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>El jardín del silencio</h3>
+                <p>Ubud, Bali · Meditación · 8 días</p>
+                <p class="row__stats">241 reservas</p>
+              </div>
+              <span class="price">desde <strong>1.490 €</strong></span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="retiro.html">
+              <span class="row__rank" aria-hidden="true">5</span>
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=300&q=70&auto=format&fit=crop" alt="" loading="lazy">
+              <div class="row__body">
+                <h3>Noches de estrellas en Atacama</h3>
+                <p>San Pedro de Atacama, Chile · Naturaleza · 5 días</p>
+                <p class="row__stats">207 reservas</p>
+              </div>
+              <span class="price">desde <strong>980 €</strong></span>
+            </a>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 
