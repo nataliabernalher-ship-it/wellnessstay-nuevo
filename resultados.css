@@ -5,7 +5,7 @@
 .search--inline { margin: var(--space-28) 0 0; width: 100%; }
 .type-chips { display: flex; flex-wrap: wrap; gap: var(--space-10); margin-top: var(--space-22); }
 
-.results { background: var(--morning); padding: var(--space-fluid-xl) 0 var(--space-section-lg); }
+.results { background: var(--bg-cool); padding: var(--space-fluid-xl) 0 var(--space-section-lg); }
 .results__grid { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: var(--space-40); align-items: start; }
 
 /* Filters */

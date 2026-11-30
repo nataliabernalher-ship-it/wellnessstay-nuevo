@@ -4,7 +4,7 @@
 .c-hero__lead { margin-top: var(--space-10); font-size: var(--fs-body); color: var(--ink-2); }
 .c-hero__lead strong { color: var(--ink); }
 .c-hero .done__mark { margin: 0; }
-.c-code { display: grid; gap: var(--space-4); justify-items: start; padding: var(--space-16) var(--space-20); background: var(--morning); border-radius: var(--radius-lg); }
+.c-code { display: grid; gap: var(--space-4); justify-items: start; padding: var(--space-16) var(--space-20); background: var(--bg-subtle); border-radius: var(--radius-lg); }
 .c-code span { font-size: var(--fs-2xs); color: var(--ink-2); }
 .c-code strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-2xl); letter-spacing: var(--ls-wide); }
 .c-code .btn { margin-top: var(--space-6); height: 36px; }

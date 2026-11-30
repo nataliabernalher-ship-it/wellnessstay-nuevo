@@ -1,0 +1,181 @@
+/* ==========================================================================
+   WellnessStay · Tokens de diseño
+   Fuente única de verdad para color, tipografía, espaciado, radios, bordes,
+   sombras, movimiento y capas. Los nombres coinciden con las variables de Figma.
+
+   Reglas:
+   - Ninguna hoja usa valores sueltos (hex, px de radio, sombras): siempre var(--token).
+   - Un token nuevo se añade aquí y en Figma a la vez.
+   - Este archivo se carga antes que styles.css en todas las páginas.
+   ========================================================================== */
+
+:root {
+  /* Paleta del día: cada sección toma el color de una hora */
+  --dawn: #f2c9b4;
+  --morning: #e2edef;
+  --noon: #ffffff;
+  --afternoon: #e8c98e;
+  --dusk: #2e4b57;
+  --night: #0f2328;
+
+  /* Fondos (bg): cada uno nombra su uso, no su color */
+  --bg-page: var(--dawn);      /* fondo base del body */
+  --bg-warm: var(--dawn);      /* secciones cálidas: cabeceras de página, cita, precios */
+  --bg-cool: var(--morning);   /* secciones frías (azul clarito): listados, ayuda, reserva, hero de la home */
+  --bg-sun: var(--afternoon);  /* secciones doradas: newsletter, CTA */
+  --bg-plain: var(--noon);     /* secciones blancas: cuerpo de artículo y de retiro */
+  --bg-deep: var(--dusk);      /* bloques oscuros destacados */
+  --bg-footer: var(--night);   /* footer */
+  --bg-subtle: var(--morning); /* bloques dentro de una superficie y hovers suaves */
+  --bg-media: var(--dawn);     /* relleno mientras carga una imagen */
+  --bg-accent: var(--dawn);    /* círculos de número y marcas */
+  --bg-field: #fbeee7;         /* campos de formulario */
+  --bg-error: #fff3ef;         /* mensajes de error */
+
+  --nav-bg: var(--surface);
+  --surface: #ffffff;
+  --ink: #1f2b2c;
+  --ink-2: #4f5d5d;
+  --line: color-mix(in srgb, var(--ink) 14%, transparent);
+  --error: #a3341a;
+  --success: #1f5a44;
+
+  /* Botones: cada variante tiene fondo (bg), texto (fg), borde y su hover. Apuntan a tokens de arriba. */
+  --btn-primary-bg: var(--ink);             /* Reservar, Buscar retiros */
+  --btn-primary-fg: var(--surface);
+  --btn-primary-bg-hover: var(--night);
+  --btn-light-bg: var(--surface);           /* botón claro sobre fondos oscuros o de color */
+  --btn-light-fg: var(--ink);
+  --btn-light-bg-hover: var(--bg-subtle);
+  --btn-ghost-bg: transparent;              /* «Ver más», acciones secundarias */
+  --btn-ghost-fg: var(--ink);
+  --btn-ghost-border: var(--line);
+  --btn-ghost-border-hover: var(--ink);
+  --btn-soft-bg: var(--bg-subtle);          /* stepper + / − */
+  --btn-soft-fg: var(--ink);
+  --btn-soft-bg-hover: var(--ink);
+  --btn-soft-fg-hover: var(--surface);
+  --btn-icon-bg: transparent;               /* iconos de la navegación */
+  --btn-icon-fg: var(--ink);
+  --btn-icon-bg-hover: var(--bg-subtle);
+  --btn-icon-line-bg: var(--surface);       /* icono con borde: favorito, redes */
+  --btn-icon-line-border: var(--line);
+  --btn-icon-line-border-hover: var(--ink);
+  /* Elevaciones: de menos a más separación del fondo */
+  --shadow-sm: 0 6px 24px -12px color-mix(in srgb, var(--ink) 25%, transparent);   /* nav al hacer scroll */
+  --shadow-md: 0 24px 40px -28px color-mix(in srgb, var(--ink) 45%, transparent);  /* hover de tarjetas pequeñas */
+  --shadow-lg: 0 30px 60px -36px color-mix(in srgb, var(--ink) 35%, transparent);  /* tarjetas flotantes y hover */
+  --shadow-xl: 0 30px 60px -32px color-mix(in srgb, var(--ink) 30%, transparent),
+               0 2px 6px color-mix(in srgb, var(--ink) 6%, transparent);           /* buscador sobre el hero */
+  --radius-xs: 6px;    /* detalles pequeños */
+  --radius-sm: 10px;
+  --radius-md: 16px;   /* campos, imágenes, opciones */
+  --radius-lg: 22px;   /* tarjetas y paneles */
+  --radius-xl: 28px;   /* imágenes grandes y bloques destacados */
+  --radius-pill: 999px; /* botones, chips, buscador */
+  --radius-full: 50%;  /* círculos */
+  --wrap: 1280px;
+  --gutter: clamp(16px, 4vw, 40px);
+
+  /* Espacios fijos: escala en px pares (margin, padding, gap) */
+  --space-2: 2px;  --space-4: 4px;  --space-6: 6px;  --space-8: 8px;  --space-10: 10px;
+  --space-12: 12px; --space-14: 14px; --space-16: 16px; --space-18: 18px; --space-20: 20px;
+  --space-22: 22px; --space-24: 24px; --space-26: 26px; --space-28: 28px; --space-32: 32px;
+  --space-36: 36px; --space-40: 40px; --space-44: 44px; --space-48: 48px; --space-52: 52px;
+  --space-56: 56px; --space-88: 88px;
+
+  /* Espacios fluidos: crecen con la pantalla (mínimo, preferido, máximo) */
+  --space-fluid-2xs: clamp(10px, 2vw, 26px);
+  --space-fluid-xs:  clamp(20px, 3vw, 32px);
+  --space-fluid-sm:  clamp(24px, 3.5vw, 40px);
+  --space-fluid-md:  clamp(24px, 4vw, 48px);
+  --space-fluid-lg:  clamp(24px, 4vw, 56px);
+  --space-fluid-xl:  clamp(32px, 5vw, 64px);
+  --space-fluid-2xl: clamp(28px, 5vw, 72px);
+  --space-fluid-3xl: clamp(28px, 5vw, 80px);
+
+  /* Ritmo vertical de secciones */
+  --space-section-sm: clamp(48px, 6vw, 80px);
+  --space-section-md: clamp(56px, 7vw, 96px);
+  --space-section-lg: clamp(72px, 9vw, 112px);
+  --space-section-xl: clamp(88px, 10vw, 136px);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+
+  /* Duraciones de animación */
+  --dur-xs: .2s;   /* hover, color, foco */
+  --dur-sm: .3s;
+  --dur-md: .4s;   /* tarjetas que suben, sombras */
+  --dur-lg: .6s;
+  --dur-xl: .8s;   /* zoom de imágenes, entradas */
+  --dur-2xl: 1.4s; /* revelado del hero */
+
+  /* Capas (z-index) */
+  --z-below: -1;    /* fondos decorativos (círculos) */
+  --z-raised: 1;    /* contenido sobre su imagen o fondo */
+  --z-over: 2;      /* por encima de lo anterior (buscador del hero) */
+  --z-nav: 50;      /* barra de navegación fija */
+  --z-overlay: 80;  /* paneles a pantalla completa (filtros en móvil) */
+  --z-top: 100;     /* enlace «saltar al contenido» */
+
+  /* Bordes */
+  --border-w: 1px;
+  --border-w-strong: 2px;
+  --border: var(--border-w) solid var(--line);          /* separadores, campos, tarjetas */
+  --border-strong: var(--border-w-strong) solid var(--ink); /* seleccionado, activo */
+
+  /* Foco (teclado) */
+  --focus-w: 2px;
+  --focus-color: var(--ink);
+  --focus-ring: var(--focus-w) solid var(--focus-color);
+  --focus-offset: 2px;
+  --focus-offset-lg: 3px;   /* tarjetas y elementos grandes */
+  --fs-display: clamp(44px, 5.6vw, 80px);
+  --fs-h1: clamp(36px, 4.4vw, 60px);
+  --fs-h2: clamp(34px, 3.8vw, 56px);
+  --fs-h2-sm: clamp(32px, 3.4vw, 48px);
+  --fs-h3: clamp(28px, 2.6vw, 40px);
+  --fs-h4: clamp(24px, 2.2vw, 30px);
+  --fs-2xl: 28px;
+  --fs-xl: 24px;
+  --fs-lg: 22px;
+  --fs-md: 20px;
+  --fs-lead: 18px;
+  --fs-body: 16px;
+  --fs-sm: 15px;
+  --fs-xs: 14px;
+  --fs-2xs: 13px;
+  --fs-3xs: 12px;
+  --fs-display-sm: clamp(40px, 11vw, 56px); /* H1 de la home en móvil */
+
+  /* Cifras decorativas: precios, pasos, ranking, importes */
+  --fs-num-sm: 34px;
+  --fs-num-md: 40px;
+  --fs-num-lg: 56px;
+  --fs-num-xl: 72px;
+  --fs-num-2xl: 96px;
+  --fs-num-fluid: clamp(44px, 5vw, 72px);
+  --lh-100: 1;
+  --lh-102: 1.02;
+  --lh-106: 1.06;
+  --lh-110: 1.1;
+  --lh-115: 1.15;
+  --lh-120: 1.2;
+  --lh-125: 1.25;
+  --lh-135: 1.35;
+  --lh-140: 1.4;
+  --lh-150: 1.5;
+  --lh-155: 1.55;
+  --lh-160: 1.6;
+  --lh-165: 1.65;
+  --lh-170: 1.7;
+  --ls-tight: -.015em;
+  --ls-snug: -.01em;
+  --ls-none: 0;
+  --ls-wide: .02em;
+  --ls-caps: .04em;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --display: "Gloock", Georgia, serif;
+  --text: "Figtree", system-ui, sans-serif;
+}
