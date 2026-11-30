@@ -1,0 +1,111 @@
+/* Login: pantalla dividida sin scroll — Huéspedes (amanecer) · Gestores (mañana, azul claro) */
+
+html, body.lg { height: 100%; overflow: hidden; }
+.lg { display: flex; flex-direction: column; background: var(--bg-warm); }
+
+.lg__top {
+  position: absolute; inset: 0 0 auto; z-index: var(--z-over);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: var(--space-24) var(--gutter);
+  pointer-events: none;
+}
+.lg__top a { pointer-events: auto; }
+.lg__back {
+  display: inline-flex; align-items: center; gap: var(--space-8);
+  height: 40px; padding: 0 var(--space-16); border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  color: var(--ink); font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  backdrop-filter: blur(8px);
+  transition: background var(--dur-xs) var(--ease);
+}
+.lg__back:hover { background: var(--surface); }
+
+.lg__split { flex: 1; display: grid; grid-template-columns: 1fr 1fr; min-height: 0; }
+
+.lg__side {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; place-items: center;
+  padding: var(--space-88) var(--gutter) var(--space-40);
+  color: var(--ink);
+}
+.lg__side--guest { background: radial-gradient(120% 90% at 20% 10%, var(--surface) 0%, var(--dawn) 55%, color-mix(in srgb, var(--dawn) 70%, var(--afternoon)) 100%); }
+.lg__side--host { background: radial-gradient(120% 90% at 80% 10%, var(--surface) 0%, var(--morning) 55%, color-mix(in srgb, var(--morning) 80%, var(--dusk)) 100%); }
+
+/* Gráfico de la marca: se usa como máscara para teñirlo con el color de cada lado */
+.lg__art {
+  position: absolute; z-index: var(--z-below);
+  width: min(78vh, 820px); aspect-ratio: 1;
+  -webkit-mask: url("assets/grafico-mascara.svg") center / contain no-repeat;
+          mask: url("assets/grafico-mascara.svg") center / contain no-repeat;
+  background: var(--surface); opacity: .6;
+}
+.lg__side--guest .lg__art { left: -22%; bottom: -24%; }
+.lg__side--host .lg__art { right: -22%; top: -20%; }
+
+.lg__card {
+  width: min(100%, 420px);
+  display: grid; gap: var(--space-14);
+  padding: var(--space-fluid-sm);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  backdrop-filter: blur(14px);
+  animation: lg-in var(--dur-xl) var(--ease) both;
+}
+.lg__side--host .lg__card { animation-delay: .1s; }
+@keyframes lg-in { from { opacity: 0; transform: translateY(16px); } }
+
+.lg__card h1, .lg__card h2 { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-h3); line-height: var(--lh-106); letter-spacing: var(--ls-tight); }
+.lg__lead { color: var(--ink-2); font-size: var(--fs-sm); line-height: var(--lh-150); margin-bottom: var(--space-4); }
+.lg__card .fld input { background: var(--surface); }
+
+/* Acceso con Google */
+.lg__google {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-10);
+  width: 100%; height: 48px; border-radius: var(--radius-pill);
+  border: var(--border); background: var(--surface); color: var(--ink);
+  font: inherit; font-size: var(--fs-sm); font-weight: var(--fw-medium); cursor: pointer;
+  transition: border-color var(--dur-xs) var(--ease), box-shadow var(--dur-xs) var(--ease);
+}
+.lg__google:hover { border-color: var(--ink); box-shadow: var(--shadow-sm); }
+.lg__google:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.lg__google svg { width: 18px; height: 18px; flex: none; }
+.lg__or { display: flex; align-items: center; gap: var(--space-12); color: var(--ink-2); font-size: var(--fs-3xs); text-transform: uppercase; letter-spacing: var(--ls-caps); }
+.lg__or::before, .lg__or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+.lg__row { display: flex; justify-content: space-between; align-items: center; font-size: var(--fs-2xs); }
+.lg__row a, .lg__alt a { text-decoration: underline; text-underline-offset: 3px; font-weight: var(--fw-medium); }
+.lg__check { display: inline-flex; align-items: center; gap: var(--space-8); cursor: pointer; }
+.lg__check input { width: 16px; height: 16px; accent-color: var(--ink); }
+
+.lg__cta { width: 100%; height: 52px; justify-content: center; margin-top: var(--space-4); }
+.lg__cta .ic { transition: transform var(--dur-xs) var(--ease); }
+.lg__cta:hover .ic { transform: translateX(3px); }
+.lg__alt { text-align: center; font-size: var(--fs-xs); color: var(--ink-2); }
+
+/* Pantallas bajas: compacta el formulario para que no haga falta scroll */
+@media (max-height: 820px) {
+  .lg__card { gap: var(--space-10); padding: var(--space-24); }
+  .lg__lead { display: none; }
+  .lg__card h1, .lg__card h2 { font-size: var(--fs-h4); }
+  .lg__google { height: 42px; }
+  .lg__cta { height: 46px; }
+}
+
+/* Móvil: dos mitades apiladas, cada una con lo esencial */
+@media (max-width: 860px) {
+  .lg__top { padding: var(--space-16) var(--gutter); }
+  .lg__back { font-size: 0; gap: 0; width: 40px; padding: 0; justify-content: center; }
+  .lg__split { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .lg__side { padding: 64px var(--gutter) var(--space-12); }
+  .lg__side--host { padding-top: var(--space-12); }
+  .lg__card { gap: var(--space-8); padding: var(--space-14) var(--space-18); }
+  .lg__lead, .lg__row, .lg__alt, .lg__or { display: none; }
+  .lg__card h1, .lg__card h2 { font-size: var(--fs-xl); }
+  .lg__card .fld { font-size: 0; gap: 0; }
+  .lg__card .fld input { min-height: 40px; padding: var(--space-8) var(--space-12); }
+  .lg__google, .lg__cta { height: 40px; margin: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lg__card { animation: none; }
+}
