@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Tarjeta regalo</title>
+<title>WellnessStay · Cancelaciones</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="tarjeta.css">
+<link rel="stylesheet" href="ayuda.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -66,112 +66,58 @@
   </div>
 </header>
 <main id="main">
-  <section class="page-hero page-hero--feature" aria-labelledby="t-title">
+  <section class="page-hero h-hero" aria-labelledby="h-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Tarjeta regalo</span></nav>
-      <div class="t-hero">
-        <div>
-          <h1 id="t-title">Regala unos días para parar</h1>
-          <p class="t-hero__lead">Una tarjeta regalo válida en todos los retiros de WellnessStay durante dos años. La recibe por correo el día que tú elijas.</p>
-          <a class="btn btn--primary" href="#crear">Crear tarjeta</a>
-        </div>
-        <div class="gift gift--dawn" aria-hidden="true">
-          <span class="gift__brand">WellnessStay</span>
-          <p class="gift__amount">150 €</p>
-          <p class="gift__to">Para alguien especial</p>
-        </div>
-      </div>
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="ayuda.html">Centro de ayuda</a><span aria-hidden="true">/</span><span>Cancelaciones</span></nav>
+      <h1 id="h-title">Cancelaciones y cambios</h1>
+      <p class="h-hero__lead">Sabemos que los planes cambian. Aquí tienes los plazos, cuánto se devuelve y cómo hacerlo.</p>
     </div>
   </section>
 
-  <section class="section b-list" id="crear" aria-labelledby="crear-title">
-    <div class="wrap">
-      <div class="section__head"><div><h2 id="crear-title">Crea tu tarjeta</h2><p>Elige importe y diseño, y añade un mensaje personal.</p></div></div>
-      <div class="rv__grid" data-flow>
-        <form class="rv__form" data-gift novalidate>
-          <section class="rv__card" aria-labelledby="g1">
-            <h2 id="g1"><span>1</span>Importe</h2>
-            <div class="type-chips" role="radiogroup" aria-label="Importe" data-amounts>
-              <label class="t-opt"><input type="radio" name="importe" value="100"><span>100 €</span></label>
-              <label class="t-opt"><input type="radio" name="importe" value="150" checked><span>150 €</span></label>
-              <label class="t-opt"><input type="radio" name="importe" value="300"><span>300 €</span></label>
-              <label class="t-opt"><input type="radio" name="importe" value="500"><span>500 €</span></label>
-              <label class="t-opt"><input type="radio" name="importe" value="otro"><span>Otro importe</span></label>
-            </div>
-            <label class="fld" data-other hidden><span>Importe (de 50 a 2.000 €)</span><input type="number" name="otro" min="50" max="2000" step="10" inputmode="numeric" placeholder="Ej.: 220"></label>
-          </section>
+  <section class="h-body">
+    <div class="wrap h-grid">
+        <nav class="h-side" aria-label="Ayuda">
+          <a href="ayuda.html" data-k="ayuda"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
+          <a href="cancelaciones.html" data-k="cancelaciones" aria-current="page"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
+          <a href="pagos.html" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
+          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
+        </nav>
+      <div class="h-main">
+        <section class="h-card" aria-labelledby="c1">
+          <h2 id="c1">Política estándar</h2>
+          <p class="h-muted">La aplica la mayoría de los retiros. Si uno tiene condiciones distintas, lo verás en su ficha antes de reservar.</p>
+          <ul class="h-tiers">
+            <li><span>Hasta 30 días antes</span><strong>100 %</strong><b>Cancelación gratuita</b></li>
+            <li><span>De 29 a 14 días antes</span><strong>50 %</strong><b>Se devuelve la mitad</b></li>
+            <li><span>Menos de 14 días</span><strong>0 %</strong><b>Sin reembolso</b></li>
+          </ul>
+          <p class="h-muted">Si pagaste solo la señal del 30 % y cancelas a tiempo, te devolvemos la señal completa.</p>
+        </section>
 
-          <section class="rv__card" aria-labelledby="g2">
-            <h2 id="g2"><span>2</span>Diseño</h2>
-            <div class="t-designs" role="radiogroup" aria-label="Diseño">
-              <label><input type="radio" name="diseno" value="dawn" checked><span class="gift gift--mini gift--dawn"></span><b>Amanecer</b></label>
-              <label><input type="radio" name="diseno" value="morning"><span class="gift gift--mini gift--morning"></span><b>Mañana</b></label>
-              <label><input type="radio" name="diseno" value="afternoon"><span class="gift gift--mini gift--afternoon"></span><b>Tarde</b></label>
-            </div>
-          </section>
+        <section class="h-card" aria-labelledby="c2">
+          <h2 id="c2">Cómo cancelar</h2>
+          <ol class="h-steps">
+            <li><span>Busca el correo de confirmación o ten a mano tu <strong>código de reserva</strong> (empieza por WS-).</span></li>
+            <li><span>Escríbenos desde <a href="contacto.html"><u>contacto</u></a> con el código y el motivo, si quieres contárnoslo.</span></li>
+            <li><span>Te confirmamos la cancelación y el importe a devolver en menos de 24 horas.</span></li>
+            <li><span>El reembolso llega a la misma tarjeta en 5–10 días hábiles.</span></li>
+          </ol>
+        </section>
 
-          <section class="rv__card" aria-labelledby="g3">
-            <h2 id="g3"><span>3</span>Para quién es</h2>
-            <div class="fields">
-              <label class="fld"><span>Nombre de quien la recibe</span><input name="para" required></label>
-              <label class="fld"><span>Su correo electrónico</span><input type="email" name="email" required></label>
-              <label class="fld"><span>Tu nombre</span><input name="de" autocomplete="name" required></label>
-              <label class="fld"><span>Fecha de envío</span><input type="date" name="fecha" required></label>
-              <label class="fld fld--full"><span>Mensaje <em>(opcional, 200 caracteres)</em></span><textarea name="msg" rows="3" maxlength="200" placeholder="Para que por fin te tomes esos días"></textarea></label>
-            </div>
-          </section>
+        <section class="h-card" aria-labelledby="c3">
+          <h2 id="c3">Cambiar en vez de cancelar</h2>
+          <p>Si el retiro tiene otras fechas con plazas, puedes cambiarte <strong>sin coste hasta 30 días antes</strong>. Después, el cambio depende del organizador. También puedes ceder tu plaza a otra persona avisándonos con su nombre y correo.</p>
+        </section>
 
-          <label class="terms"><input type="checkbox" name="terms" required><span>Acepto las <a href="#">condiciones de la tarjeta regalo</a>.</span></label>
-          <p class="rv__error" data-error aria-live="polite"></p>
-          <button class="btn btn--primary rv__cta" type="submit" data-cta>Comprar tarjeta</button>
-        </form>
-
-        <aside class="sum" aria-labelledby="prev-title">
-          <div class="sum__card">
-            <h2 id="prev-title" class="sr-only">Vista previa</h2>
-            <div class="gift gift--dawn" data-preview>
-              <span class="gift__brand">WellnessStay</span>
-              <p class="gift__amount" data-p-amount>150 €</p>
-              <p class="gift__to" data-p-to>Para alguien especial</p>
-            </div>
-            <p class="t-msg" data-p-msg hidden></p>
-            <dl class="sum__list">
-              <div><dt>Envío</dt><dd data-p-date>Hoy, por correo</dd></div>
-              <div><dt>Validez</dt><dd>2 años</dd></div>
-            </dl>
-            <dl class="sum__price">
-              <div class="sum__total"><dt>Total</dt><dd data-p-total>150 €</dd></div>
-            </dl>
-            <p class="sum__note">Sin gastos de gestión. Se puede usar en varias reservas hasta agotar el saldo.</p>
+        <section class="h-card" aria-labelledby="c4" data-faqs>
+          <h2 id="c4">Dudas frecuentes</h2>
+          <div>
+            <details class="faq"><summary>¿Y si el organizador cancela el retiro?</summary><p>Recibes el 100 % de lo pagado en un máximo de 5 días hábiles, sin importar la fecha.</p></details>
+            <details class="faq"><summary>¿Qué pasa en caso de enfermedad o urgencia?</summary><p>Revisamos cada caso. Con justificante, solemos conseguir un cambio de fecha aunque estés fuera de plazo. Te recomendamos contratar un seguro de viaje.</p></details>
+            <details class="faq"><summary>¿Cuento los días naturales o hábiles?</summary><p>Naturales, hasta las 23:59 (hora de España) del día límite.</p></details>
           </div>
-        </aside>
-      </div>
-
-      <div class="rv__card t-done" data-done hidden tabindex="-1">
-        <p class="done__mark" aria-hidden="true">✓</p>
-        <h2>¡Tarjeta lista!</h2>
-        <p>Enviaremos la tarjeta de <strong data-d-amount></strong> a <strong data-d-email></strong> el <strong data-d-date></strong>. Te mandaremos una copia a ti.</p>
-        <div class="done__actions"><a class="btn btn--primary" href="index.html">Volver al inicio</a><a class="btn btn--ghost" href="tarjeta.html">Regalar otra</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tint" aria-labelledby="how-title">
-    <div class="wrap t-how">
-      <div>
-        <h2 id="how-title">Cómo funciona</h2>
-        <ol class="h-steps">
-          <li><span><strong>Eliges importe y diseño</strong> y escribes un mensaje.</span></li>
-          <li><span><strong>La enviamos por correo</strong> el día que elijas, con un código único.</span></li>
-          <li><span><strong>Quien la recibe reserva</strong> cualquier retiro e introduce el código al pagar.</span></li>
-        </ol>
-      </div>
-      <div data-faqs>
-        <h2>Dudas frecuentes</h2>
-        <details class="faq"><summary>¿Puede usarse en cualquier retiro?</summary><p>Sí, en todos los retiros de la web, en cualquier país y fecha.</p></details>
-        <details class="faq"><summary>¿Y si el retiro cuesta más que la tarjeta?</summary><p>Se paga la diferencia con tarjeta al reservar. Si cuesta menos, el saldo restante sigue disponible.</p></details>
-        <details class="faq"><summary>¿Se puede devolver?</summary><p>Tienes 14 días desde la compra para pedir el reembolso si todavía no se ha usado.</p></details>
-        <details class="faq"><summary>¿Puedo imprimirla?</summary><p>Sí. El correo incluye un PDF listo para imprimir y regalar en mano.</p></details>
+        </section>
+          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
       </div>
     </div>
   </section>
@@ -181,7 +127,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -211,4 +157,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="tarjeta.js"></script></body></html>
+<script src="ayuda.js"></script></body></html>

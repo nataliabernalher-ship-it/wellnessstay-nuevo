@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Pagos seguros</title>
+<title>WellnessStay · Blog</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="ayuda.css">
+<link rel="stylesheet" href="blog.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -66,58 +66,73 @@
   </div>
 </header>
 <main id="main">
-  <section class="page-hero h-hero" aria-labelledby="h-title">
+  <section class="page-hero page-hero--feature b-hero" aria-labelledby="b-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="ayuda.html">Centro de ayuda</a><span aria-hidden="true">/</span><span>Pagos seguros</span></nav>
-      <h1 id="h-title">Pagos seguros</h1>
-      <p class="h-hero__lead">Pagas en WellnessStay, no al organizador. Guardamos tu dinero hasta poco antes del retiro y te protegemos si algo sale mal.</p>
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Blog</span></nav>
+      <div class="b-hero__head">
+        <h1 id="b-title">Blog</h1>
+        <p>Ideas para bajar el ritmo, guías de destinos y lo que aprendemos de los organizadores con los que trabajamos.</p>
+      </div>
+
+      <article class="b-feat">
+        <a href="articulo.html" class="b-feat__link">
+          <div class="b-feat__media"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza al atardecer"></div>
+          <div class="b-feat__body">
+            <p class="b-tag">Guía · Primer retiro</p>
+            <h2>Cómo elegir tu primer retiro sin equivocarte</h2>
+            <p>Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar. Todo lo que nos hubiera gustado saber la primera vez.</p>
+            <p class="b-meta">Lucía Romero · 18 nov 2026 · 8 min de lectura</p>
+            <span class="rec__cta">Leer artículo<svg class="ic"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </article>
     </div>
   </section>
 
-  <section class="h-body">
-    <div class="wrap h-grid">
-        <nav class="h-side" aria-label="Ayuda">
-          <a href="ayuda.html" data-k="ayuda"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
-          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
-          <a href="pagos.html" data-k="pagos" aria-current="page"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
-          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
-        </nav>
-      <div class="h-main">
-        <section class="h-card" aria-labelledby="p1">
-          <h2 id="p1">Cómo protegemos tu pago</h2>
-          <ul class="h-feats">
-            <li><svg class="ic"><use href="#i-lock"/></svg><div><strong>Conexión cifrada</strong><p>Los datos de la tarjeta viajan cifrados y nunca los guardamos en nuestros servidores.</p></div></li>
-            <li><svg class="ic"><use href="#i-users"/></svg><div><strong>Verificación 3D Secure</strong><p>Tu banco confirma cada pago con su app o un código, como en cualquier tienda segura.</p></div></li>
-            <li><svg class="ic"><use href="#i-clock"/></svg><div><strong>Pago al organizador diferido</strong><p>El organizador cobra 7 días antes del inicio, no cuando reservas.</p></div></li>
-            <li><svg class="ic"><use href="#i-star"/></svg><div><strong>Garantía de reembolso</strong><p>Si el retiro se cancela o no es lo que se anunciaba, te devolvemos el dinero.</p></div></li>
-          </ul>
-        </section>
+  <section class="section b-list" aria-labelledby="b-list-title">
+    <div class="wrap">
+      <div class="b-bar">
+        <h2 id="b-list-title">Últimos artículos</h2>
+        <div class="type-chips" role="group" aria-label="Filtrar por tema" data-b-chips>
+          <button class="chip" type="button" data-cat="" aria-pressed="true">Todos</button>
+          <button class="chip" type="button" data-cat="guias" aria-pressed="false">Guías</button>
+          <button class="chip" type="button" data-cat="destinos" aria-pressed="false">Destinos</button>
+          <button class="chip" type="button" data-cat="practica" aria-pressed="false">Práctica</button>
+          <button class="chip" type="button" data-cat="cocina" aria-pressed="false">Cocina</button>
+          <button class="chip" type="button" data-cat="organizadores" aria-pressed="false">Organizadores</button>
+        </div>
+      </div>
 
-        <section class="h-card" aria-labelledby="p2">
-          <h2 id="p2">Métodos de pago</h2>
-          <ul class="h-pay"><li>Visa</li><li>Mastercard</li><li>American Express</li><li>Apple Pay</li><li>Google Pay</li><li>Bizum</li></ul>
-          <p class="h-muted">Los precios se muestran en euros. Si tu tarjeta es de otra moneda, tu banco aplicará su cambio.</p>
-        </section>
+      <ul class="b-grid" data-b-grid>
+        <li data-cat="destinos"><a href="articulo.html"><img src="assets/card-2.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Cinco retiros frente al Caribe para el invierno</h3><p class="b-meta">12 nov 2026 · 6 min</p></a></li>
+        <li data-cat="practica"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
+        <li data-cat="cocina"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Cocina</p><h3>El desayuno de huerto de Casa Alba, paso a paso</h3><p class="b-meta">29 oct 2026 · 5 min</p></a></li>
+        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
+        <li data-cat="destinos"><a href="articulo.html"><img src="assets/card-3.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Ubud más allá de las fotos: una semana de silencio</h3><p class="b-meta">15 oct 2026 · 9 min</p></a></li>
+        <li data-cat="organizadores"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Organizadores</p><h3>Qué hace que un grupo pequeño funcione</h3><p class="b-meta">8 oct 2026 · 6 min</p></a></li>
+        <li data-cat="practica"><a href="articulo.html"><img src="assets/card-1.jpg" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Respirar como en el agua: ejercicios para la ansiedad</h3><p class="b-meta">1 oct 2026 · 5 min</p></a></li>
+        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Qué meter en la maleta para un retiro en la naturaleza</h3><p class="b-meta">24 sep 2026 · 4 min</p></a></li>
+        <li data-cat="destinos"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Atacama de noche: retiros bajo las estrellas</h3><p class="b-meta">17 sep 2026 · 6 min</p></a></li>
+      </ul>
+      <div class="b-more"><button class="btn btn--ghost" type="button">Cargar más artículos</button></div>
+    </div>
+  </section>
 
-        <section class="h-card" aria-labelledby="p3">
-          <h2 id="p3">Reservar con el 30 %</h2>
-          <p>En la mayoría de los retiros puedes pagar solo una señal del 30 % al reservar. El resto se cobra automáticamente en la misma tarjeta 30 días antes del inicio, y te avisamos por correo 3 días antes.</p>
-          <ol class="h-steps">
-            <li><span><strong>Hoy:</strong> pagas el 30 % y tu plaza queda bloqueada.</span></li>
-            <li><span><strong>30 días antes:</strong> cobramos el 70 % restante.</span></li>
-            <li><span><strong>7 días antes:</strong> el organizador recibe el pago.</span></li>
-          </ol>
-        </section>
-
-        <section class="h-card" aria-labelledby="p4" data-faqs>
-          <h2 id="p4">Dudas frecuentes</h2>
-          <div>
-            <details class="faq"><summary>¿Hay gastos de gestión?</summary><p>No. El precio que ves es el que pagas. La comisión la asume el organizador.</p></details>
-            <details class="faq"><summary>¿Qué pasa si falla el cobro del resto?</summary><p>Te avisamos y tienes 5 días para actualizar la tarjeta antes de que la plaza se libere.</p></details>
-            <details class="faq"><summary>¿Cómo obtengo una factura?</summary><p>Llega automáticamente al correo de la reserva. También puedes descargarla desde la confirmación.</p></details>
+  <section class="section section--tight" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="news">
+        <div class="news__copy">
+          <h2 id="news-title">Los artículos nuevos, en tu correo</h2>
+          <p>Un correo al mes con lo último del blog y retiros que encajan con lo que lees.</p>
+        </div>
+        <form class="news__form" novalidate data-news>
+          <label class="sr-only" for="news-email">Tu correo electrónico</label>
+          <div class="news__row">
+            <input id="news-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required aria-describedby="news-msg">
+            <button class="btn btn--light" type="submit">Apuntarme</button>
           </div>
-        </section>
-          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
+          <p class="news__msg" id="news-msg" aria-live="polite">Puedes darte de baja cuando quieras. Lee nuestra <a href="#">política de privacidad</a>.</p>
+        </form>
       </div>
     </div>
   </section>
@@ -127,7 +142,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -157,4 +172,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="ayuda.js"></script></body></html>
+<script src="blog.js"></script></body></html>

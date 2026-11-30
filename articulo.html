@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Reserva</title>
+<title>WellnessStay · Cómo elegir tu primer retiro</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="reserva.css">
+<link rel="stylesheet" href="articulo.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -65,84 +65,99 @@
     </div>
   </div>
 </header>
-<main id="main" class="rv">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="retiro.html">Amanecer en el Mediterráneo</a><span aria-hidden="true">/</span><span>Reserva</span></nav>
-    <h1 class="rv__title">Confirma tu reserva</h1>
-    <ol class="steps" aria-label="Pasos"><li class="is-done">Retiro y fechas</li><li aria-current="step">Tus datos y pago</li><li>Confirmación</li></ol>
-
-    <div class="rv__grid" data-flow>
-      <form class="rv__form" data-pay novalidate>
-        <section class="rv__card" aria-labelledby="h-datos">
-          <h2 id="h-datos"><span>1</span>Tus datos</h2>
-          <div class="fields">
-            <label class="fld"><span>Nombre</span><input name="nombre" autocomplete="given-name" required></label>
-            <label class="fld"><span>Apellidos</span><input name="apellidos" autocomplete="family-name" required></label>
-            <label class="fld"><span>Correo electrónico</span><input type="email" name="email" autocomplete="email" required></label>
-            <label class="fld"><span>Teléfono</span><input type="tel" name="tel" autocomplete="tel" required></label>
-            <label class="fld fld--full"><span>País de residencia</span><select name="pais"><option>España</option><option>México</option><option>Argentina</option><option>Colombia</option><option>Chile</option><option>Perú</option><option>Otro</option></select></label>
-          </div>
-        </section>
-
-        <section class="rv__card" aria-labelledby="h-extra">
-          <h2 id="h-extra"><span>2</span>Para el organizador</h2>
-          <div class="fields">
-            <label class="fld fld--full"><span>Alergias o dieta <em>(opcional)</em></span><input name="dieta" placeholder="Ej.: sin gluten, alergia a frutos secos"></label>
-            <label class="fld fld--full"><span>Mensaje <em>(opcional)</em></span><textarea name="msg" rows="3" placeholder="Cuéntale a Casa Alba Yoga lo que necesites"></textarea></label>
-          </div>
-        </section>
-
-        <section class="rv__card" aria-labelledby="h-pago">
-          <h2 id="h-pago"><span>3</span>Pago</h2>
-          <fieldset class="plan">
-            <legend class="sr-only">Cómo quieres pagar</legend>
-            <label><input type="radio" name="plan" value="total" checked><span><strong>Pagar todo ahora</strong><small data-plan-total></small></span></label>
-            <label><input type="radio" name="plan" value="senal"><span><strong>Reservar con el 30 %</strong><small data-plan-senal></small></span></label>
-          </fieldset>
-          <div class="fields">
-            <label class="fld fld--full"><span>Número de tarjeta</span><input name="card" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" required></label>
-            <label class="fld"><span>Caducidad</span><input name="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" required></label>
-            <label class="fld"><span>CVC</span><input name="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" required></label>
-          </div>
-          <p class="secure"><svg class="ic"><use href="#i-lock"/></svg>Pago cifrado. Prototipo: no se procesa ningún cobro.</p>
-        </section>
-
-        <label class="terms"><input type="checkbox" name="terms" required><span>Acepto las <a href="#">condiciones de reserva</a> y la <a href="#">política de cancelación</a>.</span></label>
-        <p class="rv__error" data-error aria-live="polite"></p>
-        <button class="btn btn--primary rv__cta" type="submit" data-cta>Pagar</button>
-      </form>
-
-      <aside class="sum" aria-labelledby="sum-title">
-        <div class="sum__card">
-          <div class="sum__head">
-            <img src="../assets/card-4.png" alt="">
-            <div><p class="sum__place">Ibiza, España · Yoga</p><h2 id="sum-title">Amanecer en el Mediterráneo</h2><p class="sum__place">★ 4,9 · Casa Alba Yoga</p></div>
-          </div>
-          <dl class="sum__list">
-            <div><dt>Fechas</dt><dd data-s-fecha></dd></div>
-            <div><dt>Habitación</dt><dd data-s-hab></dd></div>
-            <div><dt>Personas</dt><dd data-s-pers></dd></div>
-          </dl>
-          <a class="sum__edit" href="retiro.html">Cambiar</a>
-          <dl class="sum__price">
-            <div><dt data-s-line></dt><dd data-s-sub></dd></div>
-            <div><dt>Gastos de gestión</dt><dd>0 €</dd></div>
-            <div class="sum__total"><dt>Total</dt><dd data-s-total></dd></div>
-            <div class="sum__now"><dt>Pagas hoy</dt><dd data-s-now></dd></div>
-          </dl>
-          <p class="sum__note">Cancelación gratuita hasta 30 días antes del inicio.</p>
+<main id="main">
+  <article>
+    <header class="page-hero a-hero">
+      <div class="wrap a-narrow">
+        <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>Guías</span></nav>
+        <p class="b-tag">Guía · Primer retiro</p>
+        <h1>Cómo elegir tu primer retiro sin equivocarte</h1>
+        <p class="a-lead">Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar. Todo lo que nos hubiera gustado saber la primera vez.</p>
+        <div class="a-by">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=160&q=70&auto=format&fit=crop" alt="">
+          <p><strong>Lucía Romero</strong><span>18 nov 2026 · 8 min de lectura</span></p>
+          <button class="btn btn--ghost" type="button" data-share><svg class="ic"><use href="#i-share"/></svg><span>Compartir</span></button>
         </div>
-      </aside>
-    </div>
+      </div>
+      <div class="wrap">
+        <figure class="a-cover"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1600&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza al atardecer"><figcaption>Una terraza al atardecer: el escenario que muchos imaginan antes de su primer retiro.</figcaption></figure>
+      </div>
+    </header>
 
-  </div>
+    <div class="a-body">
+      <div class="wrap a-narrow a-prose">
+        <p>Reservar un primer retiro da un poco de vértigo. Hay cientos de opciones, las fotos se parecen y cuesta saber si lo que necesitas es yoga, silencio, comida sana o simplemente desaparecer unos días. Esta guía resume lo que nos cuentan cada semana quienes vuelven de su primer retiro.</p>
+
+        <h2>1. Empieza por la duración, no por el destino</h2>
+        <p>Para una primera vez, entre tres y cinco días suele ser lo ideal. Es tiempo suficiente para que el cuerpo cambie de ritmo, pero no tanto como para que la experiencia se haga cuesta arriba si algo no encaja.</p>
+        <ul>
+          <li><strong>2–3 días:</strong> perfecto para probar sin pedir vacaciones.</li>
+          <li><strong>4–6 días:</strong> el punto medio; da tiempo a desconectar de verdad.</li>
+          <li><strong>7 días o más:</strong> mejor cuando ya sabes qué tipo de práctica te funciona.</li>
+        </ul>
+
+        <h2>2. Elige la práctica según lo que necesitas</h2>
+        <p>Un retiro de yoga y uno de meditación pueden parecer lo mismo en las fotos, pero el día a día es muy distinto. Si te cuesta estar quieto, el yoga o los retiros de naturaleza son una buena puerta de entrada. Si lo que buscas es parar la cabeza, la meditación o el mindfulness te darán más.</p>
+
+        <blockquote class="a-quote"><p>«Lo que más me sorprendió fue lo poco que eché de menos el móvil. Al tercer día ni lo buscaba.»</p><footer>Andrés, tras su primer retiro en Tulum</footer></blockquote>
+
+        <h2>3. Fíjate en el tamaño del grupo</h2>
+        <p>Los grupos de menos de 15 personas permiten que el profesor te corrija y que conozcas a los demás sin agobio. Si eres introvertido, pregunta si hay tiempo libre en el programa y si las comidas son compartidas.</p>
+
+        <aside class="a-retreat" aria-label="Retiro recomendado">
+          <a href="retiro.html">
+            <img src="assets/card-4.png" alt="">
+            <span>
+              <span class="b-tag">Ideal para empezar</span>
+              <strong>Amanecer en el Mediterráneo</strong>
+              <span class="a-retreat__meta">Ibiza · Yoga · 5 días · grupos de 14</span>
+              <span class="price">desde <strong>890 €</strong></span>
+            </span>
+            <span class="rec__cta">Ver retiro<svg class="ic"><use href="#i-arrow"/></svg></span>
+          </a>
+        </aside>
+
+        <h2>4. Lo que conviene preguntar antes de reservar</h2>
+        <ol>
+          <li>¿Las actividades son obligatorias u opcionales?</li>
+          <li>¿Qué nivel se necesita y hay alternativas más suaves?</li>
+          <li>¿Cómo es la habitación y con quién se comparte?</li>
+          <li>¿Qué política de cancelación tiene?</li>
+          <li>¿Se adaptan a dietas o alergias?</li>
+        </ol>
+        <p>En WellnessStay puedes escribir al organizador desde la ficha de cada retiro, y suelen responder en menos de un día.</p>
+
+        <h2>5. Llega sin expectativas (o con pocas)</h2>
+        <p>El mejor consejo que escuchamos una y otra vez: no intentes aprovecharlo todo. Un retiro no es un examen. Si un día prefieres dormir la siesta en vez de ir al taller, también vale.</p>
+
+        <footer class="a-foot">
+          <div class="a-tags"><a class="chip" href="resultados.html?tipo=Yoga">Yoga</a><a class="chip" href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a><a class="chip" href="blog.html">Primer retiro</a></div>
+          <div class="a-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=70&auto=format&fit=crop" alt="">
+            <div><strong>Lucía Romero</strong><p>Editora de WellnessStay. Ha probado más de cuarenta retiros y todavía se emociona con el primero.</p></div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </article>
+
+  <section class="section b-list" aria-labelledby="rel-title">
+    <div class="wrap">
+      <div class="section__head"><h2 id="rel-title">Sigue leyendo</h2><a class="btn btn--ghost" href="blog.html">Todos los artículos</a></div>
+      <ul class="b-grid">
+        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
+        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Qué meter en la maleta para un retiro en la naturaleza</h3><p class="b-meta">24 sep 2026 · 4 min</p></a></li>
+        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -172,4 +187,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="reserva.js"></script></body></html>
+<script src="articulo.js"></script></body></html>

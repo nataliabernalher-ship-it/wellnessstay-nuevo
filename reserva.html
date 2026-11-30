@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Centro de ayuda</title>
+<title>WellnessStay · Reserva</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="ayuda.css">
+<link rel="stylesheet" href="reserva.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -65,61 +65,84 @@
     </div>
   </div>
 </header>
-<main id="main">
-  <section class="page-hero h-hero" aria-labelledby="h-title">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Centro de ayuda</span></nav>
-      <h1 id="h-title">¿En qué podemos ayudarte?</h1>
-      <p class="h-hero__lead">Respuestas sobre reservas, pagos, cancelaciones y qué esperar de tu retiro.</p>
-      <form class="h-search" role="search" data-h-search>
-        <label class="sr-only" for="h-q">Buscar en la ayuda</label>
-        <input id="h-q" type="search" placeholder="Busca una pregunta, por ejemplo «cambiar fechas»" autocomplete="off">
-        <button class="btn btn--primary" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar</button>
-      </form>
-    </div>
-  </section>
+<main id="main" class="rv">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="retiro.html">Amanecer en el Mediterráneo</a><span aria-hidden="true">/</span><span>Reserva</span></nav>
+    <h1 class="rv__title">Confirma tu reserva</h1>
+    <ol class="steps" aria-label="Pasos"><li class="is-done">Retiro y fechas</li><li aria-current="step">Tus datos y pago</li><li>Confirmación</li></ol>
 
-  <section class="h-body">
-    <div class="wrap h-grid">
-        <nav class="h-side" aria-label="Ayuda">
-          <a href="ayuda.html" data-k="ayuda" aria-current="page"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
-          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
-          <a href="pagos.html" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
-          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
-        </nav>
-      <div class="h-main">
-        <div class="h-topics">
-          <a href="cancelaciones.html"><svg class="ic"><use href="#i-cal"/></svg><strong>Cancelar o cambiar fechas</strong><span>Plazos, reembolsos y cómo hacerlo paso a paso.</span></a>
-          <a href="pagos.html"><svg class="ic"><use href="#i-lock"/></svg><strong>Pagos seguros</strong><span>Métodos de pago, señal del 30 % y facturas.</span></a>
-          <a href="resultados.html"><svg class="ic"><use href="#i-sun"/></svg><strong>Elegir un retiro</strong><span>Tipos, niveles y qué incluye cada retiro.</span></a>
-          <a href="contacto.html"><svg class="ic"><use href="#i-users"/></svg><strong>Hablar con nosotros</strong><span>Correo, chat y teléfono, todos los días.</span></a>
-        </div>
-
-        <section class="h-card" aria-labelledby="faq-title" data-faqs>
-          <h2 id="faq-title">Preguntas frecuentes</h2>
-          <div>
-            <details class="faq"><summary>¿Cómo sé que mi reserva está confirmada?</summary><p>Al pagar verás la página de confirmación con tu código de reserva y recibirás un correo con todos los detalles. El organizador te escribirá en menos de 48 horas.</p></details>
-            <details class="faq"><summary>¿Puedo cambiar las fechas de mi retiro?</summary><p>Sí, si hay plazas en otra fecha del mismo retiro. Escríbenos con tu código de reserva y lo gestionamos sin coste hasta 30 días antes del inicio.</p></details>
-            <details class="faq"><summary>¿Qué pasa si el organizador cancela?</summary><p>Te devolvemos el 100 % de lo pagado en un máximo de 5 días hábiles, o te ayudamos a encontrar un retiro parecido si lo prefieres.</p></details>
-            <details class="faq"><summary>¿Necesito experiencia previa?</summary><p>La mayoría de los retiros son para todos los niveles. En cada ficha indicamos el nivel recomendado y si hay alternativas más suaves.</p></details>
-            <details class="faq"><summary>¿Los vuelos están incluidos?</summary><p>No. Los retiros incluyen alojamiento, comidas y actividades. Algunos organizadores ofrecen traslados desde el aeropuerto con coste adicional.</p></details>
-            <details class="faq"><summary>¿Puedo ir solo o sola?</summary><p>Claro. Más de la mitad de las personas que reservan viajan solas. Puedes elegir habitación compartida o individual.</p></details>
-            <details class="faq"><summary>¿Cómo pido una factura?</summary><p>La factura se envía automáticamente al correo de la reserva. Si necesitas datos de empresa, escríbenos y la emitimos de nuevo.</p></details>
-            <details class="faq"><summary>¿Se adaptan a dietas o alergias?</summary><p>Indícalo al reservar en el campo «Alergias o dieta». El organizador lo confirmará contigo antes del retiro.</p></details>
+    <div class="rv__grid" data-flow>
+      <form class="rv__form" data-pay novalidate>
+        <section class="rv__card" aria-labelledby="h-datos">
+          <h2 id="h-datos"><span>1</span>Tus datos</h2>
+          <div class="fields">
+            <label class="fld"><span>Nombre</span><input name="nombre" autocomplete="given-name" required></label>
+            <label class="fld"><span>Apellidos</span><input name="apellidos" autocomplete="family-name" required></label>
+            <label class="fld"><span>Correo electrónico</span><input type="email" name="email" autocomplete="email" required></label>
+            <label class="fld"><span>Teléfono</span><input type="tel" name="tel" autocomplete="tel" required></label>
+            <label class="fld fld--full"><span>País de residencia</span><select name="pais"><option>España</option><option>México</option><option>Argentina</option><option>Colombia</option><option>Chile</option><option>Perú</option><option>Otro</option></select></label>
           </div>
-          <p class="h-empty" data-h-empty hidden>No hay preguntas que coincidan. Prueba con otras palabras o <a href="contacto.html"><u>escríbenos</u></a>.</p>
         </section>
-          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
-      </div>
+
+        <section class="rv__card" aria-labelledby="h-extra">
+          <h2 id="h-extra"><span>2</span>Para el organizador</h2>
+          <div class="fields">
+            <label class="fld fld--full"><span>Alergias o dieta <em>(opcional)</em></span><input name="dieta" placeholder="Ej.: sin gluten, alergia a frutos secos"></label>
+            <label class="fld fld--full"><span>Mensaje <em>(opcional)</em></span><textarea name="msg" rows="3" placeholder="Cuéntale a Casa Alba Yoga lo que necesites"></textarea></label>
+          </div>
+        </section>
+
+        <section class="rv__card" aria-labelledby="h-pago">
+          <h2 id="h-pago"><span>3</span>Pago</h2>
+          <fieldset class="plan">
+            <legend class="sr-only">Cómo quieres pagar</legend>
+            <label><input type="radio" name="plan" value="total" checked><span><strong>Pagar todo ahora</strong><small data-plan-total></small></span></label>
+            <label><input type="radio" name="plan" value="senal"><span><strong>Reservar con el 30 %</strong><small data-plan-senal></small></span></label>
+          </fieldset>
+          <div class="fields">
+            <label class="fld fld--full"><span>Número de tarjeta</span><input name="card" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" required></label>
+            <label class="fld"><span>Caducidad</span><input name="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" required></label>
+            <label class="fld"><span>CVC</span><input name="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" required></label>
+          </div>
+          <p class="secure"><svg class="ic"><use href="#i-lock"/></svg>Pago cifrado. Prototipo: no se procesa ningún cobro.</p>
+        </section>
+
+        <label class="terms"><input type="checkbox" name="terms" required><span>Acepto las <a href="#">condiciones de reserva</a> y la <a href="#">política de cancelación</a>.</span></label>
+        <p class="rv__error" data-error aria-live="polite"></p>
+        <button class="btn btn--primary rv__cta" type="submit" data-cta>Pagar</button>
+      </form>
+
+      <aside class="sum" aria-labelledby="sum-title">
+        <div class="sum__card">
+          <div class="sum__head">
+            <img src="assets/card-4.png" alt="">
+            <div><p class="sum__place">Ibiza, España · Yoga</p><h2 id="sum-title">Amanecer en el Mediterráneo</h2><p class="sum__place">★ 4,9 · Casa Alba Yoga</p></div>
+          </div>
+          <dl class="sum__list">
+            <div><dt>Fechas</dt><dd data-s-fecha></dd></div>
+            <div><dt>Habitación</dt><dd data-s-hab></dd></div>
+            <div><dt>Personas</dt><dd data-s-pers></dd></div>
+          </dl>
+          <a class="sum__edit" href="retiro.html">Cambiar</a>
+          <dl class="sum__price">
+            <div><dt data-s-line></dt><dd data-s-sub></dd></div>
+            <div><dt>Gastos de gestión</dt><dd>0 €</dd></div>
+            <div class="sum__total"><dt>Total</dt><dd data-s-total></dd></div>
+            <div class="sum__now"><dt>Pagas hoy</dt><dd data-s-now></dd></div>
+          </dl>
+          <p class="sum__note">Cancelación gratuita hasta 30 días antes del inicio.</p>
+        </div>
+      </aside>
     </div>
-  </section>
+
+  </div>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -149,4 +172,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="ayuda.js"></script></body></html>
+<script src="reserva.js"></script></body></html>

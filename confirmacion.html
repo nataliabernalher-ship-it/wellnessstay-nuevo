@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Resultados</title>
+<title>WellnessStay · Reserva confirmada</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="resultados.css">
+<link rel="stylesheet" href="confirmacion.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
@@ -34,6 +35,7 @@
     <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect width="19" height="19" x="2.5" y="2.5" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path d="M17 2.5h-3a5 5 0 0 0-5 5v3H6v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
@@ -46,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -63,113 +65,99 @@
     </div>
   </div>
 </header>
-<main id="main">
-  <section class="page-hero r-hero" aria-labelledby="r-title">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Retiros</span></nav>
-      <h1 id="r-title" data-title>Todos los retiros</h1>
+<main id="main" class="rv">
+  <div class="wrap">
+    <ol class="steps" aria-label="Pasos"><li class="is-done">Retiro y fechas</li><li class="is-done">Tus datos y pago</li><li class="is-done" aria-current="step">Confirmación</li></ol>
 
-      <form class="search search--inline" role="search" aria-label="Buscar retiros" data-search>
-        <label class="search__field">
-          <span class="search__label"><svg class="ic"><use href="#i-pin"/></svg>Destino</span>
-          <input type="text" name="destino" placeholder="¿Adónde quieres ir?" autocomplete="off">
-        </label>
-        <label class="search__field">
-          <span class="search__label"><svg class="ic"><use href="#i-cal"/></svg>Fechas</span>
-          <select name="fechas"><option>Cualquier fecha</option><option>Este mes</option><option>Próximo mes</option><option>Próximos 3 meses</option></select>
-        </label>
-        <label class="search__field">
-          <span class="search__label"><svg class="ic"><use href="#i-leaf"/></svg>Tipo de retiro</span>
-          <select name="tipo" data-type-select>
-            <option value="">Todos los tipos</option><option>Yoga</option><option>Meditación</option><option>Detox</option><option value="Naturaleza">Retiros de naturaleza</option><option>Spa</option><option>Healthy Ageing</option>
-          </select>
-        </label>
-        <button class="btn btn--primary search__submit" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar</button>
-      </form>
-
-      <div class="type-chips" role="group" aria-label="Tipo de retiro" data-chips>
-        <button class="chip" type="button" data-type="" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Todos</button>
-        <button class="chip" type="button" data-type="Yoga" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>Yoga</button>
-        <button class="chip" type="button" data-type="Meditación" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg>Meditación</button>
-        <button class="chip" type="button" data-type="Detox" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Detox</button>
-        <button class="chip" type="button" data-type="Naturaleza" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-mountain"/></svg>Naturaleza</button>
-        <button class="chip" type="button" data-type="Spa" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg>Spa</button>
-        <button class="chip" type="button" data-type="Healthy Ageing" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Healthy Ageing</button>
+    <section class="c-hero" aria-labelledby="c-title">
+      <p class="done__mark" aria-hidden="true">✓</p>
+      <div>
+        <h1 id="c-title" class="rv__title">¡Reserva confirmada, <span data-c-name>Ana</span>!</h1>
+        <p class="c-hero__lead">Te esperamos en Ibiza. Hemos enviado la confirmación y la factura a <strong data-c-email>tu correo</strong>.</p>
       </div>
-    </div>
-  </section>
+      <div class="c-code"><span>Código de reserva</span><strong data-c-code>WS-000000</strong><button class="btn btn--ghost" type="button" data-copy>Copiar</button></div>
+    </section>
 
-  <section class="results" aria-label="Resultados">
-    <div class="wrap results__grid">
-      <aside class="filters" id="filtros" data-filters aria-label="Filtros">
-        <div class="filters__head">
-          <h2>Filtros</h2>
-          <button class="filters__close icon-btn" type="button" aria-label="Cerrar filtros" data-filters-close><svg class="ic"><use href="#i-x"/></svg></button>
-        </div>
-        <form data-filter-form>
-          <fieldset>
-            <legend>Destino</legend>
-            <label><input type="checkbox" name="region" value="espana">España</label>
-            <label><input type="checkbox" name="region" value="centro">México y Centroamérica</label>
-            <label><input type="checkbox" name="region" value="sur">Sudamérica</label>
-            <label><input type="checkbox" name="region" value="asia">Asia</label>
-          </fieldset>
-          <fieldset>
-            <legend>Duración</legend>
-            <label><input type="checkbox" name="dur" value="corto">Hasta 3 días</label>
-            <label><input type="checkbox" name="dur" value="medio">De 4 a 6 días</label>
-            <label><input type="checkbox" name="dur" value="largo">7 días o más</label>
-          </fieldset>
-          <fieldset>
-            <legend>Precio máximo</legend>
-            <label><input type="radio" name="precio" value="" checked>Cualquiera</label>
-            <label><input type="radio" name="precio" value="600">Hasta 600 €</label>
-            <label><input type="radio" name="precio" value="1000">Hasta 1.000 €</label>
-            <label><input type="radio" name="precio" value="1500">Hasta 1.500 €</label>
-          </fieldset>
-          <fieldset>
-            <legend>Valoración</legend>
-            <label><input type="radio" name="nota" value="" checked>Cualquiera</label>
-            <label><input type="radio" name="nota" value="4.8">4,8 o más</label>
-            <label><input type="radio" name="nota" value="4.9">4,9 o más</label>
-          </fieldset>
-          <button class="btn btn--ghost filters__reset" type="reset">Quitar filtros</button>
-          <button class="btn btn--primary filters__apply" type="button" data-filters-apply>Ver retiros</button>
-        </form>
-      </aside>
+    <div class="rv__grid">
+      <div class="rv__form">
+        <section class="rv__card" aria-labelledby="h-next">
+          <h2 id="h-next">Qué pasa ahora</h2>
+          <ol class="c-time">
+            <li class="is-done"><time>Hoy</time><div><strong>Plaza reservada</strong><p data-c-paid></p></div></li>
+            <li><time>En 48 h</time><div><strong>Casa Alba Yoga te escribe</strong><p>Te darán la bienvenida y te preguntarán por dieta, nivel y hora de llegada.</p></div></li>
+            <li data-c-rest><time data-c-rest-date>12 abr 2027</time><div><strong>Pago del resto</strong><p data-c-rest-text></p></div></li>
+            <li><time data-c-start>12 may 2027</time><div><strong>Empieza tu retiro</strong><p>Recepción a partir de las 16:00 en la finca. Primera clase al atardecer.</p></div></li>
+          </ol>
+        </section>
 
-      <div class="list">
-        <div class="list__bar">
-          <p class="list__count" aria-live="polite" data-count>10 retiros</p>
-          <div class="list__tools">
-            <button class="btn btn--ghost list__filters-btn" type="button" aria-controls="filtros" aria-expanded="false" data-filters-open><svg class="ic"><use href="#i-filter"/></svg>Filtros</button>
-            <label class="sort"><span>Ordenar por</span>
-              <select data-sort>
-                <option value="rec">Recomendados</option>
-                <option value="precio-asc">Precio: de menor a mayor</option>
-                <option value="precio-desc">Precio: de mayor a menor</option>
-                <option value="nota">Mejor valorados</option>
-                <option value="dias">Duración</option>
-              </select>
-            </label>
+        <section class="rv__card" aria-labelledby="h-llegar">
+          <h2 id="h-llegar">Cómo llegar</h2>
+          <div class="c-place">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=70&auto=format&fit=crop" alt="Costa de Ibiza con agua turquesa">
+            <div>
+              <p><strong>Finca Casa Alba</strong><br>Camí de Cala Tarida, Sant Josep de sa Talaia, Ibiza</p>
+              <p class="c-muted">A 25 minutos del aeropuerto de Ibiza. El organizador puede gestionar un traslado compartido (25 € por trayecto).</p>
+              <a class="btn btn--ghost" href="#">Ver en el mapa</a>
+            </div>
           </div>
-        </div>
-        <ul class="list__items" data-list></ul>
-        <div class="empty" data-empty hidden>
-          <h2>Ningún retiro coincide con estos filtros</h2>
-          <p>Prueba con otras fechas, otro destino o un precio más amplio.</p>
-          <button class="btn btn--primary" type="button" data-clear>Quitar filtros</button>
-        </div>
+        </section>
+
+        <section class="rv__card" aria-labelledby="h-llevar">
+          <h2 id="h-llevar">Qué llevar</h2>
+          <ul class="checks c-cols">
+            <li>Ropa cómoda para practicar</li>
+            <li>Bañador y toalla de playa</li>
+            <li>Una capa de abrigo para la noche</li>
+            <li>Botella reutilizable</li>
+            <li>Protector solar</li>
+            <li>Un cuaderno, si te apetece escribir</li>
+          </ul>
+          <p class="c-muted">Esterilla, cojines y mantas los pone el retiro.</p>
+        </section>
       </div>
+
+      <aside class="sum" aria-labelledby="sum-title">
+        <div class="sum__card">
+          <div class="sum__head">
+            <img src="assets/card-4.png" alt="">
+            <div><p class="sum__place">Ibiza, España · Yoga</p><h2 id="sum-title">Amanecer en el Mediterráneo</h2><p class="sum__place">★ 4,9 · Casa Alba Yoga</p></div>
+          </div>
+          <dl class="sum__list">
+            <div><dt>Fechas</dt><dd data-s-fecha></dd></div>
+            <div><dt>Habitación</dt><dd data-s-hab></dd></div>
+            <div><dt>Personas</dt><dd data-s-pers></dd></div>
+          </dl>
+          <dl class="sum__price">
+            <div class="sum__total"><dt>Total</dt><dd data-s-total></dd></div>
+            <div><dt>Pagado</dt><dd data-s-paid></dd></div>
+            <div><dt>Pendiente</dt><dd data-s-left></dd></div>
+          </dl>
+          <div class="c-actions">
+            <button class="btn btn--primary" type="button" data-ics>Añadir al calendario</button>
+            <a class="btn btn--ghost" href="#">Escribir al organizador</a>
+            <a class="btn btn--ghost" href="#">Descargar factura</a>
+          </div>
+          <p class="sum__note">Cancelación gratuita hasta el <span data-c-cancel>12 abr 2027</span>.</p>
+        </div>
+      </aside>
     </div>
-  </section>
+
+    <section class="c-more" aria-labelledby="more-title">
+      <h2 id="more-title">Mientras tanto</h2>
+      <div class="c-more__grid">
+        <a href="articulo.html"><span class="b-tag">Blog · Guía</span><strong>Cómo prepararte para tu primer retiro</strong><span class="rec__cta">Leer<svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a href="resultados.html"><span class="b-tag">Retiros</span><strong>Descubre otros retiros para tu próxima escapada</strong><span class="rec__cta">Explorar<svg class="ic"><use href="#i-arrow"/></svg></span></a>
+        <a href="index.html"><span class="b-tag">Inicio</span><strong>Volver a la página principal</strong><span class="rec__cta">Ir al inicio<svg class="ic"><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -199,6 +187,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="resultados.js"></script>
-</body>
-</html>
+<script src="confirmacion.js"></script></body></html>

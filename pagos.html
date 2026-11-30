@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Reserva confirmada</title>
+<title>WellnessStay · Pagos seguros</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="confirmacion.css">
+<link rel="stylesheet" href="ayuda.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -65,99 +65,69 @@
     </div>
   </div>
 </header>
-<main id="main" class="rv">
-  <div class="wrap">
-    <ol class="steps" aria-label="Pasos"><li class="is-done">Retiro y fechas</li><li class="is-done">Tus datos y pago</li><li class="is-done" aria-current="step">Confirmación</li></ol>
+<main id="main">
+  <section class="page-hero h-hero" aria-labelledby="h-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="ayuda.html">Centro de ayuda</a><span aria-hidden="true">/</span><span>Pagos seguros</span></nav>
+      <h1 id="h-title">Pagos seguros</h1>
+      <p class="h-hero__lead">Pagas en WellnessStay, no al organizador. Guardamos tu dinero hasta poco antes del retiro y te protegemos si algo sale mal.</p>
+    </div>
+  </section>
 
-    <section class="c-hero" aria-labelledby="c-title">
-      <p class="done__mark" aria-hidden="true">✓</p>
-      <div>
-        <h1 id="c-title" class="rv__title">¡Reserva confirmada, <span data-c-name>Ana</span>!</h1>
-        <p class="c-hero__lead">Te esperamos en Ibiza. Hemos enviado la confirmación y la factura a <strong data-c-email>tu correo</strong>.</p>
-      </div>
-      <div class="c-code"><span>Código de reserva</span><strong data-c-code>WS-000000</strong><button class="btn btn--ghost" type="button" data-copy>Copiar</button></div>
-    </section>
+  <section class="h-body">
+    <div class="wrap h-grid">
+        <nav class="h-side" aria-label="Ayuda">
+          <a href="ayuda.html" data-k="ayuda"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
+          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
+          <a href="pagos.html" data-k="pagos" aria-current="page"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
+          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
+        </nav>
+      <div class="h-main">
+        <section class="h-card" aria-labelledby="p1">
+          <h2 id="p1">Cómo protegemos tu pago</h2>
+          <ul class="h-feats">
+            <li><svg class="ic"><use href="#i-lock"/></svg><div><strong>Conexión cifrada</strong><p>Los datos de la tarjeta viajan cifrados y nunca los guardamos en nuestros servidores.</p></div></li>
+            <li><svg class="ic"><use href="#i-users"/></svg><div><strong>Verificación 3D Secure</strong><p>Tu banco confirma cada pago con su app o un código, como en cualquier tienda segura.</p></div></li>
+            <li><svg class="ic"><use href="#i-clock"/></svg><div><strong>Pago al organizador diferido</strong><p>El organizador cobra 7 días antes del inicio, no cuando reservas.</p></div></li>
+            <li><svg class="ic"><use href="#i-star"/></svg><div><strong>Garantía de reembolso</strong><p>Si el retiro se cancela o no es lo que se anunciaba, te devolvemos el dinero.</p></div></li>
+          </ul>
+        </section>
 
-    <div class="rv__grid">
-      <div class="rv__form">
-        <section class="rv__card" aria-labelledby="h-next">
-          <h2 id="h-next">Qué pasa ahora</h2>
-          <ol class="c-time">
-            <li class="is-done"><time>Hoy</time><div><strong>Plaza reservada</strong><p data-c-paid></p></div></li>
-            <li><time>En 48 h</time><div><strong>Casa Alba Yoga te escribe</strong><p>Te darán la bienvenida y te preguntarán por dieta, nivel y hora de llegada.</p></div></li>
-            <li data-c-rest><time data-c-rest-date>12 abr 2027</time><div><strong>Pago del resto</strong><p data-c-rest-text></p></div></li>
-            <li><time data-c-start>12 may 2027</time><div><strong>Empieza tu retiro</strong><p>Recepción a partir de las 16:00 en la finca. Primera clase al atardecer.</p></div></li>
+        <section class="h-card" aria-labelledby="p2">
+          <h2 id="p2">Métodos de pago</h2>
+          <ul class="h-pay"><li>Visa</li><li>Mastercard</li><li>American Express</li><li>Apple Pay</li><li>Google Pay</li><li>Bizum</li></ul>
+          <p class="h-muted">Los precios se muestran en euros. Si tu tarjeta es de otra moneda, tu banco aplicará su cambio.</p>
+        </section>
+
+        <section class="h-card" aria-labelledby="p3">
+          <h2 id="p3">Reservar con el 30 %</h2>
+          <p>En la mayoría de los retiros puedes pagar solo una señal del 30 % al reservar. El resto se cobra automáticamente en la misma tarjeta 30 días antes del inicio, y te avisamos por correo 3 días antes.</p>
+          <ol class="h-steps">
+            <li><span><strong>Hoy:</strong> pagas el 30 % y tu plaza queda bloqueada.</span></li>
+            <li><span><strong>30 días antes:</strong> cobramos el 70 % restante.</span></li>
+            <li><span><strong>7 días antes:</strong> el organizador recibe el pago.</span></li>
           </ol>
         </section>
 
-        <section class="rv__card" aria-labelledby="h-llegar">
-          <h2 id="h-llegar">Cómo llegar</h2>
-          <div class="c-place">
-            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=70&auto=format&fit=crop" alt="Costa de Ibiza con agua turquesa">
-            <div>
-              <p><strong>Finca Casa Alba</strong><br>Camí de Cala Tarida, Sant Josep de sa Talaia, Ibiza</p>
-              <p class="c-muted">A 25 minutos del aeropuerto de Ibiza. El organizador puede gestionar un traslado compartido (25 € por trayecto).</p>
-              <a class="btn btn--ghost" href="#">Ver en el mapa</a>
-            </div>
+        <section class="h-card" aria-labelledby="p4" data-faqs>
+          <h2 id="p4">Dudas frecuentes</h2>
+          <div>
+            <details class="faq"><summary>¿Hay gastos de gestión?</summary><p>No. El precio que ves es el que pagas. La comisión la asume el organizador.</p></details>
+            <details class="faq"><summary>¿Qué pasa si falla el cobro del resto?</summary><p>Te avisamos y tienes 5 días para actualizar la tarjeta antes de que la plaza se libere.</p></details>
+            <details class="faq"><summary>¿Cómo obtengo una factura?</summary><p>Llega automáticamente al correo de la reserva. También puedes descargarla desde la confirmación.</p></details>
           </div>
         </section>
-
-        <section class="rv__card" aria-labelledby="h-llevar">
-          <h2 id="h-llevar">Qué llevar</h2>
-          <ul class="checks c-cols">
-            <li>Ropa cómoda para practicar</li>
-            <li>Bañador y toalla de playa</li>
-            <li>Una capa de abrigo para la noche</li>
-            <li>Botella reutilizable</li>
-            <li>Protector solar</li>
-            <li>Un cuaderno, si te apetece escribir</li>
-          </ul>
-          <p class="c-muted">Esterilla, cojines y mantas los pone el retiro.</p>
-        </section>
+          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
       </div>
-
-      <aside class="sum" aria-labelledby="sum-title">
-        <div class="sum__card">
-          <div class="sum__head">
-            <img src="../assets/card-4.png" alt="">
-            <div><p class="sum__place">Ibiza, España · Yoga</p><h2 id="sum-title">Amanecer en el Mediterráneo</h2><p class="sum__place">★ 4,9 · Casa Alba Yoga</p></div>
-          </div>
-          <dl class="sum__list">
-            <div><dt>Fechas</dt><dd data-s-fecha></dd></div>
-            <div><dt>Habitación</dt><dd data-s-hab></dd></div>
-            <div><dt>Personas</dt><dd data-s-pers></dd></div>
-          </dl>
-          <dl class="sum__price">
-            <div class="sum__total"><dt>Total</dt><dd data-s-total></dd></div>
-            <div><dt>Pagado</dt><dd data-s-paid></dd></div>
-            <div><dt>Pendiente</dt><dd data-s-left></dd></div>
-          </dl>
-          <div class="c-actions">
-            <button class="btn btn--primary" type="button" data-ics>Añadir al calendario</button>
-            <a class="btn btn--ghost" href="#">Escribir al organizador</a>
-            <a class="btn btn--ghost" href="#">Descargar factura</a>
-          </div>
-          <p class="sum__note">Cancelación gratuita hasta el <span data-c-cancel>12 abr 2027</span>.</p>
-        </div>
-      </aside>
     </div>
-
-    <section class="c-more" aria-labelledby="more-title">
-      <h2 id="more-title">Mientras tanto</h2>
-      <div class="c-more__grid">
-        <a href="articulo.html"><span class="b-tag">Blog · Guía</span><strong>Cómo prepararte para tu primer retiro</strong><span class="rec__cta">Leer<svg class="ic"><use href="#i-arrow"/></svg></span></a>
-        <a href="resultados.html"><span class="b-tag">Retiros</span><strong>Descubre otros retiros para tu próxima escapada</strong><span class="rec__cta">Explorar<svg class="ic"><use href="#i-arrow"/></svg></span></a>
-        <a href="index.html"><span class="b-tag">Inicio</span><strong>Volver a la página principal</strong><span class="rec__cta">Ir al inicio<svg class="ic"><use href="#i-arrow"/></svg></span></a>
-      </div>
-    </section>
-  </div>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -187,4 +157,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="confirmacion.js"></script></body></html>
+<script src="ayuda.js"></script></body></html>

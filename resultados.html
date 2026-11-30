@@ -4,20 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Cómo elegir tu primer retiro</title>
+<title>WellnessStay · Resultados</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="articulo.css">
+<link rel="stylesheet" href="resultados.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
@@ -35,7 +34,6 @@
     <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect width="19" height="19" x="2.5" y="2.5" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path d="M17 2.5h-3a5 5 0 0 0-5 5v3H6v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
@@ -48,7 +46,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -66,89 +64,103 @@
   </div>
 </header>
 <main id="main">
-  <article>
-    <header class="page-hero a-hero">
-      <div class="wrap a-narrow">
-        <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>Guías</span></nav>
-        <p class="b-tag">Guía · Primer retiro</p>
-        <h1>Cómo elegir tu primer retiro sin equivocarte</h1>
-        <p class="a-lead">Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar. Todo lo que nos hubiera gustado saber la primera vez.</p>
-        <div class="a-by">
-          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=160&q=70&auto=format&fit=crop" alt="">
-          <p><strong>Lucía Romero</strong><span>18 nov 2026 · 8 min de lectura</span></p>
-          <button class="btn btn--ghost" type="button" data-share><svg class="ic"><use href="#i-share"/></svg><span>Compartir</span></button>
-        </div>
-      </div>
-      <div class="wrap">
-        <figure class="a-cover"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1600&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza al atardecer"><figcaption>Una terraza al atardecer: el escenario que muchos imaginan antes de su primer retiro.</figcaption></figure>
-      </div>
-    </header>
+  <section class="page-hero r-hero" aria-labelledby="r-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Retiros</span></nav>
+      <h1 id="r-title" data-title>Todos los retiros</h1>
 
-    <div class="a-body">
-      <div class="wrap a-narrow a-prose">
-        <p>Reservar un primer retiro da un poco de vértigo. Hay cientos de opciones, las fotos se parecen y cuesta saber si lo que necesitas es yoga, silencio, comida sana o simplemente desaparecer unos días. Esta guía resume lo que nos cuentan cada semana quienes vuelven de su primer retiro.</p>
+      <form class="search search--inline" role="search" aria-label="Buscar retiros" data-search>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-pin"/></svg>Destino</span>
+          <input type="text" name="destino" placeholder="¿Adónde quieres ir?" autocomplete="off">
+        </label>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-cal"/></svg>Fechas</span>
+          <select name="fechas"><option>Cualquier fecha</option><option>Este mes</option><option>Próximo mes</option><option>Próximos 3 meses</option></select>
+        </label>
+        <label class="search__field">
+          <span class="search__label"><svg class="ic"><use href="#i-leaf"/></svg>Tipo de retiro</span>
+          <select name="tipo" data-type-select>
+            <option value="">Todos los tipos</option><option>Yoga</option><option>Meditación</option><option>Detox</option><option value="Naturaleza">Retiros de naturaleza</option><option>Spa</option><option>Healthy Ageing</option>
+          </select>
+        </label>
+        <button class="btn btn--primary search__submit" type="submit"><svg class="ic"><use href="#i-search"/></svg>Buscar</button>
+      </form>
 
-        <h2>1. Empieza por la duración, no por el destino</h2>
-        <p>Para una primera vez, entre tres y cinco días suele ser lo ideal. Es tiempo suficiente para que el cuerpo cambie de ritmo, pero no tanto como para que la experiencia se haga cuesta arriba si algo no encaja.</p>
-        <ul>
-          <li><strong>2–3 días:</strong> perfecto para probar sin pedir vacaciones.</li>
-          <li><strong>4–6 días:</strong> el punto medio; da tiempo a desconectar de verdad.</li>
-          <li><strong>7 días o más:</strong> mejor cuando ya sabes qué tipo de práctica te funciona.</li>
-        </ul>
-
-        <h2>2. Elige la práctica según lo que necesitas</h2>
-        <p>Un retiro de yoga y uno de meditación pueden parecer lo mismo en las fotos, pero el día a día es muy distinto. Si te cuesta estar quieto, el yoga o los retiros de naturaleza son una buena puerta de entrada. Si lo que buscas es parar la cabeza, la meditación o el mindfulness te darán más.</p>
-
-        <blockquote class="a-quote"><p>«Lo que más me sorprendió fue lo poco que eché de menos el móvil. Al tercer día ni lo buscaba.»</p><footer>Andrés, tras su primer retiro en Tulum</footer></blockquote>
-
-        <h2>3. Fíjate en el tamaño del grupo</h2>
-        <p>Los grupos de menos de 15 personas permiten que el profesor te corrija y que conozcas a los demás sin agobio. Si eres introvertido, pregunta si hay tiempo libre en el programa y si las comidas son compartidas.</p>
-
-        <aside class="a-retreat" aria-label="Retiro recomendado">
-          <a href="retiro.html">
-            <img src="../assets/card-4.png" alt="">
-            <span>
-              <span class="b-tag">Ideal para empezar</span>
-              <strong>Amanecer en el Mediterráneo</strong>
-              <span class="a-retreat__meta">Ibiza · Yoga · 5 días · grupos de 14</span>
-              <span class="price">desde <strong>890 €</strong></span>
-            </span>
-            <span class="rec__cta">Ver retiro<svg class="ic"><use href="#i-arrow"/></svg></span>
-          </a>
-        </aside>
-
-        <h2>4. Lo que conviene preguntar antes de reservar</h2>
-        <ol>
-          <li>¿Las actividades son obligatorias u opcionales?</li>
-          <li>¿Qué nivel se necesita y hay alternativas más suaves?</li>
-          <li>¿Cómo es la habitación y con quién se comparte?</li>
-          <li>¿Qué política de cancelación tiene?</li>
-          <li>¿Se adaptan a dietas o alergias?</li>
-        </ol>
-        <p>En WellnessStay puedes escribir al organizador desde la ficha de cada retiro, y suelen responder en menos de un día.</p>
-
-        <h2>5. Llega sin expectativas (o con pocas)</h2>
-        <p>El mejor consejo que escuchamos una y otra vez: no intentes aprovecharlo todo. Un retiro no es un examen. Si un día prefieres dormir la siesta en vez de ir al taller, también vale.</p>
-
-        <footer class="a-foot">
-          <div class="a-tags"><a class="chip" href="resultados.html?tipo=Yoga">Yoga</a><a class="chip" href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a><a class="chip" href="blog.html">Primer retiro</a></div>
-          <div class="a-author">
-            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=70&auto=format&fit=crop" alt="">
-            <div><strong>Lucía Romero</strong><p>Editora de WellnessStay. Ha probado más de cuarenta retiros y todavía se emociona con el primero.</p></div>
-          </div>
-        </footer>
+      <div class="type-chips" role="group" aria-label="Tipo de retiro" data-chips>
+        <button class="chip" type="button" data-type="" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Todos</button>
+        <button class="chip" type="button" data-type="Yoga" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>Yoga</button>
+        <button class="chip" type="button" data-type="Meditación" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg>Meditación</button>
+        <button class="chip" type="button" data-type="Detox" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Detox</button>
+        <button class="chip" type="button" data-type="Naturaleza" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-mountain"/></svg>Naturaleza</button>
+        <button class="chip" type="button" data-type="Spa" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg>Spa</button>
+        <button class="chip" type="button" data-type="Healthy Ageing" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Healthy Ageing</button>
       </div>
     </div>
-  </article>
+  </section>
 
-  <section class="section b-list" aria-labelledby="rel-title">
-    <div class="wrap">
-      <div class="section__head"><h2 id="rel-title">Sigue leyendo</h2><a class="btn btn--ghost" href="blog.html">Todos los artículos</a></div>
-      <ul class="b-grid">
-        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
-        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Qué meter en la maleta para un retiro en la naturaleza</h3><p class="b-meta">24 sep 2026 · 4 min</p></a></li>
-        <li><a href="articulo.html"><img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
-      </ul>
+  <section class="results" aria-label="Resultados">
+    <div class="wrap results__grid">
+      <aside class="filters" id="filtros" data-filters aria-label="Filtros">
+        <div class="filters__head">
+          <h2>Filtros</h2>
+          <button class="filters__close icon-btn" type="button" aria-label="Cerrar filtros" data-filters-close><svg class="ic"><use href="#i-x"/></svg></button>
+        </div>
+        <form data-filter-form>
+          <fieldset>
+            <legend>Destino</legend>
+            <label><input type="checkbox" name="region" value="espana">España</label>
+            <label><input type="checkbox" name="region" value="centro">México y Centroamérica</label>
+            <label><input type="checkbox" name="region" value="sur">Sudamérica</label>
+            <label><input type="checkbox" name="region" value="asia">Asia</label>
+          </fieldset>
+          <fieldset>
+            <legend>Duración</legend>
+            <label><input type="checkbox" name="dur" value="corto">Hasta 3 días</label>
+            <label><input type="checkbox" name="dur" value="medio">De 4 a 6 días</label>
+            <label><input type="checkbox" name="dur" value="largo">7 días o más</label>
+          </fieldset>
+          <fieldset>
+            <legend>Precio máximo</legend>
+            <label><input type="radio" name="precio" value="" checked>Cualquiera</label>
+            <label><input type="radio" name="precio" value="600">Hasta 600 €</label>
+            <label><input type="radio" name="precio" value="1000">Hasta 1.000 €</label>
+            <label><input type="radio" name="precio" value="1500">Hasta 1.500 €</label>
+          </fieldset>
+          <fieldset>
+            <legend>Valoración</legend>
+            <label><input type="radio" name="nota" value="" checked>Cualquiera</label>
+            <label><input type="radio" name="nota" value="4.8">4,8 o más</label>
+            <label><input type="radio" name="nota" value="4.9">4,9 o más</label>
+          </fieldset>
+          <button class="btn btn--ghost filters__reset" type="reset">Quitar filtros</button>
+          <button class="btn btn--primary filters__apply" type="button" data-filters-apply>Ver retiros</button>
+        </form>
+      </aside>
+
+      <div class="list">
+        <div class="list__bar">
+          <p class="list__count" aria-live="polite" data-count>10 retiros</p>
+          <div class="list__tools">
+            <button class="btn btn--ghost list__filters-btn" type="button" aria-controls="filtros" aria-expanded="false" data-filters-open><svg class="ic"><use href="#i-filter"/></svg>Filtros</button>
+            <label class="sort"><span>Ordenar por</span>
+              <select data-sort>
+                <option value="rec">Recomendados</option>
+                <option value="precio-asc">Precio: de menor a mayor</option>
+                <option value="precio-desc">Precio: de mayor a menor</option>
+                <option value="nota">Mejor valorados</option>
+                <option value="dias">Duración</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <ul class="list__items" data-list></ul>
+        <div class="empty" data-empty hidden>
+          <h2>Ningún retiro coincide con estos filtros</h2>
+          <p>Prueba con otras fechas, otro destino o un precio más amplio.</p>
+          <button class="btn btn--primary" type="button" data-clear>Quitar filtros</button>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -157,7 +169,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -187,4 +199,6 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="articulo.js"></script></body></html>
+<script src="resultados.js"></script>
+</body>
+</html>
