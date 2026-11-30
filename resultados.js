@@ -1,9 +1,9 @@
 // Página de resultados · datos de ejemplo
 const U = (id) => `https://images.unsplash.com/photo-${id}?w=900&q=75&auto=format&fit=crop`;
 const RETIROS = [
-  { t: "Amanecer en el Mediterráneo", lugar: "Ibiza, España", region: "espana", tipo: "Yoga", dias: 5, fechas: "12–17 may", nota: 4.9, opiniones: 128, precio: 890, img: "../assets/card-4.png", alt: "Terraza con esterillas de yoga al amanecer frente al mar",
+  { t: "Amanecer en el Mediterráneo", lugar: "Ibiza, España", region: "espana", tipo: "Yoga", dias: 5, fechas: "12–17 may", nota: 4.9, opiniones: 128, precio: 890, img: "assets/card-4.png", alt: "Terraza con esterillas de yoga al amanecer frente al mar",
     desc: "Cinco días de yoga frente al mar en una casa blanca de Ibiza. Vinyasa al amanecer, cocina de huerto y atardeceres tranquilos en la terraza." },
-  { t: "Yoga frente al mar Caribe", lugar: "Tulum, México", region: "centro", tipo: "Yoga", dias: 7, fechas: "3–10 jun", nota: 4.9, opiniones: 412, precio: 1350, img: "../assets/card-2.jpg", alt: "Grupo practicando la postura del árbol en una playa",
+  { t: "Yoga frente al mar Caribe", lugar: "Tulum, México", region: "centro", tipo: "Yoga", dias: 7, fechas: "3–10 jun", nota: 4.9, opiniones: 412, precio: 1350, img: "assets/card-2.jpg", alt: "Grupo practicando la postura del árbol en una playa",
     desc: "Una semana entre la playa y la selva maya. Yoga al amanecer, baños en cenotes y tardes lentas junto al Caribe." },
   { t: "Silencio en el Valle Sagrado", lugar: "Valle Sagrado, Perú", region: "sur", tipo: "Meditación", dias: 7, fechas: "2–9 jun", nota: 4.8, opiniones: 86, precio: 1240, img: U("1506126613408-eca07ce68773"), alt: "Persona meditando en una terraza de madera al atardecer",
     desc: "Siete días de meditación en silencio en los Andes. Caminatas entre terrazas incas, comida sencilla y una ceremonia de cacao para cerrar." },
@@ -15,9 +15,9 @@ const RETIROS = [
     desc: "Cuatro días de montaña para cuidar cuerpo y mente. Caminatas conscientes, talleres de atención plena y escritura junto a la chimenea." },
   { t: "Reset detox junto al volcán", lugar: "Lanzarote, España", region: "espana", tipo: "Detox", dias: 4, fechas: "4–8 jul", nota: 4.7, opiniones: 102, precio: 720, img: U("1512621776951-a57141f2eefd"), alt: "Bol de verduras frescas y legumbres",
     desc: "Un reset de cuatro días entre volcanes. Zumos verdes, cocina viva y paseos por el malpaís para volver con energía." },
-  { t: "El jardín del silencio", lugar: "Ubud, Bali", region: "asia", tipo: "Meditación", dias: 8, fechas: "10–18 jul", nota: 4.7, opiniones: 241, precio: 1490, img: "../assets/card-3.jpg", alt: "Jardín tropical con un cenador de madera",
+  { t: "El jardín del silencio", lugar: "Ubud, Bali", region: "asia", tipo: "Meditación", dias: 8, fechas: "10–18 jul", nota: 4.7, opiniones: 241, precio: 1490, img: "assets/card-3.jpg", alt: "Jardín tropical con un cenador de madera",
     desc: "Ocho días de calma en un jardín tropical de Bali. Meditación al amanecer, clases de respiración y baños de sonido." },
-  { t: "La laguna de los siete colores", lugar: "Bacalar, México", region: "centro", tipo: "Healthy Ageing", dias: 5, fechas: "15–20 jul", nota: 4.8, opiniones: 57, precio: 960, img: "../assets/card-1.jpg", alt: "Superficie del mar en calma en tonos turquesa",
+  { t: "La laguna de los siete colores", lugar: "Bacalar, México", region: "centro", tipo: "Healthy Ageing", dias: 5, fechas: "15–20 jul", nota: 4.8, opiniones: 57, precio: 960, img: "assets/card-1.jpg", alt: "Superficie del mar en calma en tonos turquesa",
     desc: "Cinco días junto a una laguna de aguas turquesa. Kayak al amanecer, baños tranquilos y meditación guiada al anochecer." },
   { t: "Noches de estrellas en Atacama", lugar: "San Pedro de Atacama, Chile", region: "sur", tipo: "Naturaleza", dias: 5, fechas: "1–6 ago", nota: 4.8, opiniones: 207, precio: 980, img: U("1519681393784-d120267933ba"), alt: "Cielo estrellado sobre montañas nevadas",
     desc: "Cinco días en el desierto más seco del mundo. Paseos por el salar, tardes de lectura y noches mirando las estrellas." },

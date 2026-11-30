@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>WellnessStay · Blog</title>
+<title>WellnessStay · Tarjeta regalo</title>
 <meta name="description" content="Encuentra y reserva retiros de yoga, meditación, detox, naturaleza, spa y healthy ageing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="blog.css">
+<link rel="stylesheet" href="tarjeta.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,7 +48,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="../assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="resultados.html?tipo=Yoga">Yoga</a>
       <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
@@ -66,73 +66,112 @@
   </div>
 </header>
 <main id="main">
-  <section class="page-hero page-hero--feature b-hero" aria-labelledby="b-title">
+  <section class="page-hero page-hero--feature" aria-labelledby="t-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Blog</span></nav>
-      <div class="b-hero__head">
-        <h1 id="b-title">Blog</h1>
-        <p>Ideas para bajar el ritmo, guías de destinos y lo que aprendemos de los organizadores con los que trabajamos.</p>
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Tarjeta regalo</span></nav>
+      <div class="t-hero">
+        <div>
+          <h1 id="t-title">Regala unos días para parar</h1>
+          <p class="t-hero__lead">Una tarjeta regalo válida en todos los retiros de WellnessStay durante dos años. La recibe por correo el día que tú elijas.</p>
+          <a class="btn btn--primary" href="#crear">Crear tarjeta</a>
+        </div>
+        <div class="gift gift--dawn" aria-hidden="true">
+          <span class="gift__brand">WellnessStay</span>
+          <p class="gift__amount">150 €</p>
+          <p class="gift__to">Para alguien especial</p>
+        </div>
       </div>
-
-      <article class="b-feat">
-        <a href="articulo.html" class="b-feat__link">
-          <div class="b-feat__media"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza al atardecer"></div>
-          <div class="b-feat__body">
-            <p class="b-tag">Guía · Primer retiro</p>
-            <h2>Cómo elegir tu primer retiro sin equivocarte</h2>
-            <p>Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar. Todo lo que nos hubiera gustado saber la primera vez.</p>
-            <p class="b-meta">Lucía Romero · 18 nov 2026 · 8 min de lectura</p>
-            <span class="rec__cta">Leer artículo<svg class="ic"><use href="#i-arrow"/></svg></span>
-          </div>
-        </a>
-      </article>
     </div>
   </section>
 
-  <section class="section b-list" aria-labelledby="b-list-title">
+  <section class="section b-list" id="crear" aria-labelledby="crear-title">
     <div class="wrap">
-      <div class="b-bar">
-        <h2 id="b-list-title">Últimos artículos</h2>
-        <div class="type-chips" role="group" aria-label="Filtrar por tema" data-b-chips>
-          <button class="chip" type="button" data-cat="" aria-pressed="true">Todos</button>
-          <button class="chip" type="button" data-cat="guias" aria-pressed="false">Guías</button>
-          <button class="chip" type="button" data-cat="destinos" aria-pressed="false">Destinos</button>
-          <button class="chip" type="button" data-cat="practica" aria-pressed="false">Práctica</button>
-          <button class="chip" type="button" data-cat="cocina" aria-pressed="false">Cocina</button>
-          <button class="chip" type="button" data-cat="organizadores" aria-pressed="false">Organizadores</button>
-        </div>
-      </div>
+      <div class="section__head"><div><h2 id="crear-title">Crea tu tarjeta</h2><p>Elige importe y diseño, y añade un mensaje personal.</p></div></div>
+      <div class="rv__grid" data-flow>
+        <form class="rv__form" data-gift novalidate>
+          <section class="rv__card" aria-labelledby="g1">
+            <h2 id="g1"><span>1</span>Importe</h2>
+            <div class="type-chips" role="radiogroup" aria-label="Importe" data-amounts>
+              <label class="t-opt"><input type="radio" name="importe" value="100"><span>100 €</span></label>
+              <label class="t-opt"><input type="radio" name="importe" value="150" checked><span>150 €</span></label>
+              <label class="t-opt"><input type="radio" name="importe" value="300"><span>300 €</span></label>
+              <label class="t-opt"><input type="radio" name="importe" value="500"><span>500 €</span></label>
+              <label class="t-opt"><input type="radio" name="importe" value="otro"><span>Otro importe</span></label>
+            </div>
+            <label class="fld" data-other hidden><span>Importe (de 50 a 2.000 €)</span><input type="number" name="otro" min="50" max="2000" step="10" inputmode="numeric" placeholder="Ej.: 220"></label>
+          </section>
 
-      <ul class="b-grid" data-b-grid>
-        <li data-cat="destinos"><a href="articulo.html"><img src="../assets/card-2.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Cinco retiros frente al Caribe para el invierno</h3><p class="b-meta">12 nov 2026 · 6 min</p></a></li>
-        <li data-cat="practica"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
-        <li data-cat="cocina"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Cocina</p><h3>El desayuno de huerto de Casa Alba, paso a paso</h3><p class="b-meta">29 oct 2026 · 5 min</p></a></li>
-        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
-        <li data-cat="destinos"><a href="articulo.html"><img src="../assets/card-3.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Ubud más allá de las fotos: una semana de silencio</h3><p class="b-meta">15 oct 2026 · 9 min</p></a></li>
-        <li data-cat="organizadores"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Organizadores</p><h3>Qué hace que un grupo pequeño funcione</h3><p class="b-meta">8 oct 2026 · 6 min</p></a></li>
-        <li data-cat="practica"><a href="articulo.html"><img src="../assets/card-1.jpg" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Respirar como en el agua: ejercicios para la ansiedad</h3><p class="b-meta">1 oct 2026 · 5 min</p></a></li>
-        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Qué meter en la maleta para un retiro en la naturaleza</h3><p class="b-meta">24 sep 2026 · 4 min</p></a></li>
-        <li data-cat="destinos"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Atacama de noche: retiros bajo las estrellas</h3><p class="b-meta">17 sep 2026 · 6 min</p></a></li>
-      </ul>
-      <div class="b-more"><button class="btn btn--ghost" type="button">Cargar más artículos</button></div>
-    </div>
-  </section>
+          <section class="rv__card" aria-labelledby="g2">
+            <h2 id="g2"><span>2</span>Diseño</h2>
+            <div class="t-designs" role="radiogroup" aria-label="Diseño">
+              <label><input type="radio" name="diseno" value="dawn" checked><span class="gift gift--mini gift--dawn"></span><b>Amanecer</b></label>
+              <label><input type="radio" name="diseno" value="morning"><span class="gift gift--mini gift--morning"></span><b>Mañana</b></label>
+              <label><input type="radio" name="diseno" value="afternoon"><span class="gift gift--mini gift--afternoon"></span><b>Tarde</b></label>
+            </div>
+          </section>
 
-  <section class="section section--tight" aria-labelledby="news-title">
-    <div class="wrap">
-      <div class="news">
-        <div class="news__copy">
-          <h2 id="news-title">Los artículos nuevos, en tu correo</h2>
-          <p>Un correo al mes con lo último del blog y retiros que encajan con lo que lees.</p>
-        </div>
-        <form class="news__form" novalidate data-news>
-          <label class="sr-only" for="news-email">Tu correo electrónico</label>
-          <div class="news__row">
-            <input id="news-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required aria-describedby="news-msg">
-            <button class="btn btn--light" type="submit">Apuntarme</button>
-          </div>
-          <p class="news__msg" id="news-msg" aria-live="polite">Puedes darte de baja cuando quieras. Lee nuestra <a href="#">política de privacidad</a>.</p>
+          <section class="rv__card" aria-labelledby="g3">
+            <h2 id="g3"><span>3</span>Para quién es</h2>
+            <div class="fields">
+              <label class="fld"><span>Nombre de quien la recibe</span><input name="para" required></label>
+              <label class="fld"><span>Su correo electrónico</span><input type="email" name="email" required></label>
+              <label class="fld"><span>Tu nombre</span><input name="de" autocomplete="name" required></label>
+              <label class="fld"><span>Fecha de envío</span><input type="date" name="fecha" required></label>
+              <label class="fld fld--full"><span>Mensaje <em>(opcional, 200 caracteres)</em></span><textarea name="msg" rows="3" maxlength="200" placeholder="Para que por fin te tomes esos días"></textarea></label>
+            </div>
+          </section>
+
+          <label class="terms"><input type="checkbox" name="terms" required><span>Acepto las <a href="#">condiciones de la tarjeta regalo</a>.</span></label>
+          <p class="rv__error" data-error aria-live="polite"></p>
+          <button class="btn btn--primary rv__cta" type="submit" data-cta>Comprar tarjeta</button>
         </form>
+
+        <aside class="sum" aria-labelledby="prev-title">
+          <div class="sum__card">
+            <h2 id="prev-title" class="sr-only">Vista previa</h2>
+            <div class="gift gift--dawn" data-preview>
+              <span class="gift__brand">WellnessStay</span>
+              <p class="gift__amount" data-p-amount>150 €</p>
+              <p class="gift__to" data-p-to>Para alguien especial</p>
+            </div>
+            <p class="t-msg" data-p-msg hidden></p>
+            <dl class="sum__list">
+              <div><dt>Envío</dt><dd data-p-date>Hoy, por correo</dd></div>
+              <div><dt>Validez</dt><dd>2 años</dd></div>
+            </dl>
+            <dl class="sum__price">
+              <div class="sum__total"><dt>Total</dt><dd data-p-total>150 €</dd></div>
+            </dl>
+            <p class="sum__note">Sin gastos de gestión. Se puede usar en varias reservas hasta agotar el saldo.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="rv__card t-done" data-done hidden tabindex="-1">
+        <p class="done__mark" aria-hidden="true">✓</p>
+        <h2>¡Tarjeta lista!</h2>
+        <p>Enviaremos la tarjeta de <strong data-d-amount></strong> a <strong data-d-email></strong> el <strong data-d-date></strong>. Te mandaremos una copia a ti.</p>
+        <div class="done__actions"><a class="btn btn--primary" href="index.html">Volver al inicio</a><a class="btn btn--ghost" href="tarjeta.html">Regalar otra</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="how-title">
+    <div class="wrap t-how">
+      <div>
+        <h2 id="how-title">Cómo funciona</h2>
+        <ol class="h-steps">
+          <li><span><strong>Eliges importe y diseño</strong> y escribes un mensaje.</span></li>
+          <li><span><strong>La enviamos por correo</strong> el día que elijas, con un código único.</span></li>
+          <li><span><strong>Quien la recibe reserva</strong> cualquier retiro e introduce el código al pagar.</span></li>
+        </ol>
+      </div>
+      <div data-faqs>
+        <h2>Dudas frecuentes</h2>
+        <details class="faq"><summary>¿Puede usarse en cualquier retiro?</summary><p>Sí, en todos los retiros de la web, en cualquier país y fecha.</p></details>
+        <details class="faq"><summary>¿Y si el retiro cuesta más que la tarjeta?</summary><p>Se paga la diferencia con tarjeta al reservar. Si cuesta menos, el saldo restante sigue disponible.</p></details>
+        <details class="faq"><summary>¿Se puede devolver?</summary><p>Tienes 14 días desde la compra para pedir el reembolso si todavía no se ha usado.</p></details>
+        <details class="faq"><summary>¿Puedo imprimirla?</summary><p>Sí. El correo incluye un PDF listo para imprimir y regalar en mano.</p></details>
       </div>
     </div>
   </section>
@@ -142,7 +181,7 @@
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
-        <img src="../assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
+        <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
         <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
@@ -172,4 +211,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="blog.js"></script></body></html>
+<script src="tarjeta.js"></script></body></html>
