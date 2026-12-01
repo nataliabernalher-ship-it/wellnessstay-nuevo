@@ -10,13 +10,13 @@ Frontmatter mínimo:
 - `descripcionSeo` (opcional)
 - `imagenDestacada` (ruta bajo `/assets/...`; las imágenes nuevas de cada post van en `assets/blog/<slug>/`)
 
-Los borradores del Post-Blog se guardan en `/borradores` (fuera de esta carpeta) para no publicarse solos.
+Los borradores del Post-Blog se guardan también en `articulos/` con `borrador: true` (el generador no los lista como publicados).
 
 ## Flujo de publicación
 
-1. Borrador en `borradores/` (md) → revisión.
-2. Aprobado → `content/articulos/<slug>.md`, imágenes en `assets/blog/<slug>/`.
-3. Publicación → se genera la página HTML con la plantilla de `articulo.html`.
+1. Borrador en `content/articulos/<slug>.md` con `borrador: true` → revisión.
+2. Aprobado → quitar `borrador` / publicar y colocar imágenes en `assets/blog/<slug>/`.
+3. Publicación web → se genera la página HTML con la plantilla de `articulo.html`.
 
-`content/` y `borradores/` están en `.vercelignore`: viven en el repo pero no se publican en la web.
+`content/` está en `.vercelignore`: vive en el repo pero no se despliega como estático crudo.
 No crees nunca una carpeta `public/` en la raíz: Vercel pasaría a servir solo esa carpeta y la web daría 404.
