@@ -3,7 +3,6 @@ titulo: "Los 5 mejores balnearios de España para una escapada termal"
 ruta: "/blog/los-mejores-balnearios-en-espana"
 tipo: "articulo"
 categoria: "spa"
-borrador: false
 descripcionSeo: "Cinco balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar."
 imagenDestacada: "/assets/blog/los-mejores-balnearios-en-espana/archena.jpg"
 imagenesAdicionales:
