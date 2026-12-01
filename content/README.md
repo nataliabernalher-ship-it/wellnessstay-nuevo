@@ -8,6 +8,6 @@ Frontmatter mínimo:
 - `titulo`
 - `ruta` (ruta pública, p. ej. `/blog/mi-slug`)
 - `descripcionSeo` (opcional)
-- `imagenDestacada` (ruta bajo `/media/...` → archivo en `public/media/...`)
+- `imagenDestacada` (ruta bajo `/media/...` → archivo en `media/...`)
 
 Los borradores del Post-Blog se guardan en `/borradores` (fuera de esta carpeta) para no publicarse solos.
