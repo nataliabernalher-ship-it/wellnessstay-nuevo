@@ -3,7 +3,7 @@
   const nav = document.querySelector("[data-nav]");
   const menuBtn = document.querySelector(".nav__menu");
   const page = location.pathname.split("/").pop() || "index.html";
-  const blogPages = ["blog.html", "articulo.html"];
+  const blogPages = ["index.html", "articulo.html"];
 
   // Menú móvil: se construye a partir de los enlaces de escritorio
   let panel;
@@ -24,7 +24,7 @@
       </nav>
       <div class="mnav__actions">
         ${saved ? `<a class="btn btn--ghost" href="${saved.getAttribute("href")}"><svg class="ic"><use href="#i-heart"/></svg>Guardados</a>` : ""}
-        ${login ? `<a class="btn btn--primary" href="${login.getAttribute("href")}"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>` : ""}
+        ${login ? `<a class="btn btn--primary" href="${login.getAttribute("href")}">${login.innerHTML}</a>` : ""}
       </div>`;
     nav.after(panel);
     menuBtn.setAttribute("aria-controls", panel.id);
@@ -48,13 +48,13 @@
   }
 
   const links = () => document.querySelectorAll(".nav__links a, .mnav__links a");
-  window.markNav = (tipo = new URLSearchParams(location.search).get("tipo") || "") => {
+  window.markNav = (tipo = new URLSearchParams(location.search).get("tipo") || "", cat = new URLSearchParams(location.search).get("cat") || "") => {
     links().forEach((a) => {
       const url = new URL(a.getAttribute("href"), location.href);
-      const target = url.pathname.split("/").pop();
+      const target = url.pathname.split("/").pop() || "index.html";
       const on = target === "resultados.html"
         ? page === "resultados.html" && tipo !== "" && url.searchParams.get("tipo") === tipo
-        : target === "blog.html" ? blogPages.includes(page) : target === page;
+        : target === "index.html" ? blogPages.includes(page) && (url.searchParams.get("cat") || "") === (page === "index.html" ? cat : "") : target === page;
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     });
   };

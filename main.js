@@ -8,6 +8,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
 
 // Carrusel de recomendados
 const rail = document.querySelector("[data-rail]");
+if (rail)
 document.querySelectorAll("[data-scroll]").forEach((btn) => {
   btn.addEventListener("click", () => {
     const card = rail.querySelector(".rec");
@@ -42,7 +43,7 @@ document.querySelectorAll(".fav").forEach((btn) => {
 
 // Buscador (demo)
 const search = document.querySelector("[data-search]");
-search.addEventListener("submit", (e) => {
+search?.addEventListener("submit", (e) => {
   e.preventDefault();
   const t = search.querySelector("[name=tipo]").value;
   const map = { "Todos los tipos": "", "Retiros de naturaleza": "Naturaleza" };

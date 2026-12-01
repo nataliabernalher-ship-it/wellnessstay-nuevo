@@ -555,3 +555,6 @@ body.has-mnav { overflow: hidden; }
   .row .price { grid-column: 3; }
   .row__rank { font-size: 26px; }
 }
+
+/* Home editorial: botones del hero */
+.hero__ctas { display: flex; flex-wrap: wrap; gap: var(--space-12); margin-top: var(--space-20); }

@@ -51,17 +51,15 @@
   <div class="wrap nav__inner">
     <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
-      <a href="resultados.html?tipo=Yoga">Yoga</a>
-      <a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a>
-      <a href="resultados.html?tipo=Detox">Detox</a>
-      <a href="resultados.html?tipo=Naturaleza">Naturaleza</a>
-      <a href="resultados.html?tipo=Spa">Spa</a>
-      <a href="resultados.html?tipo=Healthy%20Ageing">Healthy Ageing</a>
-      <a href="blog.html">Inspiración</a>
+      <a href="./">Blog</a>
+      <a href="./?cat=guias">Guías</a>
+      <a href="./?cat=destinos">Destinos</a>
+      <a href="./?cat=practica">Práctica</a>
+      <a href="./?cat=cocina">Cocina</a>
+      <a href="quienes.html">Quiénes somos</a>
     </nav>
     <div class="nav__actions">
-      <a class="icon-btn" href="#" aria-label="Retiros guardados"><svg class="ic"><use href="#i-heart"/></svg></a>
-      <a class="btn btn--ghost nav__login" href="login.html"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>
+      <a class="btn btn--primary nav__login" href="./#newsletter">Suscríbete</a>
       <button class="icon-btn nav__menu" type="button" aria-label="Abrir menú"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -69,7 +67,7 @@
 <main id="main">
   <section class="page-hero h-hero" aria-labelledby="h-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="ayuda.html">Centro de ayuda</a><span aria-hidden="true">/</span><span>Contacto</span></nav>
+      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Contacto</span></nav>
       <h1 id="h-title">Hablemos</h1>
       <p class="h-hero__lead">Un equipo de personas reales, en español, todos los días de 9:00 a 21:00 (hora de España).</p>
     </div>
@@ -77,17 +75,15 @@
 
   <section class="h-body">
     <div class="wrap h-grid">
-        <nav class="h-side" aria-label="Ayuda">
-          <a href="ayuda.html" data-k="ayuda"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
-          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
-          <a href="pagos.html" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
-          <a href="contacto.html" data-k="contacto" aria-current="page"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
+        <nav class="h-side" aria-label="WellnessStay">
+          <a href="./"><svg class="ic"><use href="#i-search"/></svg>Blog</a>
+          <a href="quienes.html"><svg class="ic"><use href="#i-globe"/></svg>Quiénes somos</a>
+          <a href="contacto.html" aria-current="page"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
         </nav>
       <div class="h-main">
         <ul class="h-channels">
           <li><svg class="ic"><use href="#i-users"/></svg><strong>Correo</strong><p>Respondemos en menos de 24 horas.</p><a href="mailto:hola@wellnessstay.example">hola@wellnessstay.example</a></li>
           <li><svg class="ic"><use href="#i-globe"/></svg><strong>Chat</strong><p>Respuesta en unos minutos, de 9:00 a 21:00.</p><a href="#">Abrir chat</a></li>
-          <li><svg class="ic"><use href="#i-clock"/></svg><strong>Teléfono</strong><p>Para urgencias durante tu retiro.</p><a href="tel:+34900000000">+34 900 000 000</a></li>
         </ul>
 
         <form class="h-card" data-contact novalidate aria-labelledby="f-title">
@@ -95,8 +91,7 @@
           <div class="fields">
             <label class="fld"><span>Nombre</span><input name="nombre" autocomplete="name" required></label>
             <label class="fld"><span>Correo electrónico</span><input type="email" name="email" autocomplete="email" required></label>
-            <label class="fld"><span>Tema</span><select name="tema"><option>Una reserva que ya tengo</option><option>Cancelar o cambiar fechas</option><option>Pagos y facturas</option><option>Elegir un retiro</option><option>Soy organizador</option><option>Otro</option></select></label>
-            <label class="fld"><span>Código de reserva <em>(si tienes)</em></span><input name="codigo" placeholder="WS-XXXXXX"></label>
+            <label class="fld"><span>Tema</span><select name="tema"><option>Sugerir un tema para el blog</option><option>Colaborar o escribir con nosotros</option><option>Soy organizador de retiros</option><option>Prensa y alianzas</option><option>Otro</option></select></label>
             <label class="fld fld--full"><span>Mensaje</span><textarea name="msg" rows="5" required></textarea></label>
           </div>
           <label class="terms"><input type="checkbox" name="terms" required><span>Acepto la <a href="#">política de privacidad</a>.</span></label>
@@ -108,7 +103,7 @@
         <section class="h-card" aria-labelledby="o-title">
           <h2 id="o-title">Oficina</h2>
           <p>WellnessStay · Calle de ejemplo 12, 28001 Madrid, España</p>
-          <p class="h-muted">No atendemos visitas sin cita. Si eres organizador y quieres publicar, ve a <a href="publica.html"><u>Publica tu retiro</u></a>.</p>
+          <p class="h-muted">No atendemos visitas sin cita. Si organizas retiros, escríbenos eligiendo «Soy organizador de retiros».</p>
         </section>
       </div>
     </div>
@@ -120,7 +115,7 @@
     <div class="footer__top">
       <div class="footer__brand">
         <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
-        <p>El marketplace de retiros de bienestar en español. Reserva directamente con organizadores y centros de todo el mundo.</p>
+        <p>Guías, destinos e ideas para bajar el ritmo. El blog de retiros de bienestar en español.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
           <a class="icon-btn icon-btn--line" href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
@@ -128,22 +123,17 @@
           <a class="icon-btn icon-btn--line" href="#" aria-label="Pinterest"><svg class="ic"><use href="#i-pinterest"/></svg></a>
         </div>
       </div>
-      <nav class="footer__col" aria-label="Explorar">
-        <h3>Explorar</h3>
-        <a href="resultados.html?tipo=Yoga">Yoga</a><a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a><a href="resultados.html?tipo=Detox">Detox</a><a href="resultados.html?tipo=Naturaleza">Retiros de naturaleza</a><a href="resultados.html?tipo=Spa">Spa</a><a href="resultados.html?tipo=Healthy%20Ageing">Healthy Ageing</a>
+      <nav class="footer__col" aria-label="Temas">
+        <h3>Temas</h3>
+        <a href="./?cat=guias">Guías</a><a href="./?cat=destinos">Destinos</a><a href="./?cat=practica">Práctica</a><a href="./?cat=cocina">Cocina</a><a href="./?cat=organizadores">Organizadores</a>
       </nav>
       <nav class="footer__col" aria-label="WellnessStay">
         <h3>WellnessStay</h3>
-        <a href="quienes.html">Quiénes somos</a><a href="publica.html">Publica tu retiro</a><a href="tarjeta.html">Tarjeta regalo</a><a href="blog.html">Blog</a>
-      </nav>
-      <nav class="footer__col" aria-label="Ayuda">
-        <h3>Ayuda</h3>
-        <a href="ayuda.html">Centro de ayuda</a><a href="cancelaciones.html">Cancelaciones</a><a href="pagos.html">Pagos seguros</a><a href="contacto.html">Contacto</a>
+        <a href="quienes.html">Quiénes somos</a><a href="./">Blog</a><a href="./#newsletter">Newsletter</a><a href="contacto.html">Contacto</a>
       </nav>
     </div>
     <div class="footer__bottom">
       <p>© 2026 WellnessStay · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></p>
-      <p class="footer__note">Retiros, precios, reservas y valoraciones de ejemplo.</p>
     </div>
   </div>
 </footer>
