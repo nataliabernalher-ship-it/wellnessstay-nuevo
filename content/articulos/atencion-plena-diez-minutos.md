@@ -2,6 +2,7 @@
 titulo: "Diez minutos de atención plena para empezar el día"
 ruta: "/blog/atencion-plena-diez-minutos"
 tipo: "articulo"
+categoria: "yoga"
 descripcionSeo: "Una rutina breve de atención plena para incorporar antes del trabajo o de un retiro."
 imagenDestacada: "/assets/card-1.jpg"
 imagenesAdicionales:

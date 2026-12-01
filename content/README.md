@@ -7,6 +7,7 @@ Frontmatter mínimo:
 - `tipo: "articulo"`
 - `titulo`
 - `ruta` (ruta pública, p. ej. `/blog/mi-slug`)
+- `categoria`: `nutricion` (Nutrición y bienestar), `spa` (Spa y balnearios), `estancias` (Estancias wellness) o `yoga` (Yoga y meditación)
 - `descripcionSeo` (opcional)
 - `imagenDestacada` (ruta bajo `/assets/...`; las imágenes nuevas de cada post van en `assets/blog/<slug>/`)
 

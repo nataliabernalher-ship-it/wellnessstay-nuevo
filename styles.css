@@ -68,6 +68,7 @@ a.btn[aria-disabled="true"], a.icon-btn[aria-disabled="true"] { pointer-events: 
 .nav { position: sticky; top: 0; z-index: var(--z-nav); background: var(--nav-bg); transition: box-shadow var(--dur-sm) var(--ease), background-color var(--dur-xl) var(--ease); }
 .nav.is-scrolled { box-shadow: var(--shadow-sm); }
 .nav__inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--space-32); height: 76px; }
+.nav__logo { flex: none; }
 .nav__logo img { width: 180px; height: auto; }
 .nav__links { display: flex; gap: var(--space-28); font-weight: var(--fw-medium); font-size: var(--fs-sm); }
 .nav__links a { position: relative; padding: var(--space-6) 0; color: var(--ink); transition: color var(--dur-xs) var(--ease); }
@@ -558,3 +559,6 @@ body.has-mnav { overflow: hidden; }
 
 /* Home editorial: botones del hero */
 .hero__ctas { display: flex; flex-wrap: wrap; gap: var(--space-12); margin-top: var(--space-20); }
+
+/* Nav con categorías largas: más compacta en pantallas medianas */
+@media (max-width: 1280px) { .nav__links { gap: var(--space-18); font-size: var(--fs-xs); } .nav__logo img { width: 150px; } }
