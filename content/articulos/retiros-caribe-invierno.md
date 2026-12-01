@@ -3,10 +3,10 @@ titulo: "Cinco retiros frente al Caribe para el invierno"
 ruta: "/blog/retiros-caribe-invierno"
 tipo: "articulo"
 descripcionSeo: "Ideas de retiros de bienestar junto al Caribe para escapar del frío: yoga, descanso y naturaleza."
-imagenDestacada: "/media/card-2.jpg"
+imagenDestacada: "/assets/card-2.jpg"
 imagenesAdicionales:
-  - "/media/card-3.jpg"
-  - "/media/card-1.jpg"
+  - "/assets/card-3.jpg"
+  - "/assets/card-1.jpg"
 ---
 
 Cuando el invierno aprieta, un retiro junto al mar puede cambiar el ánimo sin convertirlo en vacaciones sin foco. Aquí van criterios para elegir bien en el Caribe.

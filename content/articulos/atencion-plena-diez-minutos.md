@@ -3,10 +3,10 @@ titulo: "Diez minutos de atención plena para empezar el día"
 ruta: "/blog/atencion-plena-diez-minutos"
 tipo: "articulo"
 descripcionSeo: "Una rutina breve de atención plena para incorporar antes del trabajo o de un retiro."
-imagenDestacada: "/media/card-1.jpg"
+imagenDestacada: "/assets/card-1.jpg"
 imagenesAdicionales:
-  - "/media/card-4.png"
-  - "/media/card-3.jpg"
+  - "/assets/card-4.png"
+  - "/assets/card-3.jpg"
 ---
 
 No hace falta una hora de silencio para notar diferencia. Diez minutos constantes suelen ser más útiles que una sesión larga abandonada a la semana.

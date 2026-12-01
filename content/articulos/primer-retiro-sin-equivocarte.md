@@ -3,11 +3,11 @@ titulo: "Cómo elegir tu primer retiro sin equivocarte"
 ruta: "/blog/primer-retiro-sin-equivocarte"
 tipo: "articulo"
 descripcionSeo: "Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar tu primer retiro de bienestar."
-imagenDestacada: "/media/card-2.jpg"
+imagenDestacada: "/assets/card-2.jpg"
 imagenesAdicionales:
-  - "/media/card-1.jpg"
-  - "/media/card-3.jpg"
-  - "/media/card-4.png"
+  - "/assets/card-1.jpg"
+  - "/assets/card-3.jpg"
+  - "/assets/card-4.png"
 ---
 
 Elegir el primer retiro puede parecer abrumador: hay yoga, meditación, detox, naturaleza, spa y propuestas de healthy ageing. Esta guía te ayuda a filtrar sin precipitarte.

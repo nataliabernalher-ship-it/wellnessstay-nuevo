@@ -3,10 +3,10 @@ titulo: "Retiro de spa o retiro detox: en qué se diferencian"
 ruta: "/blog/spa-o-detox"
 tipo: "articulo"
 descripcionSeo: "Diferencias claras entre un retiro de spa y uno detox para elegir según tus objetivos."
-imagenDestacada: "/media/card-3.jpg"
+imagenDestacada: "/assets/card-3.jpg"
 imagenesAdicionales:
-  - "/media/card-2.jpg"
-  - "/media/card-1.jpg"
+  - "/assets/card-2.jpg"
+  - "/assets/card-1.jpg"
 ---
 
 Spa y detox se mezclan en muchos anuncios, pero no son lo mismo. Entender la diferencia evita reservas que no cumplen lo que buscabas.
