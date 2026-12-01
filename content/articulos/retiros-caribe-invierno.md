@@ -2,6 +2,7 @@
 titulo: "Cinco retiros frente al Caribe para el invierno"
 ruta: "/blog/retiros-caribe-invierno"
 tipo: "articulo"
+categoria: "estancias"
 descripcionSeo: "Ideas de retiros de bienestar junto al Caribe para escapar del frío: yoga, descanso y naturaleza."
 imagenDestacada: "/assets/card-2.jpg"
 imagenesAdicionales:

@@ -2,6 +2,7 @@
 titulo: "Cómo elegir tu primer retiro sin equivocarte"
 ruta: "/blog/primer-retiro-sin-equivocarte"
 tipo: "articulo"
+categoria: "estancias"
 descripcionSeo: "Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar tu primer retiro de bienestar."
 imagenDestacada: "/assets/card-2.jpg"
 imagenesAdicionales:

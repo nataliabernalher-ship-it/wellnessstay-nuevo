@@ -2,6 +2,7 @@
 titulo: "Qué meter en la maleta para un retiro en la naturaleza"
 ruta: "/blog/maleta-retiro-naturaleza"
 tipo: "articulo"
+categoria: "estancias"
 descripcionSeo: "Lista práctica de lo esencial para un retiro en la naturaleza: ropa, calzado y detalles que suelen olvidarse."
 imagenDestacada: "/assets/card-3.jpg"
 imagenesAdicionales:
