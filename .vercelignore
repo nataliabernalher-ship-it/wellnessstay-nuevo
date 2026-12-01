@@ -3,3 +3,15 @@ borradores/
 .impeccable/
 .claude/
 server.js
+
+# Marketplace: oculto hasta abrir reservas (la versión completa vive en la rama caso-de-estudio)
+resultados.*
+retiro.*
+reserva.*
+confirmacion.*
+pagos.html
+tarjeta.*
+login.*
+cancelaciones.html
+ayuda.html
+publica.*

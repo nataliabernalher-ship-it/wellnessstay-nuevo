@@ -2,10 +2,19 @@
 const $ = (s) => document.querySelector(s);
 const chips = [...document.querySelectorAll("[data-b-chips] .chip")];
 const posts = [...document.querySelectorAll("[data-b-grid] li")];
-chips.forEach((c) => c.addEventListener("click", () => {
+const pick = (c, push) => {
   chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
   posts.forEach((p) => { p.hidden = !!c.dataset.cat && p.dataset.cat !== c.dataset.cat; });
-}));
+  if (push) {
+    const url = new URL(location.href);
+    c.dataset.cat ? url.searchParams.set("cat", c.dataset.cat) : url.searchParams.delete("cat");
+    history.replaceState(null, "", url);
+    window.markNav?.(undefined, c.dataset.cat);
+  }
+};
+chips.forEach((c) => c.addEventListener("click", () => pick(c, true)));
+const initial = chips.find((c) => c.dataset.cat && c.dataset.cat === new URLSearchParams(location.search).get("cat"));
+if (initial) pick(initial, false);
 
 const news = $("[data-news]");
 const msg = $("#news-msg");
