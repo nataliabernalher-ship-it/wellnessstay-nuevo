@@ -13,11 +13,12 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="blog.css">
 </head>
-<body class="home">
+<body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
@@ -26,17 +27,16 @@
     <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5s6.5 7.2 6.5 12a6.5 6.5 0 0 1-13 0c0-4.8 6.5-12 6.5-12Z"/></symbol>
     <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2 20 7-12 4 6.5 2.5-3.5L22 20Z"/></symbol>
     <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
-    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></symbol>
-    <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0Z"/><path d="M7 12c0-3 2-5 5-5"/><path d="M12 12c0-2.5 1.5-5 4.5-6.5 0 3-1.5 5.5-4.5 6.5"/></symbol>
-    <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="7" r="2"/><path d="M12 5a2.5 2.5 0 1 0-2.5 2.5M12 5a2.5 2.5 0 1 1 2.5 2.5M9.5 7.5A2.5 2.5 0 1 0 12 10m2.5-2.5A2.5 2.5 0 1 1 12 10"/><path d="M12 10v11"/><path d="M12 17c-3 0-5-2-5-4 3 0 5 1.5 5 4Zm0 0c3 0 5-2 5-4-3 0-5 1.5-5 4Z"/></symbol>
-    <symbol id="i-activity" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m6 15 3.5-4 3 3 5.5-6"/></symbol>
-    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M10 3c.6 4 2.5 5.9 6.5 6.5-4 .6-5.9 2.5-6.5 6.5-.6-4-2.5-5.9-6.5-6.5C7.5 8.9 9.4 7 10 3Z"/><circle cx="18" cy="5" r="1.5"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9Z"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect width="19" height="19" x="2.5" y="2.5" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path d="M17 2.5h-3a5 5 0 0 0-5 5v3H6v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
@@ -51,64 +51,35 @@
   <div class="wrap nav__inner">
     <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal">
-      <a href="blog.html">Blog</a>
-      <a href="blog.html?cat=guias">Guías</a>
-      <a href="blog.html?cat=destinos">Destinos</a>
-      <a href="blog.html?cat=practica">Práctica</a>
-      <a href="blog.html?cat=cocina">Cocina</a>
+      <a href="./">Blog</a>
+      <a href="./?cat=guias">Guías</a>
+      <a href="./?cat=destinos">Destinos</a>
+      <a href="./?cat=practica">Práctica</a>
+      <a href="./?cat=cocina">Cocina</a>
       <a href="quienes.html">Quiénes somos</a>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary nav__login" href="./#newsletter">Suscríbete</a>
+      <a class="btn btn--primary nav__login" href="#newsletter">Suscríbete</a>
       <button class="icon-btn nav__menu" type="button" aria-label="Abrir menú"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero__top">
-      <h1 id="hero-title">Ideas para el retiro <em>que te devuelve <span class="hero__accent">a ti</span></em></h1>
-      <div class="hero__aside">
-        <p>Guías honestas, destinos y prácticas para elegir y disfrutar un retiro de bienestar. Escrito por personas que los han vivido.</p>
-        <div class="hero__ctas">
-          <a class="btn btn--primary" href="blog.html">Leer el blog<svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--ghost" href="#newsletter">Suscríbete</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap hero__stage">
-      <figure class="hero__media">
-        <video src="assets/video/49515-459598204_medium.mp4" data-videos="assets/video/49515-459598204_medium.mp4 assets/video/168352-841391725_medium.mp4" poster="assets/hero-image.jpg.png" autoplay muted playsinline preload="auto" aria-hidden="true" data-hero-video></video>
-      </figure>
-    </div>
-
-    <nav class="wrap hero__chips" aria-label="Temas del blog">
-      <a class="chip" href="blog.html?cat=guias"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Guías</a>
-      <a class="chip" href="blog.html?cat=destinos"><svg class="ic" aria-hidden="true"><use href="#i-mountain"/></svg>Destinos</a>
-      <a class="chip" href="blog.html?cat=practica"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg>Práctica</a>
-      <a class="chip" href="blog.html?cat=cocina"><svg class="ic" aria-hidden="true"><use href="#i-bowl"/></svg>Cocina</a>
-      <a class="chip" href="blog.html?cat=organizadores"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Organizadores</a>
-    </nav>
-  </section>
-
-  <section class="section" aria-labelledby="feat-title">
+  <section class="page-hero page-hero--feature b-hero" aria-labelledby="b-title">
     <div class="wrap">
-      <div class="section__head">
-        <div>
-          <h2 id="feat-title">Si es tu primera vez, empieza aquí</h2>
-          <p>La guía que nos habría gustado leer antes de nuestro primer retiro.</p>
-        </div>
+      <div class="b-hero__head">
+        <h1 id="b-title">Blog</h1>
+        <p>Ideas para bajar el ritmo, guías de destinos y lo que aprendemos de los organizadores con los que trabajamos.</p>
       </div>
+
       <article class="b-feat">
         <a href="articulo.html" class="b-feat__link">
-          <div class="b-feat__media"><img src="assets/card-2.jpg" alt="Grupo practicando yoga al aire libre"></div>
+          <div class="b-feat__media"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&q=75&auto=format&fit=crop" alt="Persona meditando en una terraza al atardecer"></div>
           <div class="b-feat__body">
             <p class="b-tag">Guía · Primer retiro</p>
-            <h3>Cómo elegir tu primer retiro sin equivocarte</h3>
-            <p>Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar tu primer retiro de bienestar.</p>
-            <p class="b-meta">18 nov 2026 · 8 min de lectura</p>
+            <h2>Cómo elegir tu primer retiro sin equivocarte</h2>
+            <p>Duración, tipo de práctica, tamaño del grupo y qué preguntar antes de reservar. Todo lo que nos hubiera gustado saber la primera vez.</p>
+            <p class="b-meta">Lucía Romero · 18 nov 2026 · 8 min de lectura</p>
             <span class="rec__cta">Leer artículo<svg class="ic"><use href="#i-arrow"/></svg></span>
           </div>
         </a>
@@ -116,20 +87,32 @@
     </div>
   </section>
 
-  <section class="section section--tint" aria-labelledby="last-title">
+  <section class="section b-list" aria-labelledby="b-list-title">
     <div class="wrap">
-      <div class="section__head">
-        <div>
-          <h2 id="last-title">Últimos artículos</h2>
-          <p>Un artículo nuevo cada semana.</p>
+      <div class="b-bar">
+        <h2 id="b-list-title">Últimos artículos</h2>
+        <div class="type-chips" role="group" aria-label="Filtrar por tema" data-b-chips>
+          <button class="chip" type="button" data-cat="" aria-pressed="true">Todos</button>
+          <button class="chip" type="button" data-cat="guias" aria-pressed="false">Guías</button>
+          <button class="chip" type="button" data-cat="destinos" aria-pressed="false">Destinos</button>
+          <button class="chip" type="button" data-cat="practica" aria-pressed="false">Práctica</button>
+          <button class="chip" type="button" data-cat="cocina" aria-pressed="false">Cocina</button>
+          <button class="chip" type="button" data-cat="organizadores" aria-pressed="false">Organizadores</button>
         </div>
-        <a class="btn btn--ghost" href="blog.html">Ver todos</a>
       </div>
-      <ul class="b-grid">
+
+      <ul class="b-grid" data-b-grid>
         <li data-cat="destinos"><a href="articulo.html"><img src="assets/card-2.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Cinco retiros frente al Caribe para el invierno</h3><p class="b-meta">12 nov 2026 · 6 min</p></a></li>
-        <li data-cat="practica"><a href="articulo.html"><img src="assets/card-1.jpg" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
-        <li data-cat="guias"><a href="articulo.html"><img src="assets/card-3.jpg" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
+        <li data-cat="practica"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Diez minutos de atención plena para empezar el día</h3><p class="b-meta">5 nov 2026 · 4 min</p></a></li>
+        <li data-cat="cocina"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Cocina</p><h3>El desayuno de huerto de Casa Alba, paso a paso</h3><p class="b-meta">29 oct 2026 · 5 min</p></a></li>
+        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Retiro de spa o retiro detox: en qué se diferencian</h3><p class="b-meta">22 oct 2026 · 7 min</p></a></li>
+        <li data-cat="destinos"><a href="articulo.html"><img src="assets/card-3.jpg" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Ubud más allá de las fotos: una semana de silencio</h3><p class="b-meta">15 oct 2026 · 9 min</p></a></li>
+        <li data-cat="organizadores"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Organizadores</p><h3>Qué hace que un grupo pequeño funcione</h3><p class="b-meta">8 oct 2026 · 6 min</p></a></li>
+        <li data-cat="practica"><a href="articulo.html"><img src="assets/card-1.jpg" alt="" loading="lazy"><p class="b-tag">Práctica</p><h3>Respirar como en el agua: ejercicios para la ansiedad</h3><p class="b-meta">1 oct 2026 · 5 min</p></a></li>
+        <li data-cat="guias"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Guías</p><h3>Qué meter en la maleta para un retiro en la naturaleza</h3><p class="b-meta">24 sep 2026 · 4 min</p></a></li>
+        <li data-cat="destinos"><a href="articulo.html"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700&q=75&auto=format&fit=crop" alt="" loading="lazy"><p class="b-tag">Destinos</p><h3>Atacama de noche: retiros bajo las estrellas</h3><p class="b-meta">17 sep 2026 · 6 min</p></a></li>
       </ul>
+      <div class="b-more"><button class="btn btn--ghost" type="button">Cargar más artículos</button></div>
     </div>
   </section>
 
@@ -137,8 +120,8 @@
     <div class="wrap">
       <div class="news">
         <div class="news__copy">
-          <h2 id="news-title">Una idea para desconectar, cada mes</h2>
-          <p>Los artículos nuevos en tu correo. Y serás de los primeros en saberlo cuando abramos las reservas de retiros.</p>
+          <h2 id="news-title">Los artículos nuevos, en tu correo</h2>
+          <p>Un correo al mes con lo último del blog y retiros que encajan con lo que lees.</p>
         </div>
         <form class="news__form" novalidate data-news>
           <label class="sr-only" for="news-email">Tu correo electrónico</label>
@@ -168,11 +151,11 @@
       </div>
       <nav class="footer__col" aria-label="Temas">
         <h3>Temas</h3>
-        <a href="blog.html?cat=guias">Guías</a><a href="blog.html?cat=destinos">Destinos</a><a href="blog.html?cat=practica">Práctica</a><a href="blog.html?cat=cocina">Cocina</a><a href="blog.html?cat=organizadores">Organizadores</a>
+        <a href="./?cat=guias">Guías</a><a href="./?cat=destinos">Destinos</a><a href="./?cat=practica">Práctica</a><a href="./?cat=cocina">Cocina</a><a href="./?cat=organizadores">Organizadores</a>
       </nav>
       <nav class="footer__col" aria-label="WellnessStay">
         <h3>WellnessStay</h3>
-        <a href="quienes.html">Quiénes somos</a><a href="blog.html">Blog</a><a href="./#newsletter">Newsletter</a><a href="contacto.html">Contacto</a>
+        <a href="quienes.html">Quiénes somos</a><a href="./">Blog</a><a href="#newsletter">Newsletter</a><a href="contacto.html">Contacto</a>
       </nav>
     </div>
     <div class="footer__bottom">
@@ -182,6 +165,4 @@
 </footer>
 
 <script src="nav.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
+<script src="blog.js"></script></body></html>
