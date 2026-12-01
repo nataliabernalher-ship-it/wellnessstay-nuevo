@@ -22,6 +22,8 @@
 .a-prose ul { list-style: disc; }
 .a-prose ol { list-style: decimal; }
 .a-prose li::marker { color: var(--ink-2); }
+.a-prose figure { margin: 1.4em 0; }
+.a-prose figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-lg); background: var(--bg-media); }
 
 .a-quote { margin-inline: 0; padding: var(--space-4) 0 var(--space-4) var(--space-24); border-left: var(--border-strong); margin-block: 2em; }
 .a-quote p { font-family: var(--display); font-size: var(--fs-h4); line-height: var(--lh-125); }
