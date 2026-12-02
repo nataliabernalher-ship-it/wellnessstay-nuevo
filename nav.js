@@ -3,7 +3,7 @@
   const nav = document.querySelector("[data-nav]");
   const menuBtn = document.querySelector(".nav__menu");
   const page = location.pathname.split("/").pop() || "index.html";
-  const blogPages = ["index.html", "los-mejores-balnearios-en-espana.html", "mejores-spa-espana.html"];
+  const blogPages = ["index.html", "los-mejores-balnearios-en-espana.html", "mejores-spa-espana.html", "mejores-retiros-de-yoga-espana.html"];
 
   // Menú móvil: se construye a partir de los enlaces de escritorio
   let panel;
