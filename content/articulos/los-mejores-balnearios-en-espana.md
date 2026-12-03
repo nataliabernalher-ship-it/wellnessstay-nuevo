@@ -38,9 +38,9 @@ Lo elegiría para un fin de semana en pareja en el que el alojamiento tenga tant
 
 [Consultar disponibilidad del Balneario de Mondariz en Booking.com](https://www.booking.com/hotel/es/trypmondariz.es.html)
 
-## 3. Balneario de Panticosa (Huesca)
+## 3. Balneario de Panticosa (Huesca), Hotel Continental
 
-![Termas de Tiberio en el Balneario de Panticosa](/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg)
+![Termas de Tiberio en el Hotel Continental del Balneario de Panticosa](/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg)
 
 En Panticosa, el paisaje de alta montaña es parte de la escapada. Las Termas de Tiberio y los hoteles del complejo permiten organizar un fin de semana con tiempo para salir al Pirineo y volver al agua caliente por la tarde. Es una buena elección si quieres que el baño termal sea el cierre del día.
 
