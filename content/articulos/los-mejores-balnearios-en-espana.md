@@ -28,7 +28,7 @@ Para dos noches, puedes dedicar la primera tarde a las piscinas y reservar el ci
 
 [Consultar disponibilidad del Hotel Termas en Booking.com](https://www.booking.com/hotel/es/termas.es.html)
 
-## 2. Balneario de Mondariz (Pontevedra)
+## 2. Hotel Balneario de Mondariz (Pontevedra)
 
 ![Hotel y spa del Balneario de Mondariz](/assets/blog/los-mejores-balnearios-en-espana/mondariz.jpg)
 
