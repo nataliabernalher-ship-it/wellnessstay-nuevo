@@ -3,18 +3,18 @@ titulo: "Los 5 mejores spas de España para una escapada en pareja"
 ruta: "/blog/mejores-spa-espana"
 tipo: "articulo"
 categoria: "spa"
-descripcionSeo: "Cinco hoteles con spa en España para una escapada en pareja: viñedos, costa, finca rural, masía y suites en Morella. Qué distingue a cada uno."
+descripcionSeo: "Cinco hoteles con spa en España para una escapada en pareja: viñedos, Costa del Sol, masía y suites en Morella. Qué distingue a cada uno."
 imagenDestacada: "/assets/blog/mejores-spa-espana/abadia-retuerta.jpg"
 imagenesAdicionales:
   - "/assets/blog/mejores-spa-espana/marbella.jpg"
-  - "/assets/blog/mejores-spa-espana/casa-anamaria.jpg"
+  - "/assets/blog/mejores-spa-espana/finca-cortesin.jpg"
   - "/assets/blog/mejores-spa-espana/garriga.jpg"
   - "/assets/blog/mejores-spa-espana/vallivana.jpg"
 ---
 
-Un spa entre viñedos, talasoterapia junto al Mediterráneo o una sesión privada en una masía. El spa puede ser el motivo del viaje o el plan al que más ganas tengas de volver después de un día fuera. La diferencia está en cuánto tiempo quieres dedicarle y qué tipo de estancia te apetece.
+Un spa entre viñedos, un circuito de contrastes en la Costa del Sol o una sesión privada en una masía. El spa puede ser el motivo del viaje o el plan al que más ganas tengas de volver después de un día fuera. La diferencia está en cuánto tiempo quieres dedicarle y qué tipo de estancia te apetece.
 
-En esta selección encontrarás un hotel entre viñedos, uno de costa con talasoterapia, una finca rural, una masía con spa exclusivo y unas suites con spa en la habitación. En cada caso te contamos qué distingue al establecimiento y qué conviene comprobar antes de reservar.
+En esta selección encontrarás un hotel entre viñedos, dos propuestas en la Costa del Sol, una masía con spa exclusivo y unas suites con spa en la habitación. En cada caso te contamos qué distingue al establecimiento y qué conviene comprobar antes de reservar.
 
 ## 1. Abadía Retuerta LeDomaine (Sardón de Duero, Valladolid)
 
@@ -34,13 +34,15 @@ El protagonista del spa del Marbella Club es el mar. Su Thalasso Spa cuenta con 
 
 [Consultar disponibilidad del Marbella Club Hotel en Booking.com](https://www.booking.com/hotel/es/marbella-club-golf-resort-spa.es.html)
 
-## 3. Casa Anamaria Hotel (Ollers, Girona)
+## 3. Finca Cortesín Hotel, Golf & Spa (Casares, Málaga)
 
-![Spa privado de Casa Anamaria](/assets/blog/mejores-spa-espana/casa-anamaria.jpg)
+![Piscina interior del spa de Finca Cortesín](/assets/blog/mejores-spa-espana/finca-cortesin.jpg)
 
-En una finca rural de Ollers, el hotel reúne un edificio principal, dos villas y un restaurante de cocina de proximidad. Su spa de uso privado tiene sauna y una pequeña piscina con chorros y cascada. El detalle más singular está en el agua: procede del pozo de la finca y se climatiza mediante geotermia.
+En Casares, en la Costa del Sol, Finca Cortesín es un hotel de lujo rodeado de jardines y con vistas al Mediterráneo desde la piscina interior. Su spa de 2.200 m² cuenta con una piscina climatizada de agua salada, sauna, baño turco y cabinas para masajes y tratamientos faciales y corporales. Entre los tratamientos destacan los masajes tailandeses.
 
-[Consultar disponibilidad de Casa Anamaria Hotel en Booking.com](https://www.booking.com/hotel/es/casa-anamaria.es.html)
+Lo más singular es el circuito de contrastes de la zona mixta. Después de la sauna o el baño turco, podéis pasar por una pileta japonesa de agua fría o entrar en la cueva de nieve, que alcanza los −12 °C. Si vais en pareja, comprobad qué acceso incluye vuestra tarifa y reservad con antelación si queréis haceros un masaje a la misma hora.
+
+[Consultar disponibilidad de Finca Cortesín Hotel, Golf & Spa en Booking.com](https://www.booking.com/hotel/es/finca-cortesin-golf-spa.es.html)
 
 ## 4. La Garriga de Castelladral (Barcelona)
 
