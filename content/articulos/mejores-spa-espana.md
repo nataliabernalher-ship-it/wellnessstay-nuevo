@@ -3,18 +3,17 @@ titulo: "Los 5 mejores spas de España para una escapada en pareja"
 ruta: "/blog/mejores-spa-espana"
 tipo: "articulo"
 categoria: "spa"
-descripcionSeo: "Tres balnearios con tradición termal, un spa urbano y un hotel de costa con talasoterapia. Qué distingue a cada uno y qué comprobar antes de reservar."
+descripcionSeo: "Dos balnearios con tradición termal, un spa urbano y un hotel de costa con talasoterapia. Qué distingue a cada uno y qué comprobar antes de reservar."
 imagenDestacada: "/assets/blog/mejores-spa-espana/las-caldas.jpg"
 imagenesAdicionales:
   - "/assets/blog/mejores-spa-espana/vichy.jpg"
   - "/assets/blog/mejores-spa-espana/four-seasons.jpg"
-  - "/assets/blog/mejores-spa-espana/mondariz.jpg"
   - "/assets/blog/mejores-spa-espana/marbella.jpg"
 ---
 
 Un baño termal en una villa asturiana, una piscina bajo un techo de cristal en pleno Madrid o una sesión de talasoterapia junto al Mediterráneo. El spa puede ser el motivo del viaje o el plan al que más ganas tengas de volver después de un día fuera. La diferencia está en cuánto tiempo quieres dedicarle y qué tipo de estancia te apetece.
 
-En esta selección encontrarás tres balnearios con tradición termal, un spa urbano y un hotel de costa especializado en talasoterapia. En cada caso te contamos qué distingue al establecimiento, cómo encajarlo en una escapada y qué conviene comprobar antes de reservar.
+En esta selección encontrarás dos balnearios con tradición termal, un spa urbano y un hotel de costa especializado en talasoterapia. En cada caso te contamos qué distingue al establecimiento, cómo encajarlo en una escapada y qué conviene comprobar antes de reservar.
 
 ## 1. Blau Gran Hotel Las Caldas (Asturias)
 
@@ -46,17 +45,7 @@ Cerca de la Puerta del Sol, este spa ocupa varias plantas del hotel y tiene una 
 
 [Consultar disponibilidad del Four Seasons Hotel Madrid en Booking.com](https://www.booking.com/hotel/es/four-seasons-madrid.es.html)
 
-## 4. Balneario de Mondariz (Pontevedra)
-
-![Hotel y spa del Balneario de Mondariz](/assets/blog/mejores-spa-espana/mondariz.jpg)
-
-Junto al río Tea, Mondariz conserva el carácter de un balneario gallego clásico. El Palacio del Agua es el espacio que interesa si buscas una sesión de piscinas e hidroterapia. Puedes combinarla con un paseo junto al río y dejar un tratamiento para el día siguiente si quieres dedicarle más tiempo a la estancia.
-
-**Para quién encaja.** Para una escapada tranquila en pareja, con tiempo para alternar el agua y los paseos. Al elegir entre una y dos noches, mira cuántas entradas al Palacio del Agua incluye el paquete y cuánto dura cada sesión. Si llegas el viernes por la tarde, confirma si puedes usar el acceso el sábado, cuando tendrás más margen para disfrutarlo.
-
-[Consultar disponibilidad del Balneario de Mondariz en Booking.com](https://www.booking.com/hotel/es/trypmondariz.es.html)
-
-## 5. Marbella Club Hotel · Golf Resort & Spa (Málaga)
+## 4. Marbella Club Hotel · Golf Resort & Spa (Málaga)
 
 ![Beach club del Marbella Club](/assets/blog/mejores-spa-espana/marbella.jpg)
 
@@ -68,6 +57,6 @@ El protagonista del spa del Marbella Club es el mar. Su Thalasso Spa cuenta con 
 
 ## Cómo comparar precios antes de reservar un hotel con spa
 
-Compara las cinco opciones para las mismas fechas y el mismo número de personas. Suma el precio de la habitación, las entradas al circuito y los tratamientos que te interesen. Una tarifa con un solo acceso por estancia puede salir más cara si queréis entrar los dos días, y un tratamiento incluido por habitación puede cubrir únicamente a una persona.
+Compara las cuatro opciones para las mismas fechas y el mismo número de personas. Suma el precio de la habitación, las entradas al circuito y los tratamientos que te interesen. Una tarifa con un solo acceso por estancia puede salir más cara si queréis entrar los dos días, y un tratamiento incluido por habitación puede cubrir únicamente a una persona.
 
 Cuando tengas claro el precio total, revisa los horarios del spa y las condiciones de cambio o cancelación de la habitación y los tratamientos. Si el circuito es el motivo del viaje, confirma que hay plazas para el turno que quieres antes de contratar una tarifa no reembolsable.
