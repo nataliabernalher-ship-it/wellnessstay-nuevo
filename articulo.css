@@ -12,11 +12,17 @@
 
 .a-cover { margin: var(--space-fluid-md) 0 calc(-1 * var(--space-section-md)); position: relative; z-index: var(--z-raised); }
 .a-cover img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius-xl); background: var(--bg-media); }
-.a-cover--bottom img { object-position: center 350px; }
+.a-cover--bottom img { object-position: center bottom; }
 .a-cover figcaption { margin-top: var(--space-10); font-size: var(--fs-2xs); color: var(--ink-2); text-align: center; }
 
 .a-body { background: var(--bg-plain); padding: var(--space-section-xl) 0 var(--space-section-md); }
 .a-prose { font-size: var(--fs-lead); line-height: var(--lh-170); }
+.a-prose a:not(.chip) {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--dawn);
+}
 .a-prose > * + * { margin-top: 1.1em; }
 .a-prose h2 { margin-top: 2em; font-size: var(--fs-h4); line-height: var(--lh-110); letter-spacing: var(--ls-snug); }
 .a-prose ul, .a-prose ol { padding-left: 1.3em; display: grid; gap: .4em; }
