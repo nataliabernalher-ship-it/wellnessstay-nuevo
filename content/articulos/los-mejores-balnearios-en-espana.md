@@ -18,9 +18,9 @@ Puedes pasar un fin de semana entero entre las piscinas de Archena o repartir el
 
 Para esta selección hemos tenido en cuenta **las instalaciones termales, el entorno y las posibilidades de cada lugar para una estancia de dos o tres noches**. Los cinco balnearios tienen aguas mineromedicinales. Lo que cambia es cómo puedes disfrutarlas, desde un circuito de piscinas hasta una sesión en una estufa natural.
 
-## 1. Balneario de Archena (Murcia)
+## 1. Balneario de Archena (Murcia), Hotel Termas
 
-![Piscinas termales del Balneario de Archena](/assets/blog/los-mejores-balnearios-en-espana/archena.jpg)
+![Piscinas termales del Hotel Termas en el Balneario de Archena](/assets/blog/los-mejores-balnearios-en-espana/archena.jpg)
 
 En el Valle de Ricote, junto al río Segura, Archena reúne hoteles, piscinas termales, una galería de tratamientos y el circuito Balnea dentro del mismo complejo. Es la opción más cómoda de esta lista si te apetece llegar, dejar la maleta y pasar un par de días sin organizar desplazamientos.
 
