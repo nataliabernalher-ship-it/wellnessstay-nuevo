@@ -1,7 +1,7 @@
 /* Blog: hereda tokens y componentes de styles.css */
 
 .b-hero__head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-24); margin-bottom: var(--space-fluid-sm); }
-.b-hero__head p { max-width: 44ch; font-size: var(--fs-body); color: var(--ink-2); }
+.b-hero__head p { max-width: 44ch; font-size: var(--fs-body); color: var(--ink); }
 
 /* Como las portadas de entrada: la card sobresale del fondo coral */
 .b-hero.page-hero--feature { padding-bottom: var(--space-fluid-md); overflow: visible; }
