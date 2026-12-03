@@ -3,39 +3,17 @@ titulo: "Los 5 mejores spas de España para una escapada en pareja"
 ruta: "/blog/mejores-spa-espana"
 tipo: "articulo"
 categoria: "spa"
-descripcionSeo: "Dos balnearios con tradición termal, un spa urbano y un hotel de costa con talasoterapia. Qué distingue a cada uno y qué comprobar antes de reservar."
-imagenDestacada: "/assets/blog/mejores-spa-espana/las-caldas.jpg"
+descripcionSeo: "Un spa urbano y un hotel de costa con talasoterapia. Qué distingue a cada uno y qué conviene comprobar antes de reservar."
+imagenDestacada: "/assets/blog/mejores-spa-espana/four-seasons.jpg"
 imagenesAdicionales:
-  - "/assets/blog/mejores-spa-espana/vichy.jpg"
-  - "/assets/blog/mejores-spa-espana/four-seasons.jpg"
   - "/assets/blog/mejores-spa-espana/marbella.jpg"
 ---
 
-Un baño termal en una villa asturiana, una piscina bajo un techo de cristal en pleno Madrid o una sesión de talasoterapia junto al Mediterráneo. El spa puede ser el motivo del viaje o el plan al que más ganas tengas de volver después de un día fuera. La diferencia está en cuánto tiempo quieres dedicarle y qué tipo de estancia te apetece.
+Una piscina bajo un techo de cristal en pleno Madrid o una sesión de talasoterapia junto al Mediterráneo. El spa puede ser el motivo del viaje o el plan al que más ganas tengas de volver después de un día fuera. La diferencia está en cuánto tiempo quieres dedicarle y qué tipo de estancia te apetece.
 
-En esta selección encontrarás dos balnearios con tradición termal, un spa urbano y un hotel de costa especializado en talasoterapia. En cada caso te contamos qué distingue al establecimiento, cómo encajarlo en una escapada y qué conviene comprobar antes de reservar.
+En esta selección encontrarás un spa urbano y un hotel de costa especializado en talasoterapia. En cada caso te contamos qué distingue al establecimiento, cómo encajarlo en una escapada y qué conviene comprobar antes de reservar.
 
-## 1. Blau Gran Hotel Las Caldas (Asturias)
-
-![Circuito termal Aquaxana en Gran Hotel Las Caldas](/assets/blog/mejores-spa-espana/las-caldas.jpg)
-
-En la villa termal de Las Caldas, cerca de Oviedo, el agua es el centro de la estancia. El complejo cuenta con El Manantial, su centro termal, y Aquaxana, un espacio con piscinas, chorros, camas de burbujas y zonas de hidroterapia. Puedes dedicar una tarde a recorrer el circuito y reservar un masaje para el día siguiente, con tiempo para disfrutar de ambos planes.
-
-**Para quién encaja.** Para quien busca un fin de semana en el que el balneario sea el plan principal, con la posibilidad de acercarse a Oviedo para comer o dar un paseo. Al comparar habitaciones, fíjate en qué centro incluye la tarifa, cuántos accesos tienes y si debes reservar turno. Si vais dos personas y queréis un tratamiento cada una, pide el precio de ambos antes de elegir paquete.
-
-[Consultar disponibilidad del Blau Gran Hotel Las Caldas en Booking.com](https://www.booking.com/hotel/es/gran-las-caldas-villa-termal.es.html)
-
-## 2. 1881 Hotel Balneario Vichy Catalan (Girona)
-
-![Entorno termal de Caldes de Malavella](/assets/blog/mejores-spa-espana/vichy.jpg)
-
-En Caldes de Malavella, el atractivo principal es bañarse en el agua termal que da nombre al hotel. El circuito utiliza agua Vichy Catalan a entre 32 y 35 °C y combina piscinas con espacios como la sauna, el hammam y el pediluvio. El hotel indica que hay que reservar previamente el horario del spa, también si te alojas allí.
-
-**Para quién encaja.** Para quien quiere probar un circuito termal en una escapada corta y contar con tiempo para pasear por el pueblo. Si solo tienes una noche, reservaría primero el turno del spa y organizaría el resto del día alrededor de esa hora. Comprueba también si la oferta que has visto incluye el circuito, un tratamiento o ambos, porque ese detalle cambia el coste de la estancia.
-
-[Consultar disponibilidad del 1881 Hotel Balneario Vichy Catalan en Booking.com](https://www.booking.com/hotel/es/balneari-vichy-catalan.es.html)
-
-## 3. Four Seasons Hotel Madrid (Madrid)
+## 1. Four Seasons Hotel Madrid (Madrid)
 
 ![Spa urbano de lujo](/assets/blog/mejores-spa-espana/four-seasons.jpg)
 
@@ -45,7 +23,7 @@ Cerca de la Puerta del Sol, este spa ocupa varias plantas del hotel y tiene una 
 
 [Consultar disponibilidad del Four Seasons Hotel Madrid en Booking.com](https://www.booking.com/hotel/es/four-seasons-madrid.es.html)
 
-## 4. Marbella Club Hotel · Golf Resort & Spa (Málaga)
+## 2. Marbella Club Hotel · Golf Resort & Spa (Málaga)
 
 ![Beach club del Marbella Club](/assets/blog/mejores-spa-espana/marbella.jpg)
 
@@ -57,6 +35,6 @@ El protagonista del spa del Marbella Club es el mar. Su Thalasso Spa cuenta con 
 
 ## Cómo comparar precios antes de reservar un hotel con spa
 
-Compara las cuatro opciones para las mismas fechas y el mismo número de personas. Suma el precio de la habitación, las entradas al circuito y los tratamientos que te interesen. Una tarifa con un solo acceso por estancia puede salir más cara si queréis entrar los dos días, y un tratamiento incluido por habitación puede cubrir únicamente a una persona.
+Compara las dos opciones para las mismas fechas y el mismo número de personas. Suma el precio de la habitación, las entradas al circuito y los tratamientos que te interesen. Una tarifa con un solo acceso por estancia puede salir más cara si queréis entrar los dos días, y un tratamiento incluido por habitación puede cubrir únicamente a una persona.
 
 Cuando tengas claro el precio total, revisa los horarios del spa y las condiciones de cambio o cancelación de la habitación y los tratamientos. Si el circuito es el motivo del viaje, confirma que hay plazas para el turno que quieres antes de contratar una tarifa no reembolsable.

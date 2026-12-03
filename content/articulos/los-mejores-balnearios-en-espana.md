@@ -1,22 +1,24 @@
 ---
-titulo: "Los 5 mejores balnearios de España para una escapada en pareja"
+titulo: "Los 7 mejores balnearios de España para una escapada en pareja"
 ruta: "/blog/los-mejores-balnearios-en-espana"
 tipo: "articulo"
 categoria: "spa"
-descripcionSeo: "Cinco balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar."
+descripcionSeo: "Siete balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar."
 imagenDestacada: "/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg"
 imagenesAdicionales:
+  - "/assets/blog/los-mejores-balnearios-en-espana/archena.jpg"
   - "/assets/blog/los-mejores-balnearios-en-espana/mondariz.jpg"
-  - "/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg"
   - "/assets/blog/los-mejores-balnearios-en-espana/caldes-de-boi.jpg"
   - "/assets/blog/los-mejores-balnearios-en-espana/lanjaron.jpg"
+  - "/assets/blog/los-mejores-balnearios-en-espana/las-caldas.jpg"
+  - "/assets/blog/los-mejores-balnearios-en-espana/vichy.jpg"
 ---
 
-Cinco balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar.
+Siete balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar.
 
 Puedes pasar un fin de semana entero entre las piscinas de Archena o repartir el tiempo entre un baño termal y una ruta por el Pirineo. Las dos son escapadas de balneario, pero el viaje cambia mucho según cuánto quieras hacer fuera del alojamiento y qué esperes de la experiencia termal.
 
-Para esta selección hemos tenido en cuenta **las instalaciones termales, el entorno y las posibilidades de cada lugar para una estancia de dos o tres noches**. Los cinco balnearios tienen aguas mineromedicinales. Lo que cambia es cómo puedes disfrutarlas, desde un circuito de piscinas hasta una sesión en una estufa natural.
+Para esta selección hemos tenido en cuenta **las instalaciones termales, el entorno y las posibilidades de cada lugar para una estancia de dos o tres noches**. Los siete balnearios tienen aguas mineromedicinales. Lo que cambia es cómo puedes disfrutarlas, desde un circuito de piscinas hasta una sesión en una estufa natural.
 
 ## 1. Balneario de Archena (Murcia), Hotel Termas
 
@@ -68,8 +70,28 @@ Para un fin de semana, reservaría el circuito el primer día y dejaría el segu
 
 [Consultar disponibilidad del Hotel Balneario de Lanjarón en Booking.com](https://www.booking.com/hotel/es/balneario-de-lanjara3n.es.html)
 
+## 6. Blau Gran Hotel Las Caldas (Asturias)
+
+![Circuito termal Aquaxana en Gran Hotel Las Caldas](/assets/blog/los-mejores-balnearios-en-espana/las-caldas.jpg)
+
+En la villa termal de Las Caldas, cerca de Oviedo, el agua es el centro de la estancia. El complejo cuenta con El Manantial, su centro termal, y Aquaxana, un espacio con piscinas, chorros, camas de burbujas y zonas de hidroterapia. Puedes dedicar una tarde a recorrer el circuito y reservar un masaje para el día siguiente, con tiempo para disfrutar de ambos planes.
+
+**Para quién encaja.** Para quien busca un fin de semana en el que el balneario sea el plan principal, con la posibilidad de acercarse a Oviedo para comer o dar un paseo. Al comparar habitaciones, fíjate en qué centro incluye la tarifa, cuántos accesos tienes y si debes reservar turno. Si vais dos personas y queréis un tratamiento cada una, pide el precio de ambos antes de elegir paquete.
+
+[Consultar disponibilidad del Blau Gran Hotel Las Caldas en Booking.com](https://www.booking.com/hotel/es/gran-las-caldas-villa-termal.es.html)
+
+## 7. 1881 Hotel Balneario Vichy Catalan (Girona)
+
+![Entorno termal de Caldes de Malavella](/assets/blog/los-mejores-balnearios-en-espana/vichy.jpg)
+
+En Caldes de Malavella, el atractivo principal es bañarse en el agua termal que da nombre al hotel. El circuito utiliza agua Vichy Catalan a entre 32 y 35 °C y combina piscinas con espacios como la sauna, el hammam y el pediluvio. El hotel indica que hay que reservar previamente el horario del spa, también si te alojas allí.
+
+**Para quién encaja.** Para quien quiere probar un circuito termal en una escapada corta y contar con tiempo para pasear por el pueblo. Si solo tienes una noche, reservaría primero el turno del spa y organizaría el resto del día alrededor de esa hora. Comprueba también si la oferta que has visto incluye el circuito, un tratamiento o ambos, porque ese detalle cambia el coste de la estancia.
+
+[Consultar disponibilidad del 1881 Hotel Balneario Vichy Catalan en Booking.com](https://www.booking.com/hotel/es/balneari-vichy-catalan.es.html)
+
 ## Cómo elegir un balneario en España
 
-Para pasar casi todo el fin de semana en el complejo, me quedaría con **Archena o Mondariz**. Si el paisaje de montaña pesa tanto como el circuito, elegiría **Panticosa**. Para sumar visitas al viaje, **Caldes de Boí** combina bien con el románico y **Lanjarón** con los pueblos de la Alpujarra.
+Para pasar casi todo el fin de semana en el complejo, me quedaría con **Archena, Mondariz o Las Caldas**. Si el paisaje de montaña pesa tanto como el circuito, elegiría **Panticosa**. Para sumar visitas al viaje, **Caldes de Boí** combina bien con el románico, **Lanjarón** con los pueblos de la Alpujarra y **Vichy Catalan** con una escapada corta en Caldes de Malavella.
 
 Una vez elegido el destino, **compara el precio total de la estancia**. Suma el alojamiento, los accesos al circuito y los tratamientos que quieras reservar. Comprueba también si la tarifa se indica por persona o por habitación, cuántas sesiones incluye y qué condiciones de cambio o cancelación se aplican. Si viajas en familia, revisa las edades y los horarios de acceso a las zonas termales.
