@@ -1,5 +1,5 @@
 ---
-titulo: "Los 5 mejores balnearios de España para una escapada termal"
+titulo: "Los 5 mejores balnearios de España para una escapada en pareja"
 ruta: "/blog/los-mejores-balnearios-en-espana"
 tipo: "articulo"
 categoria: "spa"
