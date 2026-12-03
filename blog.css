@@ -3,15 +3,23 @@
 .b-hero__head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-24); margin-bottom: var(--space-fluid-sm); }
 .b-hero__head p { max-width: 44ch; font-size: var(--fs-body); color: var(--ink-2); }
 
+/* Como las portadas de entrada: la card sobresale del fondo coral */
+.b-hero.page-hero--feature { padding-bottom: var(--space-fluid-md); overflow: visible; }
+.b-feat {
+  margin-bottom: calc(-1 * var(--space-section-md));
+  position: relative;
+  z-index: var(--z-raised);
+}
 .b-feat__link { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); background: var(--surface); border-radius: var(--radius-xl); overflow: hidden; transition: transform var(--dur-md) var(--ease), box-shadow var(--dur-md) var(--ease); }
 .b-feat__link:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-.b-feat__media { position: relative; min-height: 340px; overflow: hidden; }
-.b-feat__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-xl) var(--ease); }
+.b-feat__media { position: relative; min-height: clamp(420px, 52vw, 560px); overflow: hidden; background: var(--bg-media); }
+.b-feat__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform var(--dur-xl) var(--ease); }
 .b-feat__link:hover img { transform: scale(1.03); }
 .b-feat__body { padding: var(--space-fluid-md); display: grid; gap: var(--space-14); align-content: center; }
 .b-feat h2, .b-feat h3 { font-size: var(--fs-h3); line-height: var(--lh-106); letter-spacing: var(--ls-tight); }
 .b-feat__body > p:not(.b-tag):not(.b-meta) { color: var(--ink-2); font-size: var(--fs-body); }
 
+.b-list { padding-top: calc(var(--space-section-lg) + var(--space-section-md)); }
 
 .b-bar { display: flex; justify-content: space-between; align-items: center; gap: var(--space-20) var(--space-32); flex-wrap: wrap; margin-bottom: var(--space-fluid-sm); }
 .b-bar h2 { font-size: var(--fs-h2); line-height: var(--lh-102); letter-spacing: var(--ls-tight); }
@@ -25,4 +33,5 @@
 }
 @media (max-width: 760px) {
   .b-hero__head { flex-direction: column; align-items: flex-start; }
+  .b-list { padding-top: calc(var(--space-section-lg) + var(--space-fluid-md)); }
 }
