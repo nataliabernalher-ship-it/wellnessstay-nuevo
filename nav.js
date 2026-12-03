@@ -60,3 +60,19 @@
   };
   window.markNav();
 })();
+
+// Enlaces externos: siempre nofollow
+(() => {
+  document.querySelectorAll('a[href^="http"]').forEach((a) => {
+    try {
+      if (new URL(a.href).origin === location.origin) return;
+    } catch {
+      return;
+    }
+    const rel = new Set((a.getAttribute("rel") || "").split(/\s+/).filter(Boolean));
+    rel.add("nofollow");
+    rel.add("noopener");
+    rel.add("noreferrer");
+    a.setAttribute("rel", [...rel].join(" "));
+  });
+})();

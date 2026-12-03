@@ -38,7 +38,7 @@ Referente internacional entre mar y montaña, combina medicina preventiva, nutri
 - **Gastronomía:** Cocina antiinflamatoria adaptada al huésped.
 - **Ideal para:** Quienes buscan una experiencia wellness científica y profunda.
 
-[Consultar estancias y programas en SHA Wellness](https://shawellness.com/en/online-reservations/)
+<a href="https://shawellness.com/en/online-reservations/" rel="noopener noreferrer nofollow" target="_blank">Consultar estancias y programas en SHA Wellness</a>
 
 ## 2. Retiro de Bienestar Shanti-Som, Andalucía
 
@@ -50,7 +50,7 @@ Santuario íntimo en la Sierra de las Nieves, cerca de Marbella. Enfoque holíst
 - **Gastronomía:** Cocina sana con producto local y de temporada.
 - **Ideal para:** Quienes buscan un retiro relajante y espiritual, apto para todos los niveles.
 
-[Consultar disponibilidad de Shanti-Som en Booking.com](https://www.booking.com/hotel/es/shanti-som-wellbeing-retreat.es.html)
+<a href="https://www.booking.com/hotel/es/shanti-som-wellbeing-retreat.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Shanti-Som en Booking.com</a>
 
 ## 3. Teranka Formentera, Islas Baleares
 
@@ -62,7 +62,7 @@ Hotel boutique en un entorno natural protegido de Formentera que une lujo, arte 
 - **Experiencia:** Suites temáticas y actividades al aire libre.
 - **Ideal para:** Viajeros que quieren un retiro artístico en un entorno privilegiado.
 
-[Consultar disponibilidad de Teranka en Booking.com](https://www.booking.com/hotel/es/teranka.es.html)
+<a href="https://www.booking.com/hotel/es/teranka.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Teranka en Booking.com</a>
 
 ## 4. Six Senses Ibiza, Islas Baleares
 
@@ -74,7 +74,7 @@ Resort de referencia en el norte de Ibiza, con bienestar inmersivo que mezcla ci
 - **Extras:** Programas personalizados para desconectar y revitalizar.
 - **Ideal para:** Amantes del lujo y el cuidado integral en un destino exclusivo.
 
-[Consultar disponibilidad de Six Senses Ibiza en Booking.com](https://www.booking.com/hotel/es/six-senses-ibiza.es.html)
+<a href="https://www.booking.com/hotel/es/six-senses-ibiza.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Six Senses Ibiza en Booking.com</a>
 
 ## 5. Camiral Golf & Wellness, Cataluña
 
@@ -85,7 +85,7 @@ Resort cerca de Girona que combina un centro wellness moderno con deporte y natu
 - **Lo mejor:** Instalaciones amplias, spa actual y programas que enlazan golf y fitness.
 - **Ideal para:** Quienes quieren unir bienestar, deporte y naturaleza con un toque sofisticado.
 
-[Consultar disponibilidad de Camiral en Booking.com](https://www.booking.com/hotel/es/hotel-camiral.es.html)
+<a href="https://www.booking.com/hotel/es/hotel-camiral.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Camiral en Booking.com</a>
 
 ## 6. ZEM Wellness Clinic, Costa Blanca
 
@@ -96,7 +96,7 @@ Clínica wellness contemporánea en Altea orientada a la desintoxicación y al c
 - **Lo mejor:** Programas de detox físico, emocional y mental con tratamientos y contacto con la naturaleza.
 - **Ideal para:** Viajeros que buscan renovarse con un acompañamiento clínico.
 
-[Consultar disponibilidad de ZEM Wellness Clinic en Booking.com](https://www.booking.com/hotel/es/zem-wellness-clinic-altea.es.html)
+<a href="https://www.booking.com/hotel/es/zem-wellness-clinic-altea.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de ZEM Wellness Clinic en Booking.com</a>
 
 ## 7. Rusticae Hoteles Wellness, varias ubicaciones en España
 
@@ -107,7 +107,7 @@ Colección de hoteles con personalidad y encanto —refugios de calma repartidos
 - **Lo mejor:** Alojamientos pequeños con experiencias de bienestar más íntimas.
 - **Ideal para:** Quienes prefieren un ambiente auténtico y acogedor para recargar energías.
 
-[Explorar hoteles wellness de Rusticae](https://rusticae.es/)
+<a href="https://rusticae.es/" rel="noopener noreferrer nofollow" target="_blank">Explorar hoteles wellness de Rusticae</a>
 
 ## Consejos finales para reservar un hotel wellness
 

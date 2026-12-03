@@ -28,7 +28,7 @@ En el Valle de Ricote, junto al río Segura, Archena reúne hoteles, piscinas te
 
 Para dos noches, puedes dedicar la primera tarde a las piscinas y reservar el circuito o un tratamiento para el día siguiente. Así tendrás tiempo para disfrutar de cada espacio sin encadenar sesiones. **Antes de elegir tarifa, comprueba si el alojamiento incluye las piscinas y si el circuito Balnea se reserva aparte.** Esa diferencia importa al comparar el precio total de la escapada.
 
-[Consultar disponibilidad del Hotel Termas en Booking.com](https://www.booking.com/hotel/es/termas.es.html)
+<a href="https://www.booking.com/hotel/es/termas.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Hotel Termas en Booking.com</a>
 
 ## 2. Hotel Balneario de Mondariz (Pontevedra)
 
@@ -38,7 +38,7 @@ Mondariz tiene el aire de un balneario clásico gallego. El **Palacio del Agua**
 
 Lo elegiría para un fin de semana en pareja en el que el alojamiento tenga tanto peso como el plan termal. Si estás comparando paquetes, fíjate en **cuántas entradas al Palacio del Agua incluye cada uno y cuánto dura cada sesión**. Con dos noches de hotel, el número de accesos puede marcar la diferencia entre planes que parecen iguales.
 
-[Consultar disponibilidad del Balneario de Mondariz en Booking.com](https://www.booking.com/hotel/es/trypmondariz.es.html)
+<a href="https://www.booking.com/hotel/es/trypmondariz.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Balneario de Mondariz en Booking.com</a>
 
 ## 3. Balneario de Panticosa (Huesca), Hotel Continental
 
@@ -48,7 +48,7 @@ En Panticosa, el paisaje de alta montaña es parte de la escapada. Las Termas de
 
 Aquí merece la pena **elegir primero las fechas y después el plan**. Si quieres dedicar una mañana a caminar, deja margen para adaptar el recorrido a la meteorología. Si viajas principalmente por el balneario, comprueba qué instalaciones termales abrirán durante tu estancia y qué acceso incluye el hotel que hayas elegido.
 
-[Consultar disponibilidad del Hotel Continental en Booking.com](https://www.booking.com/hotel/es/contiental.es.html)
+<a href="https://www.booking.com/hotel/es/contiental.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Hotel Continental en Booking.com</a>
 
 ## 4. Balneario de Caldes de Boí (Lleida), Hotel Manantial
 
@@ -58,7 +58,7 @@ A 1.470 metros de altitud, en la Vall de Boí, este balneario destaca por la var
 
 Caldes de Boí también encaja bien en una escapada de tres noches. Puedes dedicar un día al balneario y otro a visitar las iglesias románicas del valle. Entre los dos balnearios pirenaicos de esta selección, elegiría Caldes de Boí si te interesa combinar **termalismo y patrimonio** en el mismo viaje.
 
-[Consultar disponibilidad del Hotel Manantial en Booking.com](https://www.booking.com/hotel/es/manantial.es.html)
+<a href="https://www.booking.com/hotel/es/manantial.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Hotel Manantial en Booking.com</a>
 
 ## 5. Balneario de Lanjarón (Granada)
 
@@ -68,7 +68,7 @@ Lanjarón es una buena base para descubrir la Alpujarra granadina a un ritmo tra
 
 Para un fin de semana, reservaría el circuito el primer día y dejaría el segundo para recorrer la Alpujarra. Si prefieres centrarte en el balneario, pide el detalle del programa que te interese. Así podrás ver **qué sesiones incluye y cuánto tiempo te quedará para hacer planes fuera**.
 
-[Consultar disponibilidad del Hotel Balneario de Lanjarón en Booking.com](https://www.booking.com/hotel/es/balneario-de-lanjara3n.es.html)
+<a href="https://www.booking.com/hotel/es/balneario-de-lanjara3n.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Hotel Balneario de Lanjarón en Booking.com</a>
 
 ## 6. Blau Gran Hotel Las Caldas (Asturias)
 
@@ -78,7 +78,7 @@ En la villa termal de Las Caldas, cerca de Oviedo, el agua es el centro de la es
 
 **Para quién encaja.** Para quien busca un fin de semana en el que el balneario sea el plan principal, con la posibilidad de acercarse a Oviedo para comer o dar un paseo. Al comparar habitaciones, fíjate en qué centro incluye la tarifa, cuántos accesos tienes y si debes reservar turno. Si vais dos personas y queréis un tratamiento cada una, pide el precio de ambos antes de elegir paquete.
 
-[Consultar disponibilidad del Blau Gran Hotel Las Caldas en Booking.com](https://www.booking.com/hotel/es/gran-las-caldas-villa-termal.es.html)
+<a href="https://www.booking.com/hotel/es/gran-las-caldas-villa-termal.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del Blau Gran Hotel Las Caldas en Booking.com</a>
 
 ## 7. 1881 Hotel Balneario Vichy Catalan (Girona)
 
@@ -88,7 +88,7 @@ En Caldes de Malavella, el atractivo principal es bañarse en el agua termal que
 
 **Para quién encaja.** Para quien quiere probar un circuito termal en una escapada corta y contar con tiempo para pasear por el pueblo. Si solo tienes una noche, reservaría primero el turno del spa y organizaría el resto del día alrededor de esa hora. Comprueba también si la oferta que has visto incluye el circuito, un tratamiento o ambos, porque ese detalle cambia el coste de la estancia.
 
-[Consultar disponibilidad del 1881 Hotel Balneario Vichy Catalan en Booking.com](https://www.booking.com/hotel/es/balneari-vichy-catalan.es.html)
+<a href="https://www.booking.com/hotel/es/balneari-vichy-catalan.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad del 1881 Hotel Balneario Vichy Catalan en Booking.com</a>
 
 ## Cómo elegir un balneario en España
 

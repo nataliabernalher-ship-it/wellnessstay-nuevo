@@ -45,7 +45,7 @@ Situado en una típica masía catalana, este retiro es uno de los más populares
 
 La naturaleza que rodea la masía invita a paseos tranquilos o a descansar con un libro, perfecto para desconectar de la rutina.
 
-[Consultar fechas y disponibilidad en Can Mussol](https://www.canmussol.com/)
+<a href="https://www.canmussol.com/" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Can Mussol</a>
 
 ## 2. Yoga y astrología en Sant Pol, Barcelona
 
@@ -68,7 +68,7 @@ Este retiro combina yoga Nidra —una práctica que fomenta la relajación profu
 
 La cercanía a la playa añade un plus para combinar prácticas con momentos de contacto con el mar.
 
-[Consultar fechas y disponibilidad del retiro en Sant Pol](https://www.tripaneer.com/ifeelgoodsantpol/4-days-yoga-and-astrology-retreat-in-costa-brava)
+<a href="https://www.tripaneer.com/ifeelgoodsantpol/4-days-yoga-and-astrology-retreat-in-costa-brava" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad del retiro en Sant Pol</a>
 
 ## 3. Yoga, chakras y viñedos en Torrelles de Foix, Barcelona
 
@@ -90,7 +90,7 @@ En plena región vinícola catalana, este retiro une la práctica de yoga (Vinya
 
 La mezcla de naturaleza, yoga y gastronomía consciente hace de este retiro una opción especial para quienes disfrutan del buen vino y la práctica consciente.
 
-[Consultar fechas y disponibilidad en Alaya Retreat Centre](https://www.alayaretreatcentre.com/es/yogachakrabliss)
+<a href="https://www.alayaretreatcentre.com/es/yogachakrabliss" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Alaya Retreat Centre</a>
 
 ## 4. Retiro holístico en Cercedilla, Madrid
 
@@ -112,7 +112,7 @@ Combinando yoga con terapias sensoriales como aromaterapia y baños de sonido, e
 
 Este ambiente rodeado de montaña te invitará a una auténtica pausa regeneradora.
 
-[Consultar fechas y disponibilidad en Club YogaSierra](https://www.clubyogasierra.com/retiro-fin-de-semana-en-madrid)
+<a href="https://www.clubyogasierra.com/retiro-fin-de-semana-en-madrid" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Club YogaSierra</a>
 
 ## 5. Retiros en la Sierra de Madrid: Villa Artemisa y otros
 
@@ -129,7 +129,7 @@ Estos retiros suelen incluir:
 
 Consulta las fechas y programas para encontrar el más adecuado.
 
-[Consultar fechas y disponibilidad en Villa Artemisa](https://www.villa-artemisa.com/)
+<a href="https://www.villa-artemisa.com/" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Villa Artemisa</a>
 
 ## Preguntas para hacer antes de reservar tu retiro de yoga
 

@@ -30,7 +30,7 @@ Durante la estancia, se promueve una dieta basada en alimentos frescos, libres d
 
 **Ideal para:** quienes buscan un detox integral con apoyo en cuerpo y mente en un entorno natural.
 
-[Consultar fechas y disponibilidad en Inspyria](https://inspyria.com/es/retiros/energia-vital-con-detox-yoga-y-nutricion-consciente-en-la-playa-de-la-joya)
+<a href="https://inspyria.com/es/retiros/energia-vital-con-detox-yoga-y-nutricion-consciente-en-la-playa-de-la-joya" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Inspyria</a>
 
 ## 2. Retiro Detox Base Camp en Cal Reiet, Mallorca
 
@@ -42,7 +42,7 @@ Este retiro destaca por su enfoque práctico, brindando herramientas para manten
 
 **Ideal para:** personas que quieren aprender a integrar hábitos detox en su día a día.
 
-[Consultar fechas y disponibilidad en Cal Reiet](https://calreiet.com/retreat/)
+<a href="https://calreiet.com/retreat/" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en Cal Reiet</a>
 
 ## 3. Revitaliza tu cuerpo: Retiro Detox en Tordera, Barcelona
 
@@ -54,7 +54,7 @@ Se realiza en un entorno rural, facilitando la desconexión y el contacto con la
 
 **Ideal para:** quienes disponen de más tiempo y buscan una inmersión completa en un detox con acompañamiento profesional.
 
-[Consultar fechas y disponibilidad en EcoAyuno](https://ecoayuno.com/retiros-detox/retiro-detox-barcelona/)
+<a href="https://ecoayuno.com/retiros-detox/retiro-detox-barcelona/" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad en EcoAyuno</a>
 
 ## 4. Retiro Semi-Privado Detox Consciente en El Vendrell, Tarragona
 
@@ -66,7 +66,7 @@ El detox alimenticio se completa con sesiones de yoga restaurativo que ayudan a 
 
 **Ideal para:** quienes prefieren grupos pequeños y un enfoque consciente en el proceso detox.
 
-[Consultar fechas y disponibilidad con Eduardo Broggi](https://www.eduardobroggi.com/services/retiro-detox-consciente-cuidate/)
+<a href="https://www.eduardobroggi.com/services/retiro-detox-consciente-cuidate/" rel="noopener noreferrer nofollow" target="_blank">Consultar fechas y disponibilidad con Eduardo Broggi</a>
 
 ## 5. Abadía Retuerta LeDomaine: Body & Mind en Valladolid
 
@@ -78,7 +78,7 @@ Su programa se basa en parar el ritmo acelerado para reconectar con uno mismo a 
 
 **Ideal para:** quienes desean un detox con un plus de serenidad y atención en un entorno exclusivo.
 
-[Consultar disponibilidad de Abadía Retuerta LeDomaine en Booking.com](https://www.booking.com/hotel/es/abadia-retuerta-le-domaine.es.html)
+<a href="https://www.booking.com/hotel/es/abadia-retuerta-le-domaine.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Abadía Retuerta LeDomaine en Booking.com</a>
 
 ## Consejos para elegir tu retiro detox en España
 
