@@ -48,9 +48,9 @@ Aquí merece la pena **elegir primero las fechas y después el plan**. Si quiere
 
 [Consultar disponibilidad del Hotel Continental en Booking.com](https://www.booking.com/hotel/es/contiental.es.html)
 
-## 4. Balneario de Caldes de Boí (Lleida)
+## 4. Balneario de Caldes de Boí (Lleida), Hotel Manantial
 
-![Entorno natural del Balneario de Caldes de Boí](/assets/blog/los-mejores-balnearios-en-espana/caldes-de-boi.jpg)
+![Hotel Manantial en el Balneario de Caldes de Boí](/assets/blog/los-mejores-balnearios-en-espana/caldes-de-boi.jpg)
 
 A 1.470 metros de altitud, en la Vall de Boí, este balneario destaca por la variedad de sus manantiales. Sus **estufas naturales y los tratamientos con fangos** le dan un carácter propio. Si te interesa probar alguna de estas experiencias, consulta si se ofrece en tus fechas y cómo reservarla antes de cerrar el alojamiento.
 
