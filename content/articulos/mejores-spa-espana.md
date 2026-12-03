@@ -1,5 +1,5 @@
 ---
-titulo: "Los 5 mejores spas de España para una escapada en pareja"
+titulo: "Los 5 mejores hoteles spas de España para una escapada en pareja"
 ruta: "/blog/mejores-spa-espana"
 tipo: "articulo"
 categoria: "spa"
