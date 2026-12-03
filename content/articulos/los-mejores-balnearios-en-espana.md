@@ -4,7 +4,7 @@ ruta: "/blog/los-mejores-balnearios-en-espana"
 tipo: "articulo"
 categoria: "spa"
 descripcionSeo: "Cinco balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar."
-imagenDestacada: "/assets/blog/los-mejores-balnearios-en-espana/archena.jpg"
+imagenDestacada: "/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg"
 imagenesAdicionales:
   - "/assets/blog/los-mejores-balnearios-en-espana/mondariz.jpg"
   - "/assets/blog/los-mejores-balnearios-en-espana/panticosa.jpg"
