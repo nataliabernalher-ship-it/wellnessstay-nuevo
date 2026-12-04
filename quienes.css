@@ -1,6 +1,6 @@
-/* Quiénes somos: solo lo propio. Cabecera, cifras, cita, rasgos y cuadrícula vienen de styles.css */
-.q-hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--space-fluid-3xl); align-items: end; }
-.q-hero p { font-size: var(--fs-lead); color: var(--ink-2); max-width: 44ch; }
+/* Quiénes somos: solo lo propio. Cabecera, rasgos y tarjetas vienen de styles.css */
+.q-hero { display: grid; gap: var(--space-16); max-width: 54ch; }
+.q-hero p { font-size: var(--fs-lead); color: var(--ink-2); }
 
 .q-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-fluid-3xl); align-items: center; }
 .q-story__media { margin: 0; border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4 / 5; background: var(--bg-media); }
@@ -9,21 +9,15 @@
 .q-story__text h2 { font-size: var(--fs-h2); line-height: var(--lh-102); letter-spacing: var(--ls-tight); }
 .q-story__text > p:not(.b-tag) { font-size: var(--fs-body); line-height: var(--lh-165); color: var(--ink-2); max-width: 54ch; }
 
-.q-team { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.q-team img { aspect-ratio: 1; }
-
-.q-quote { background: var(--bg-warm); }
-
 .q-join { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-16); }
 .q-join a { display: grid; gap: var(--space-10); align-content: space-between; min-height: 180px; padding: var(--space-28); background: var(--bg-subtle); border-radius: var(--radius-lg); transition: transform var(--dur-md) var(--ease), box-shadow var(--dur-md) var(--ease); }
 .q-join a:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
 .q-join strong { font-family: var(--display); font-weight: var(--fw-regular); font-size: var(--fs-h4); line-height: var(--lh-110); }
 
 @media (max-width: 1080px) {
-  .q-team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .q-join { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
-  .q-hero, .q-story { grid-template-columns: 1fr; }
+  .q-story { grid-template-columns: 1fr; }
   .q-story__media { aspect-ratio: 4 / 3; }
 }

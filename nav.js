@@ -2,8 +2,8 @@
 (() => {
   const nav = document.querySelector("[data-nav]");
   const menuBtn = document.querySelector(".nav__menu");
-  const page = location.pathname.split("/").pop() || "index.html";
-  const blogPages = ["index.html", "los-mejores-balnearios-en-espana.html", "mejores-spa-espana.html", "mejores-retiros-de-yoga-espana.html", "los-5-mejores-retiros-detox-en-espana.html"];
+  const page = location.pathname.replace(/\/+$/, "").split("/").filter(Boolean).pop() || "index.html";
+  const blogPages = ["index.html", "los-mejores-balnearios-en-espana.html", "mejores-spa-espana.html", "retiros-yoga-cerca-barcelona", "retiros-yoga-cerca-madrid", "los-5-mejores-retiros-detox-en-espana.html"];
 
   // Menú móvil: se construye a partir de los enlaces de escritorio
   let panel;
@@ -51,7 +51,7 @@
   window.markNav = (tipo = new URLSearchParams(location.search).get("tipo") || "", cat = new URLSearchParams(location.search).get("cat") || "") => {
     links().forEach((a) => {
       const url = new URL(a.getAttribute("href"), location.href);
-      const target = url.pathname.split("/").pop() || "index.html";
+      const target = url.pathname.replace(/\/+$/, "").split("/").filter(Boolean).pop() || "index.html";
       const on = target === "resultados.html"
         ? page === "resultados.html" && tipo !== "" && url.searchParams.get("tipo") === tipo
         : target === "index.html" ? blogPages.includes(page) && (url.searchParams.get("cat") || "") === (page === "index.html" ? cat : "") : target === page;

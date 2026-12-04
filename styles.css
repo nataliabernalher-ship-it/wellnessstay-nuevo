@@ -57,12 +57,12 @@ a.btn[aria-disabled="true"], a.icon-btn[aria-disabled="true"] { pointer-events: 
 
 .chip {
   display: inline-flex; align-items: center; height: 36px; padding: 0 var(--space-14); border-radius: var(--radius-pill);
-  background: var(--surface); border: var(--border); font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  background: var(--surface); border: var(--border-w) solid var(--dawn); font-size: var(--fs-xs); font-weight: var(--fw-medium);
   transition: border-color var(--dur-xs) var(--ease), color var(--dur-xs) var(--ease);
 }
 .chip { gap: var(--space-6); }
 .chip .ic { width: 16px; height: 16px; }
-.chip:hover { border-color: var(--ink); color: var(--ink); }
+.chip:hover { border-color: var(--dawn); color: var(--ink); }
 
 /* Nav */
 .nav { position: sticky; top: 0; z-index: var(--z-nav); background: var(--nav-bg); transition: box-shadow var(--dur-sm) var(--ease), background-color var(--dur-xl) var(--ease); }
@@ -389,7 +389,7 @@ a.btn[aria-disabled="true"], a.icon-btn[aria-disabled="true"] { pointer-events: 
 
 /* Chips que filtran (botones) */
 button.chip { cursor: pointer; font: inherit; font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--ink); }
-.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: transparent; color: var(--surface); }
 
 /* Etiqueta, metadatos y enlace «Ver / Leer» */
 .b-tag { font-size: var(--fs-2xs); font-weight: var(--fw-semibold); letter-spacing: var(--ls-caps); text-transform: uppercase; color: var(--ink-2); }

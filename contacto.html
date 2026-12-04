@@ -49,7 +49,7 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.svg" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.png" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal"></nav>
     <div class="nav__actions">
       <a class="btn btn--primary nav__login" href="./#newsletter">Suscríbete</a>
@@ -60,9 +60,8 @@
 <main id="main">
   <section class="page-hero h-hero" aria-labelledby="h-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Contacto</span></nav>
       <h1 id="h-title">Hablemos</h1>
-      <p class="h-hero__lead">Un equipo de personas reales, en español, todos los días de 9:00 a 21:00 (hora de España).</p>
+      <p class="h-hero__lead">¿Tienes una sugerencia para nuestras guías, quieres presentarnos tu alojamiento de bienestar o te gustaría colaborar con WellnessStay? Escríbenos y cuéntanos qué tienes en mente.</p>
     </div>
   </section>
 
@@ -75,8 +74,8 @@
         </nav>
       <div class="h-main">
         <ul class="h-channels">
-          <li><svg class="ic"><use href="#i-users"/></svg><strong>Correo</strong><p>Respondemos en menos de 24 horas.</p><a href="mailto:hola@wellnessstay.example">hola@wellnessstay.example</a></li>
-          <li><svg class="ic"><use href="#i-globe"/></svg><strong>Chat</strong><p>Respuesta en unos minutos, de 9:00 a 21:00.</p><a href="#">Abrir chat</a></li>
+          <li class="h-channel--mail"><svg class="ic"><use href="#i-users"/></svg><strong>Correo</strong><p>Respondemos en menos de 24 horas.</p><a href="mailto:hola@wellnessstay.example">hola@wellnessstay.example</a></li>
+          <li class="h-channel--chat"><svg class="ic"><use href="#i-globe"/></svg><strong>Chat</strong><p>Respuesta en unos minutos, de 9:00 a 21:00.</p><a href="#">Abrir chat</a></li>
         </ul>
 
         <form class="h-card" data-contact novalidate aria-labelledby="f-title">
@@ -93,7 +92,7 @@
           <div class="h-ok" data-ok hidden tabindex="-1"><p class="done__mark" aria-hidden="true">✓</p><h3>Mensaje enviado</h3><p>Gracias. Te responderemos a <strong data-ok-email></strong> en menos de 24 horas.</p></div>
         </form>
 
-        <section class="h-card" aria-labelledby="o-title">
+        <section class="h-card h-office" aria-labelledby="o-title">
           <h2 id="o-title">Oficina</h2>
           <p>WellnessStay · Calle de ejemplo 12, 28001 Madrid, España</p>
           <p class="h-muted">No atendemos visitas sin cita. Si organizas retiros, escríbenos eligiendo «Soy organizador de retiros».</p>
@@ -108,7 +107,7 @@
     <div class="footer__top">
       <div class="footer__brand">
         <img src="assets/logo-white.svg" alt="WellnessStay" width="150" height="29">
-        <p>Guías, destinos e ideas para bajar el ritmo. El blog de turismo de bienestar en español.</p>
+        <p>Ideas para bajar el ritmo, guías para elegir dónde alojarte y escapadas de bienestar por España.</p>
         <div class="footer__social">
           <a class="icon-btn icon-btn--line" href="#" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
           <a class="icon-btn icon-btn--line" href="#" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
@@ -118,7 +117,7 @@
       </div>
       <nav class="footer__col" aria-label="Temas">
         <h3>Temas</h3>
-        <a href="./?cat=nutricion">Nutrición y bienestar</a><a href="./?cat=spa">Spa y balnearios</a><a href="./?cat=estancias">Estancias wellness</a><a href="./?cat=yoga">Yoga y meditación</a>
+        <a href="./?cat=nutricion">Nutrición y detox</a><a href="./?cat=spa">Spa y balnearios</a><a href="./?cat=hoteles">Hoteles wellness</a><a href="./?cat=yoga">Yoga y meditación</a>
       </nav>
       <nav class="footer__col" aria-label="WellnessStay">
         <h3>WellnessStay</h3>

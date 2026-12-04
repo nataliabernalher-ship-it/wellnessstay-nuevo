@@ -2,7 +2,16 @@
 
 .b-hero__head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-24); margin-bottom: var(--space-fluid-sm); }
 .b-hero__head h1 { font-size: calc(var(--fs-display) - 6px); }
-.b-hero__head p { max-width: 44ch; font-size: var(--fs-body); color: var(--ink); }
+.b-hero__lead {
+  display: grid;
+  justify-items: end;
+  flex: none;
+  margin-left: auto;
+  font-size: var(--fs-body);
+  color: var(--ink);
+  text-align: right;
+}
+.b-hero__lead span { white-space: nowrap; }
 
 /* Como las portadas de entrada: la card sobresale del fondo coral */
 .b-hero.page-hero--feature { padding-bottom: var(--space-fluid-md); overflow: visible; }
@@ -34,5 +43,7 @@
 }
 @media (max-width: 760px) {
   .b-hero__head { flex-direction: column; align-items: flex-start; }
+  .b-hero__lead { justify-items: start; text-align: left; margin-left: 0; }
+  .b-hero__lead span { white-space: normal; }
   .b-list { padding-top: calc(var(--space-section-lg) + var(--space-fluid-md)); }
 }
