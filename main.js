@@ -48,7 +48,7 @@ search?.addEventListener("submit", (e) => {
   const t = search.querySelector("[name=tipo]").value;
   const map = { "Todos los tipos": "", "Retiros de naturaleza": "Naturaleza" };
   const tipo = t in map ? map[t] : t;
-  location.href = "resultados.html" + (tipo ? "?tipo=" + encodeURIComponent(tipo) : "");
+  location.href = "/resultados" + (tipo ? "?tipo=" + encodeURIComponent(tipo) : "");
 });
 
 // Newsletter

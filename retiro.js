@@ -32,7 +32,7 @@ fecha.addEventListener("change", update);
 hab.addEventListener("change", update);
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  location.href = `reserva.html?f=${fecha.selectedIndex}&h=${hab.selectedIndex}&p=${people}`;
+  location.href = `/reserva?f=${fecha.selectedIndex}&h=${hab.selectedIndex}&p=${people}`;
 });
 update();
 

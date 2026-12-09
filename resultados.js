@@ -43,7 +43,7 @@ const titles = { "": "Todos los retiros", Yoga: "Retiros de yoga", "Meditación"
 function card(r) {
   const on = saved.has(r.t);
   return `<li class="rec">
-    <a href="retiro.html" class="rec__link">
+    <a href="/retiro" class="rec__link">
       <div class="rec__media"><img src="${r.img}" alt="${esc(r.alt)}" loading="lazy"></div>
       <div class="rec__body">
         <p class="rec__place"><svg class="ic"><use href="#i-pin"/></svg>${esc(r.lugar)} · ${r.tipo}</p>
