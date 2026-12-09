@@ -2,8 +2,21 @@
 (() => {
   const nav = document.querySelector("[data-nav]");
   const menuBtn = document.querySelector(".nav__menu");
-  const page = location.pathname.replace(/\/+$/, "").split("/").filter(Boolean).pop() || "index.html";
-  const blogPages = ["index.html", "los-mejores-balnearios-en-espana.html", "mejores-spa-espana.html", "retiros-yoga-cerca-barcelona", "retiros-yoga-cerca-madrid", "los-5-mejores-retiros-detox-en-espana.html"];
+  const slug = (pathname) => {
+    const last = pathname.replace(/\/+$/, "").split("/").filter(Boolean).pop() || "";
+    return last.replace(/\.html$/i, "") || "index";
+  };
+  const page = slug(location.pathname);
+  const blogPages = [
+    "index",
+    "los-mejores-balnearios-en-espana",
+    "mejores-spa-espana",
+    "retiros-yoga-cerca-barcelona",
+    "retiros-yoga-cerca-madrid",
+    "los-5-mejores-retiros-detox-en-espana",
+    "mejores-hoteles-wellness-de-espana",
+    "que-es-un-retiro-ayurvedico-y-que-incluye",
+  ];
 
   // Menú móvil: se construye a partir de los enlaces de escritorio
   let panel;
@@ -13,7 +26,7 @@
       defs.insertAdjacentHTML("beforeend", '<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>');
     }
     const login = nav.querySelector(".nav__login");
-    const saved = nav.querySelector('.nav__actions a.icon-btn');
+    const saved = nav.querySelector(".nav__actions a.icon-btn");
     panel = document.createElement("div");
     panel.className = "mnav";
     panel.id = "menu-movil";
@@ -41,20 +54,33 @@
     };
     menuBtn.addEventListener("click", () => toggle(panel.hidden));
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !panel.hidden) { toggle(false); menuBtn.focus(); }
+      if (e.key === "Escape" && !panel.hidden) {
+        toggle(false);
+        menuBtn.focus();
+      }
     });
-    panel.addEventListener("click", (e) => { if (e.target.closest("a")) toggle(false); });
-    matchMedia("(min-width: 1081px)").addEventListener("change", (e) => { if (e.matches) toggle(false); });
+    panel.addEventListener("click", (e) => {
+      if (e.target.closest("a")) toggle(false);
+    });
+    matchMedia("(min-width: 1081px)").addEventListener("change", (e) => {
+      if (e.matches) toggle(false);
+    });
   }
 
   const links = () => document.querySelectorAll(".nav__links a, .mnav__links a");
-  window.markNav = (tipo = new URLSearchParams(location.search).get("tipo") || "", cat = new URLSearchParams(location.search).get("cat") || "") => {
+  window.markNav = (
+    tipo = new URLSearchParams(location.search).get("tipo") || "",
+    cat = new URLSearchParams(location.search).get("cat") || ""
+  ) => {
     links().forEach((a) => {
       const url = new URL(a.getAttribute("href"), location.href);
-      const target = url.pathname.replace(/\/+$/, "").split("/").filter(Boolean).pop() || "index.html";
-      const on = target === "resultados.html"
-        ? page === "resultados.html" && tipo !== "" && url.searchParams.get("tipo") === tipo
-        : target === "index.html" ? blogPages.includes(page) && (url.searchParams.get("cat") || "") === (page === "index.html" ? cat : "") : target === page;
+      const target = slug(url.pathname);
+      const on =
+        target === "resultados"
+          ? page === "resultados" && tipo !== "" && url.searchParams.get("tipo") === tipo
+          : target === "index"
+            ? blogPages.includes(page) && (url.searchParams.get("cat") || "") === (page === "index" ? cat : "")
+            : target === page;
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     });
   };

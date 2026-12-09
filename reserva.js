@@ -51,7 +51,7 @@ form.addEventListener("submit", (e) => {
   try { sessionStorage.setItem("ws-reserva", JSON.stringify({ nombre: form.nombre.value, email: form.email.value })); } catch {}
   const code = "WS-" + Math.random().toString(36).slice(2, 8).toUpperCase();
   const qs = new URLSearchParams({ f: q.get("f") || 0, h: q.get("h") || 0, p: pers, plan: form.plan.value, code });
-  location.href = `confirmacion.html?${qs}`;
+  location.href = `/confirmacion?${qs}`;
 });
 
 const nav = $("[data-nav]");

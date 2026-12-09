@@ -51,11 +51,11 @@
 
 <header class="nav" data-nav>
   <div class="wrap nav__inner">
-    <a class="nav__logo" href="./" aria-label="WellnessStay, inicio"><img src="assets/logo.png" alt="WellnessStay" width="150" height="29"></a>
+    <a class="nav__logo" href="/" aria-label="WellnessStay, inicio"><img src="assets/logo.png" alt="WellnessStay" width="150" height="29"></a>
     <nav class="nav__links" aria-label="Principal"></nav>
     <div class="nav__actions">
       <a class="icon-btn" href="#" aria-label="Retiros guardados"><svg class="ic"><use href="#i-heart"/></svg></a>
-      <a class="btn btn--ghost nav__login" href="login.html"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>
+      <a class="btn btn--ghost nav__login" href="/login"><svg class="ic"><use href="#i-user"/></svg>Entrar</a>
       <button class="icon-btn nav__menu" type="button" aria-label="Abrir menú"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -63,7 +63,7 @@
 <main id="main">
   <section class="page-hero h-hero" aria-labelledby="h-title">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Estás en"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Centro de ayuda</span></nav>
+      <nav class="crumbs" aria-label="Estás en"><a href="/">Inicio</a><span aria-hidden="true">/</span><span>Centro de ayuda</span></nav>
       <h1 id="h-title">¿En qué podemos ayudarte?</h1>
       <p class="h-hero__lead">Respuestas sobre reservas, pagos, cancelaciones y qué esperar de tu retiro.</p>
       <form class="h-search" role="search" data-h-search>
@@ -77,17 +77,17 @@
   <section class="h-body">
     <div class="wrap h-grid">
         <nav class="h-side" aria-label="Ayuda">
-          <a href="ayuda.html" data-k="ayuda" aria-current="page"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
-          <a href="cancelaciones.html" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
-          <a href="pagos.html" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
-          <a href="contacto.html" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
+          <a href="/ayuda" data-k="ayuda" aria-current="page"><svg class="ic"><use href="#i-search"/></svg>Centro de ayuda</a>
+          <a href="/cancelaciones" data-k="cancelaciones"><svg class="ic"><use href="#i-cal"/></svg>Cancelaciones</a>
+          <a href="/pagos" data-k="pagos"><svg class="ic"><use href="#i-lock"/></svg>Pagos seguros</a>
+          <a href="/contacto" data-k="contacto"><svg class="ic"><use href="#i-users"/></svg>Contacto</a>
         </nav>
       <div class="h-main">
         <div class="h-topics">
-          <a href="cancelaciones.html"><svg class="ic"><use href="#i-cal"/></svg><strong>Cancelar o cambiar fechas</strong><span>Plazos, reembolsos y cómo hacerlo paso a paso.</span></a>
-          <a href="pagos.html"><svg class="ic"><use href="#i-lock"/></svg><strong>Pagos seguros</strong><span>Métodos de pago, señal del 30 % y facturas.</span></a>
-          <a href="resultados.html"><svg class="ic"><use href="#i-sun"/></svg><strong>Elegir un retiro</strong><span>Tipos, niveles y qué incluye cada retiro.</span></a>
-          <a href="contacto.html"><svg class="ic"><use href="#i-users"/></svg><strong>Hablar con nosotros</strong><span>Correo, chat y teléfono, todos los días.</span></a>
+          <a href="/cancelaciones"><svg class="ic"><use href="#i-cal"/></svg><strong>Cancelar o cambiar fechas</strong><span>Plazos, reembolsos y cómo hacerlo paso a paso.</span></a>
+          <a href="/pagos"><svg class="ic"><use href="#i-lock"/></svg><strong>Pagos seguros</strong><span>Métodos de pago, señal del 30 % y facturas.</span></a>
+          <a href="/resultados"><svg class="ic"><use href="#i-sun"/></svg><strong>Elegir un retiro</strong><span>Tipos, niveles y qué incluye cada retiro.</span></a>
+          <a href="/contacto"><svg class="ic"><use href="#i-users"/></svg><strong>Hablar con nosotros</strong><span>Correo, chat y teléfono, todos los días.</span></a>
         </div>
 
         <section class="h-card" aria-labelledby="faq-title" data-faqs>
@@ -102,9 +102,9 @@
             <details class="faq"><summary>¿Cómo pido una factura?</summary><p>La factura se envía automáticamente al correo de la reserva. Si necesitas datos de empresa, escríbenos y la emitimos de nuevo.</p></details>
             <details class="faq"><summary>¿Se adaptan a dietas o alergias?</summary><p>Indícalo al reservar en el campo «Alergias o dieta». El organizador lo confirmará contigo antes del retiro.</p></details>
           </div>
-          <p class="h-empty" data-h-empty hidden>No hay preguntas que coincidan. Prueba con otras palabras o <a href="contacto.html"><u>escríbenos</u></a>.</p>
+          <p class="h-empty" data-h-empty hidden>No hay preguntas que coincidan. Prueba con otras palabras o <a href="/contacto"><u>escríbenos</u></a>.</p>
         </section>
-          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="contacto.html">Escríbenos</a></div>
+          <div class="h-help"><div><strong>¿No encuentras lo que buscas?</strong><p>Te respondemos en menos de 24 horas, todos los días.</p></div><a class="btn" href="/contacto">Escríbenos</a></div>
       </div>
     </div>
   </section>
@@ -125,15 +125,15 @@
       </div>
       <nav class="footer__col" aria-label="Explorar">
         <h3>Explorar</h3>
-        <a href="resultados.html?tipo=Yoga">Yoga</a><a href="resultados.html?tipo=Meditaci%C3%B3n">Meditación</a><a href="resultados.html?tipo=Detox">Detox</a><a href="resultados.html?tipo=Naturaleza">Retiros de naturaleza</a><a href="resultados.html?tipo=Spa">Spa</a><a href="resultados.html?tipo=Healthy%20Ageing">Healthy Ageing</a>
+        <a href="/resultados?tipo=Yoga">Yoga</a><a href="/resultados?tipo=Meditaci%C3%B3n">Meditación</a><a href="/resultados?tipo=Detox">Detox</a><a href="/resultados?tipo=Naturaleza">Retiros de naturaleza</a><a href="/resultados?tipo=Spa">Spa</a><a href="/resultados?tipo=Healthy%20Ageing">Healthy Ageing</a>
       </nav>
       <nav class="footer__col" aria-label="WellnessStay">
         <h3>WellnessStay</h3>
-        <a href="quienes.html">Quiénes somos</a><a href="publica.html">Publica tu retiro</a><a href="tarjeta.html">Tarjeta regalo</a><a href="blog.html">Blog</a>
+        <a href="/quienes">Quiénes somos</a><a href="/publica">Publica tu retiro</a><a href="/tarjeta">Tarjeta regalo</a><a href="/blog">Blog</a>
       </nav>
       <nav class="footer__col" aria-label="Ayuda">
         <h3>Ayuda</h3>
-        <a href="ayuda.html">Centro de ayuda</a><a href="cancelaciones.html">Cancelaciones</a><a href="pagos.html">Pagos seguros</a><a href="contacto.html">Contacto</a>
+        <a href="/ayuda">Centro de ayuda</a><a href="/cancelaciones">Cancelaciones</a><a href="/pagos">Pagos seguros</a><a href="/contacto">Contacto</a>
       </nav>
     </div>
     <div class="footer__bottom">

@@ -87,4 +87,4 @@ Con esas respuestas claras, reservas con más tranquilidad.
 
 Los mejores retiros de yoga cerca de Barcelona para principiantes no son los más exóticos, sino los que te hacen sentir bienvenida, con un ritmo que puedes seguir y un entorno que te ayuda a soltar. Canet de Fals ofrece una entrada asequible en masía; Sant Pol suma costa y un tono más introspectivo; Torrelles de Foix combina práctica, viñedos y paisaje.
 
-Si más adelante quieres una escapada cerca de la capital, echa un vistazo a nuestra guía de [retiros de yoga cerca de Madrid para principiantes](/retiros-yoga-cerca-madrid/). Para empezar en Cataluña, el entorno de Barcelona es un excelente primer paso: cerca, verde y a tu medida.
+Si más adelante quieres una escapada cerca de la capital, echa un vistazo a nuestra guía de [retiros de yoga cerca de Madrid para principiantes](/retiros-yoga-cerca-madrid). Para empezar en Cataluña, el entorno de Barcelona es un excelente primer paso: cerca, verde y a tu medida.
