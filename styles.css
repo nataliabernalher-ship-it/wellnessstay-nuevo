@@ -266,7 +266,12 @@ a.btn[aria-disabled="true"], a.icon-btn[aria-disabled="true"] { pointer-events: 
 .footer__col a { color: var(--ink-2); }
 .footer__col a:hover { color: var(--surface); }
 .footer__bottom { display: flex; justify-content: space-between; gap: var(--space-16); flex-wrap: wrap; margin-top: var(--space-56); padding-top: var(--space-24); border-top: var(--border); font-size: var(--fs-xs); color: var(--ink-2); }
-.footer__bottom a:hover { color: var(--surface); }
+.footer__bottom a:hover, .footer__bottom .footer__cookies-prefs:hover { color: var(--surface); }
+.footer__cookies-prefs {
+  appearance: none; border: 0; background: transparent; padding: 0; margin: 0;
+  font: inherit; color: inherit; cursor: pointer; text-decoration: none;
+}
+.footer__cookies-prefs:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Responsive */
 @media (max-width: 1080px) {
@@ -524,6 +529,41 @@ body.has-mnav { overflow: hidden; }
 @keyframes mnav-in { from { opacity: 0; transform: translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .mnav { animation: none; } }
 @media (max-width: 760px) { .mnav { top: 64px; } }
+
+/* Aviso de cookies (lo genera analytics.js) */
+.cookies { position: fixed; inset: auto 0 0; z-index: var(--z-top); padding: var(--space-16); pointer-events: none; }
+.cookies[hidden] { display: none; }
+.cookies__panel {
+  pointer-events: auto; max-width: 760px; margin-inline: auto; padding: var(--space-24);
+  background: var(--surface); color: var(--ink); border: var(--border); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+.cookies__aviso, .cookies__config { display: grid; gap: var(--space-12); }
+.cookies__panel h2, .cookies__panel legend {
+  margin: 0; font-family: var(--display); font-size: var(--fs-h4); line-height: var(--lh-120); font-weight: var(--fw-regular);
+}
+.cookies__panel p { margin: 0; font-size: var(--fs-sm); color: var(--ink-2); line-height: var(--lh-155); }
+.cookies__politica a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.cookies__politica a:hover { color: var(--dusk); }
+.cookies__acciones { display: flex; flex-wrap: wrap; gap: var(--space-10); margin-top: var(--space-8); }
+.cookies__link {
+  appearance: none; border: 0; background: transparent; color: var(--ink); cursor: pointer;
+  font: inherit; font-size: var(--fs-sm); font-weight: var(--fw-medium); text-decoration: underline; text-underline-offset: 3px;
+  padding: var(--space-10) var(--space-6);
+}
+.cookies__link:hover { color: var(--dusk); }
+.cookies__panel fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: var(--space-16); }
+.cookies__opcion { display: grid; gap: var(--space-6); }
+.cookies__opcion label { display: flex; align-items: center; gap: var(--space-10); font-weight: var(--fw-medium); font-size: var(--fs-sm); }
+.cookies__opcion input { width: 1.1rem; height: 1.1rem; accent-color: var(--dusk); }
+.cookies__opcion p { margin-left: calc(1.1rem + var(--space-10)); }
+@media (max-width: 760px) {
+  .cookies { padding: var(--space-10); }
+  .cookies__panel { padding: var(--space-18); border-radius: var(--radius-md); }
+  .cookies__acciones { flex-direction: column; }
+  .cookies__acciones .btn, .cookies__acciones .cookies__link { width: 100%; justify-content: center; }
+}
+
 .home #tipos { background: var(--bg-cool); }
 
 /* Los más reservados: destacado + lista (estilo de la propuesta 1 original) */
