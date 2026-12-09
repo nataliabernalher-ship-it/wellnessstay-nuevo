@@ -7,18 +7,31 @@
     return last.replace(/\.html$/i, "") || "index";
   };
   const page = slug(location.pathname);
-  const blogPages = [
-    "index",
-    "los-mejores-balnearios-en-espana",
-    "mejores-spa-espana",
-    "retiros-yoga-cerca-barcelona",
-    "retiros-yoga-cerca-madrid",
-    "los-5-mejores-retiros-detox-en-espana",
-    "mejores-hoteles-wellness-de-espana",
-    "que-es-un-retiro-ayurvedico-y-que-incluye",
-  ];
+  const blogCats = [
+    ["nutricion", "Nutrición y detox"],
+    ["spa", "Spa y balnearios"],
+    ["hoteles", "Hoteles wellness"],
+    ["yoga", "Yoga y meditación"],
+  ].map(([cat, label]) => ({ href: `/?cat=${cat}`, cat, label }));
+  const pageCat = {
+    index: "",
+    "los-mejores-balnearios-en-espana": "spa",
+    "mejores-spa-espana": "spa",
+    "retiros-yoga-cerca-barcelona": "yoga",
+    "retiros-yoga-cerca-madrid": "yoga",
+    "los-5-mejores-retiros-detox-en-espana": "nutricion",
+    "mejores-hoteles-wellness-de-espana": "hoteles",
+    "que-es-un-retiro-ayurvedico-y-que-incluye": "nutricion",
+  };
+  const blogPages = Object.keys(pageCat);
 
-  // Menú móvil: se construye a partir de los enlaces de escritorio
+  // Categorías solo para el menú móvil (nav__links va oculto en desktop)
+  const linksNav = nav?.querySelector(".nav__links");
+  if (linksNav && !linksNav.querySelector("a")) {
+    linksNav.innerHTML = blogCats.map(({ href, label }) => `<a href="${href}">${label}</a>`).join("");
+  }
+
+  // Menú móvil: se construye a partir de las categorías
   let panel;
   if (nav && menuBtn) {
     const defs = document.querySelector("svg defs");
@@ -32,7 +45,7 @@
     panel.id = "menu-movil";
     panel.hidden = true;
     panel.innerHTML = `
-      <nav class="mnav__links" aria-label="Principal">
+      <nav class="mnav__links" aria-label="Categorías">
         ${[...nav.querySelectorAll(".nav__links a")].map((a) => `<a href="${a.getAttribute("href")}">${a.textContent}</a>`).join("")}
       </nav>
       <div class="mnav__actions">
@@ -72,15 +85,17 @@
     tipo = new URLSearchParams(location.search).get("tipo") || "",
     cat = new URLSearchParams(location.search).get("cat") || ""
   ) => {
+    const activeCat = page === "index" ? cat : pageCat[page] || "";
     links().forEach((a) => {
       const url = new URL(a.getAttribute("href"), location.href);
       const target = slug(url.pathname);
+      const linkCat = url.searchParams.get("cat") || "";
       const on =
         target === "resultados"
           ? page === "resultados" && tipo !== "" && url.searchParams.get("tipo") === tipo
-          : target === "index"
-            ? blogPages.includes(page) && (url.searchParams.get("cat") || "") === (page === "index" ? cat : "")
-            : target === page;
+          : target === "index" && linkCat
+            ? blogPages.includes(page) && linkCat === activeCat
+            : target === page && !linkCat;
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     });
   };
