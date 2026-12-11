@@ -1,5 +1,5 @@
 ---
-titulo: "7 escapadas wellness en España con hoteles, retiros y clínicas de bienestar"
+titulo: "7 escapadas wellness en España para resetear en año nuevo"
 ruta: "/blog/mejores-hoteles-wellness-de-espana"
 tipo: "articulo"
 categoria: "hoteles"

@@ -173,6 +173,7 @@
   --ls-none: 0;
   --ls-wide: .02em;
   --ls-caps: .04em;
+  --fw-light: 300;
   --fw-regular: 400;
   --fw-medium: 500;
   --fw-semibold: 600;
