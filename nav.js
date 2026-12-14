@@ -12,7 +12,7 @@
     ["spa", "Spa y balnearios"],
     ["hoteles", "Hoteles wellness"],
     ["yoga", "Yoga y meditación"],
-  ].map(([cat, label]) => ({ href: `/?cat=${cat}`, cat, label }));
+  ].map(([cat, label]) => ({ href: `/?cat=${cat}#mas-lecturas`, cat, label }));
   const pageCat = {
     index: "",
     "los-mejores-balnearios-en-espana": "spa",
@@ -25,7 +25,7 @@
   };
   const blogPages = Object.keys(pageCat);
 
-  // Categorías solo para el menú móvil (nav__links va oculto en desktop)
+  // Categorías en la franja inferior (y menú móvil en ≤1080px)
   const linksNav = nav?.querySelector(".nav__links");
   if (linksNav && !linksNav.querySelector("a")) {
     linksNav.innerHTML = blogCats.map(({ href, label }) => `<a href="${href}">${label}</a>`).join("");
@@ -38,8 +38,6 @@
     if (defs && !document.getElementById("i-close")) {
       defs.insertAdjacentHTML("beforeend", '<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>');
     }
-    const login = nav.querySelector(".nav__login");
-    const saved = nav.querySelector(".nav__actions a.icon-btn");
     panel = document.createElement("div");
     panel.className = "mnav";
     panel.id = "menu-movil";
@@ -47,11 +45,7 @@
     panel.innerHTML = `
       <nav class="mnav__links" aria-label="Categorías">
         ${[...nav.querySelectorAll(".nav__links a")].map((a) => `<a href="${a.getAttribute("href")}">${a.textContent}</a>`).join("")}
-      </nav>
-      <div class="mnav__actions">
-        ${saved ? `<a class="btn btn--ghost" href="${saved.getAttribute("href")}"><svg class="ic"><use href="#i-heart"/></svg>Guardados</a>` : ""}
-        ${login ? `<a class="btn btn--primary" href="${login.getAttribute("href")}">${login.innerHTML}</a>` : ""}
-      </div>`;
+      </nav>`;
     nav.after(panel);
     menuBtn.setAttribute("aria-controls", panel.id);
     menuBtn.setAttribute("aria-expanded", "false");
