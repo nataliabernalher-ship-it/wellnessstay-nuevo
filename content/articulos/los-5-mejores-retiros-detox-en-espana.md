@@ -4,7 +4,7 @@ ruta: "/blog/los-5-mejores-retiros-detox-en-espana"
 tipo: "articulo"
 categoria: "nutricion"
 descripcionSeo: "Descubre los 5 mejores retiros detox en España para revitalizar tu cuerpo y mente. Encuentra la experiencia ideal según tus fechas, presupuesto y preferencias."
-imagenDestacada: "/assets/blog/los-5-mejores-retiros-detox-en-espana/playa-la-joya.jpg"
+imagenDestacada: "/assets/blog/los-5-mejores-retiros-detox-en-espana/cover.jpg"
 imagenesAdicionales:
   - "/assets/blog/los-5-mejores-retiros-detox-en-espana/cal-reiet.jpg"
   - "/assets/blog/los-5-mejores-retiros-detox-en-espana/tordera.jpg"

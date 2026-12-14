@@ -10,7 +10,8 @@ body { background: var(--surface); }
 .m-intro__inner {
   display: grid;
   gap: var(--space-12);
-  justify-items: start;
+  justify-items: center;
+  text-align: center;
 }
 .m-intro h1 {
   font-size: calc(var(--fs-display) - 6px);
@@ -31,13 +32,18 @@ body { background: var(--surface); }
   background: var(--surface);
   padding-bottom: var(--space-fluid-lg);
 }
+.m-metro-section > .wrap,
+.m-strip-section > .wrap {
+  max-width: none;
+  padding-inline: 60px;
+}
 .m-metro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr);
   grid-template-areas:
     "a feature b"
     "c feature d";
-  gap: var(--space-16);
+  gap: var(--space-28);
 }
 .m-tile--a { grid-area: a; }
 .m-tile--feature { grid-area: feature; }
@@ -68,7 +74,7 @@ body { background: var(--surface); }
   position: relative;
   overflow: hidden;
   background: var(--bg-media);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 5 / 3;
 }
 .m-tile--feature .m-tile__media {
   aspect-ratio: auto;
