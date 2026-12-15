@@ -1,15 +1,15 @@
 ---
 tipo: "articulo"
-borrador: true
-titulo: "Hoteles de adelgazamiento en España: los mejores para cuidar tu salud"
+titulo: "Los 8 mejores hoteles de adelgazamiento de España"
 descripcionSeo: "Descubre los mejores hoteles de adelgazamiento en España con programas especializados, desde Alicante hasta Asturias. Detalles, programas y precios orientativos."
 slug: "mejores-hoteles-adelgazamiento-espana"
 keyword: "Hoteles de adelgazamiento"
 fechaBorrador: "2026-12-15"
-imagenDestacada: ""
+fechaPublicacion: "2026-12-15"
+imagenDestacada: "/assets/blog/mejores-hoteles-adelgazamiento-espana/cover.webp"
 ---
 
-# Los mejores hoteles de adelgazamiento de España
+# Los 8 mejores hoteles de adelgazamiento de España
 
 En los últimos años, la búsqueda de un estilo de vida saludable ha impulsado la popularidad de los hoteles de adelgazamiento. Estos establecimientos no solo ofrecen alojamiento, sino también programas especializados para perder peso de forma segura y mejorar el bienestar integral. En España, contamos con una variedad de hoteles con propuestas adaptadas a diferentes necesidades, ubicados en entornos naturales que favorecen la relajación y la salud. En este artículo exploraremos ocho de los mejores hoteles con programas de adelgazamiento, detallando sus características, programas específicos y precios orientativos.
 
