@@ -4,7 +4,7 @@ ruta: "/retiros-yoga-cerca-madrid"
 tipo: "articulo"
 categoria: "yoga"
 descripcionSeo: "Cinco programas de yoga cerca de Madrid y una villa de retiros: Cercedilla, Manzanares el Real, Los Molinos, Piedralaves y El Casar. Duración, qué distingue a cada uno y precios publicados."
-imagenDestacada: "/assets/blog/retiros-yoga-cerca-madrid/cercedilla.jpg"
+imagenDestacada: "/assets/blog/retiros-yoga-cerca-madrid/cover.jpg"
 imagenesAdicionales:
   - "/assets/blog/retiros-yoga-cerca-madrid/club-yogasierra.jpg"
   - "/assets/blog/retiros-yoga-cerca-madrid/shama-retreats.jpg"
@@ -17,7 +17,7 @@ Una mañana de yoga y meditación en Manzanares el Real puede ser suficiente par
 
 En esta guía encontrarás cinco programas de yoga cerca de Madrid y una villa que acoge retiros. Incluimos el lugar, la duración, lo que distingue a cada propuesta y el precio cuando el organizador publica una tarifa clara.
 
-![La Sierra de Guadarrama, cerca de Cercedilla.](/assets/blog/retiros-yoga-cerca-madrid/cercedilla.jpg)
+![Práctica de yoga al aire libre, cerca de Madrid.](/assets/blog/retiros-yoga-cerca-madrid/cover.jpg)
 
 ## Qué buscar en un primer retiro de yoga
 
