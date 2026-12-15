@@ -135,6 +135,15 @@ body { background: var(--surface); }
   padding: var(--space-fluid-sm) 0;
   border-block: var(--border);
 }
+.m-strip__heading {
+  margin: 0 0 var(--space-20);
+  font-family: var(--text);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-120);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+}
 .m-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
