@@ -69,7 +69,7 @@ L’Albir ofrece un entorno tranquilo con vistas al Mediterráneo y cercanía a 
 
 ### Precios orientativos
 
-Los programas y alojamientos de SHA Wellness Clinic son de gama alta, con estancias a partir de 300 euros por noche, dependiendo del programa y alojamiento.
+El programa Rebalance & Energize se anuncia a 625 € por persona y noche, con un mínimo de cuatro noches. Son unos 2.500 € por persona por el programa, con la suite aparte.
 
 <a href="https://shawellness.com/en/online-reservations/" rel="noopener noreferrer nofollow" target="_blank">Consultar estancias y programas en SHA Wellness</a>
 
@@ -100,7 +100,7 @@ Un entorno íntimo entre bosques y montañas, ideal para desconectar y practicar
 
 ### Precios orientativos
 
-Las estancias en Shanti-Som tienen un coste aproximado desde 150 euros por noche, incluyendo varios servicios de bienestar.
+La habitación estándar parte de unos 220 € por noche para dos personas, incluido el suplemento por doble ocupación. Los retiros tienen su propia tarifa.
 
 <a href="https://www.booking.com/hotel/es/shanti-som-wellbeing-retreat.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Shanti-Som en Booking.com</a>
 
@@ -130,7 +130,7 @@ Se sitúa en plena naturaleza, entre pinares y playas vírgenes, promoviendo un 
 
 ### Precios orientativos
 
-Los precios suelen comenzar alrededor de 250 euros por noche, dependiendo de la temporada y el tipo de alojamiento.
+Una referencia publicada sitúa el alojamiento desde unos 600 € por noche. Los tratamientos se consultan aparte.
 
 <a href="https://www.booking.com/hotel/es/teranka.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Teranka en Booking.com</a>
 
@@ -161,7 +161,7 @@ Ubicado en un paisaje idílico de la isla, entre montañas, mar y bosque, ideal 
 
 ### Precios orientativos
 
-Esta experiencia premium comienza en torno a los 350 euros por noche.
+La referencia consultada para el alojamiento parte de unos 1.210 € por noche, con impuestos y tasas incluidos. Los retiros se cotizan aparte.
 
 <a href="https://www.booking.com/hotel/es/six-senses-ibiza.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Six Senses Ibiza en Booking.com</a>
 
@@ -191,7 +191,7 @@ Rodeado de paisajes naturales y aguas termales, ofrece un ambiente relajante y r
 
 ### Precios orientativos
 
-Los precios oscilan desde 120 euros por noche, dependiendo del paquete y la temporada.
+El hotel anuncia una escapada wellness para dos por unos 698 € por habitación y noche, con desayuno, cena, acceso al pabellón termal y un tratamiento tecnológico por persona. La tasa turística va aparte.
 
 <a href="https://www.booking.com/hotel/es/hotel-camiral.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de Camiral en Booking.com</a>
 
@@ -221,7 +221,7 @@ Situado en Altea, con vistas al mar y la montaña, en un entorno tranquilo y acc
 
 ### Precios orientativos
 
-Las estancias y programas comienzan alrededor de 200 euros por noche.
+La ficha oficial de ZEM Essential indica 2.500 € para el programa de tres noches y 3.300 € para el de siete noches. Son importes del programa, con el alojamiento aparte.
 
 <a href="https://www.booking.com/hotel/es/zem-wellness-clinic-altea.es.html" rel="noopener noreferrer nofollow" target="_blank">Consultar disponibilidad de ZEM Wellness Clinic en Booking.com</a>
 
