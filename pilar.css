@@ -1,0 +1,111 @@
+/* Páginas pilar: hero con padding lateral 60px + listado vertical m-feed__main */
+
+.p-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(340px, 52vw, 560px);
+  display: grid;
+  align-items: end;
+  color: var(--surface);
+  background: var(--surface);
+}
+.p-hero__media {
+  position: absolute;
+  inset: 20px 60px 0;
+  z-index: -2;
+  overflow: hidden;
+  background: var(--bg-media);
+}
+.p-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.p-hero::after {
+  content: "";
+  position: absolute;
+  inset: 20px 60px 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--ink) 72%, transparent) 0%,
+    color-mix(in srgb, var(--ink) 28%, transparent) 48%,
+    color-mix(in srgb, var(--ink) 8%, transparent) 100%
+  );
+  pointer-events: none;
+}
+.p-hero__inner {
+  width: 100%;
+  max-width: none;
+  padding: var(--space-fluid-md) calc(60px + var(--space-24));
+  display: grid;
+  gap: var(--space-14);
+  justify-items: start;
+}
+.p-hero__tag {
+  display: inline-block;
+  margin: 0;
+  padding: var(--space-4) var(--space-10);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--fs-3xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+}
+.p-hero h1 {
+  margin: 0;
+  max-width: 18ch;
+  font-family: var(--display);
+  font-weight: var(--fw-regular);
+  font-size: clamp(36px, 5.2vw, 64px);
+  line-height: var(--lh-100);
+  letter-spacing: var(--ls-tight);
+  color: var(--surface);
+  text-wrap: balance;
+}
+
+.p-feed-section {
+  background: var(--surface);
+  padding-block: var(--space-fluid-lg);
+}
+.p-feed-section > .wrap {
+  max-width: none;
+  padding-inline: 60px;
+  display: flex;
+  justify-content: center;
+}
+.p-feed-section .m-feed__main {
+  width: 100%;
+  max-width: 680px;
+}
+
+@media (max-width: 1080px) {
+  .p-hero__media,
+  .p-hero::after {
+    inset: 20px var(--space-20) 0;
+  }
+  .p-hero__inner {
+    padding-inline: calc(var(--space-20) + var(--space-16));
+  }
+  .p-feed-section > .wrap {
+    padding-inline: var(--space-20);
+  }
+}
+
+@media (max-width: 760px) {
+  .p-hero {
+    min-height: clamp(280px, 70vw, 420px);
+  }
+  .p-hero__media,
+  .p-hero::after {
+    inset: 20px var(--gutter) 0;
+  }
+  .p-hero__inner {
+    padding-inline: calc(var(--gutter) + var(--space-12));
+  }
+  .p-feed-section > .wrap {
+    padding-inline: var(--gutter);
+  }
+}

@@ -132,16 +132,17 @@ body { background: var(--surface); }
 /* —— Strip de minis (layout Zaan: thumb + título + fecha/tag, con líneas) —— */
 .m-strip-section {
   background: var(--surface);
-  padding: var(--space-fluid-sm) 0;
+  padding: var(--space-16) 0 var(--space-fluid-sm);
   border-block: var(--border);
 }
 .m-strip__heading {
-  margin: 0 0 var(--space-20);
+  margin: 0 0 var(--space-28);
+  text-align: center;
   font-family: var(--text);
-  font-size: var(--fs-md);
+  font-size: var(--fs-xs);
   font-weight: var(--fw-medium);
   line-height: var(--lh-120);
-  letter-spacing: var(--ls-caps);
+  letter-spacing: var(--ls-wide);
   text-transform: uppercase;
 }
 .m-strip {

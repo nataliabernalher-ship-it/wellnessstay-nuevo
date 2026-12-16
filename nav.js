@@ -8,27 +8,34 @@
   };
   const page = slug(location.pathname);
   const blogCats = [
-    ["nutricion", "Nutrición y detox"],
-    ["spa", "Spa y balnearios"],
-    ["hoteles", "Hoteles wellness"],
-    ["yoga", "Yoga y meditación"],
-  ].map(([cat, label]) => ({ href: `/?cat=${cat}#mas-lecturas`, cat, label }));
+    ["hoteles", "Hoteles wellness", "/hoteles-wellness"],
+    ["spa", "Spa y Balnearios", "/spa-y-balnearios"],
+    ["yoga", "Retiros de yoga", "/retiros-de-yoga"],
+    ["nutricion", "Retiros detox", "/retiros-detox"],
+  ].map(([cat, label, href]) => ({ href, cat, label }));
   const pageCat = {
     index: "",
+    "hoteles-wellness": "hoteles",
+    "spa-y-balnearios": "spa",
+    "retiros-de-yoga": "yoga",
+    "retiros-detox": "nutricion",
     "los-mejores-balnearios-en-espana": "spa",
     "mejores-spa-espana": "spa",
+    "diferencia-balneario-spa-talasoterapia": "spa",
     "retiros-yoga-cerca-barcelona": "yoga",
     "retiros-yoga-cerca-madrid": "yoga",
     "los-5-mejores-retiros-detox-en-espana": "nutricion",
-    "mejores-hoteles-wellness-de-espana": "hoteles",
     "que-es-un-retiro-ayurvedico-y-que-incluye": "nutricion",
+    "mejores-hoteles-wellness-de-espana": "hoteles",
+    "mejores-hoteles-adelgazamiento-espana": "hoteles",
   };
-  const blogPages = Object.keys(pageCat);
 
   // Categorías en la franja inferior (y menú móvil en ≤1080px)
   const linksNav = nav?.querySelector(".nav__links");
   if (linksNav && !linksNav.querySelector("a")) {
-    linksNav.innerHTML = blogCats.map(({ href, label }) => `<a href="${href}">${label}</a>`).join("");
+    linksNav.innerHTML = blogCats
+      .map(({ href, label, cat }) => `<a href="${href}" data-cat="${cat}">${label}</a>`)
+      .join("");
   }
 
   // Menú móvil: se construye a partir de las categorías
@@ -44,7 +51,7 @@
     panel.hidden = true;
     panel.innerHTML = `
       <nav class="mnav__links" aria-label="Categorías">
-        ${[...nav.querySelectorAll(".nav__links a")].map((a) => `<a href="${a.getAttribute("href")}">${a.textContent}</a>`).join("")}
+        ${[...nav.querySelectorAll(".nav__links a")].map((a) => `<a href="${a.getAttribute("href")}" data-cat="${a.dataset.cat || ""}">${a.textContent}</a>`).join("")}
       </nav>`;
     nav.after(panel);
     menuBtn.setAttribute("aria-controls", panel.id);
@@ -79,17 +86,15 @@
     tipo = new URLSearchParams(location.search).get("tipo") || "",
     cat = new URLSearchParams(location.search).get("cat") || ""
   ) => {
-    const activeCat = page === "index" ? cat : pageCat[page] || "";
+    const activeCat = pageCat[page] || (page === "index" ? cat : "");
     links().forEach((a) => {
       const url = new URL(a.getAttribute("href"), location.href);
       const target = slug(url.pathname);
-      const linkCat = url.searchParams.get("cat") || "";
+      const linkCat = a.dataset.cat || url.searchParams.get("cat") || "";
       const on =
         target === "resultados"
           ? page === "resultados" && tipo !== "" && url.searchParams.get("tipo") === tipo
-          : target === "index" && linkCat
-            ? blogPages.includes(page) && linkCat === activeCat
-            : target === page && !linkCat;
+          : Boolean(linkCat && activeCat && linkCat === activeCat);
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     });
   };
