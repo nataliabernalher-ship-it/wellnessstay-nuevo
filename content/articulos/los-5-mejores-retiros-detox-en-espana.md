@@ -1,6 +1,6 @@
 ---
 titulo: "Los 5 mejores retiros detox en España para renovar tu cuerpo y mente"
-ruta: "/blog/los-5-mejores-retiros-detox-en-espana"
+ruta: "/los-5-mejores-retiros-detox-en-espana"
 tipo: "articulo"
 categoria: "nutricion"
 descripcionSeo: "Descubre los 5 mejores retiros detox en España para revitalizar tu cuerpo y mente. Encuentra la experiencia ideal según tus fechas, presupuesto y preferencias."

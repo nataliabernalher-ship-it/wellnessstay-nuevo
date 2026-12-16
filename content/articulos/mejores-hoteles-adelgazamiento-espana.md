@@ -1,6 +1,7 @@
 ---
 tipo: "articulo"
 titulo: "Los 8 mejores hoteles de adelgazamiento de España"
+ruta: "/mejores-hoteles-adelgazamiento-espana"
 descripcionSeo: "Descubre los mejores hoteles de adelgazamiento en España con programas especializados, desde Alicante hasta Asturias. Detalles, programas y precios orientativos."
 slug: "mejores-hoteles-adelgazamiento-espana"
 keyword: "Hoteles de adelgazamiento"

@@ -1,6 +1,6 @@
 ---
 titulo: "Los 7 mejores hoteles wellness en España"
-ruta: "/blog/mejores-hoteles-wellness-de-espana"
+ruta: "/mejores-hoteles-wellness-de-espana"
 tipo: "articulo"
 categoria: "hoteles"
 descripcionSeo: "Descubre los 7 mejores hoteles wellness en España: SHA, Shanti-Som, Teranka, Six Senses, Camiral, ZEM y Fontsanta. Servicios, habitaciones, entorno y precios orientativos."

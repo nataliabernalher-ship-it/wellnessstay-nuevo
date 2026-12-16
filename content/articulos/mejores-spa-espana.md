@@ -1,6 +1,6 @@
 ---
 titulo: "Los 5 mejores hoteles spas de España para una escapada en pareja"
-ruta: "/blog/mejores-spa-espana"
+ruta: "/mejores-spa-espana"
 tipo: "articulo"
 categoria: "spa"
 descripcionSeo: "Cinco hoteles con spa en España para una escapada en pareja: viñedos, Costa del Sol, masía y suites en Morella. Qué distingue a cada uno."

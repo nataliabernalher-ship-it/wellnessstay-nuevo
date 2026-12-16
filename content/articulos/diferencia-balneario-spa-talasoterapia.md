@@ -1,7 +1,7 @@
 ---
 tipo: "articulo"
 titulo: "¿Cuál es la diferencia entre balneario, spa y talasoterapia?"
-ruta: "/blog/diferencia-balneario-spa-talasoterapia"
+ruta: "/diferencia-balneario-spa-talasoterapia"
 categoria: "spa"
 descripcionSeo: "Descubre las diferencias clave entre balnearios, spas y talasoterapia para elegir la mejor opción según tus necesidades de bienestar y relajación."
 slug: "diferencia-balneario-spa-talasoterapia"

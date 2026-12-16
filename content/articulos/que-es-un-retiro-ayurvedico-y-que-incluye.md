@@ -1,6 +1,6 @@
 ---
 titulo: "¿Qué es un retiro ayurvédico y qué incluye? Guía práctica"
-ruta: "/blog/que-es-un-retiro-ayurvedico-y-que-incluye"
+ruta: "/que-es-un-retiro-ayurvedico-y-que-incluye"
 tipo: "articulo"
 categoria: "nutricion"
 descripcionSeo: "Descubre qué es un retiro ayurvédico, sus terapias, masajes ayurvédicos y dietas. Aprende cómo elegir y qué esperar para equilibrar cuerpo y mente."

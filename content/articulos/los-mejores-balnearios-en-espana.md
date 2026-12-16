@@ -1,6 +1,6 @@
 ---
 titulo: "Los 7 mejores balnearios de España para una escapada en pareja"
-ruta: "/blog/los-mejores-balnearios-en-espana"
+ruta: "/los-mejores-balnearios-en-espana"
 tipo: "articulo"
 categoria: "spa"
 descripcionSeo: "Siete balnearios con aguas mineromedicinales, circuitos termales y alojamiento. Descubre qué distingue a cada uno y qué conviene comprobar antes de reservar."
