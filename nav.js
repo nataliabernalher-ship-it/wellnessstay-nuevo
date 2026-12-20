@@ -22,6 +22,7 @@
     "los-mejores-balnearios-en-espana": "spa",
     "mejores-spa-espana": "spa",
     "diferencia-balneario-spa-talasoterapia": "spa",
+    "hoteles-spa-sierra-madrid": "spa",
     "retiros-yoga-cerca-barcelona": "yoga",
     "retiros-yoga-cerca-madrid": "yoga",
     "los-5-mejores-retiros-detox-en-espana": "nutricion",
