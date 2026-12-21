@@ -5,7 +5,7 @@ body { background: var(--surface); }
 /* —— Intro (H1 + lead bajo el header) —— */
 .m-intro {
   background: var(--surface);
-  padding: var(--space-fluid-md) 0 var(--space-fluid-sm);
+  padding: var(--space-fluid-sm) 0;
 }
 .m-intro__inner {
   display: grid;

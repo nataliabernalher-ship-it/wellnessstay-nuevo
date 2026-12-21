@@ -8,6 +8,7 @@
   };
   const page = slug(location.pathname);
   const blogCats = [
+    ["", "Inicio", "/"],
     ["hoteles", "Hoteles wellness", "/hoteles-wellness"],
     ["spa", "Spa y Balnearios", "/spa-y-balnearios"],
     ["yoga", "Retiros de yoga", "/retiros-de-yoga"],
@@ -93,9 +94,11 @@
       const target = slug(url.pathname);
       const linkCat = a.dataset.cat || url.searchParams.get("cat") || "";
       const on =
-        target === "resultados"
-          ? page === "resultados" && tipo !== "" && url.searchParams.get("tipo") === tipo
-          : Boolean(linkCat && activeCat && linkCat === activeCat);
+        target === "index"
+          ? page === "index"
+          : target === "resultados"
+            ? page === "resultados" && tipo !== "" && url.searchParams.get("tipo") === tipo
+            : Boolean(linkCat && activeCat && linkCat === activeCat);
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     });
   };
@@ -116,4 +119,13 @@
     rel.add("noreferrer");
     a.setAttribute("rel", [...rel].join(" "));
   });
+})();
+
+// Buscador del magazine
+(() => {
+  if (!document.querySelector("[data-nav]")) return;
+  if (document.querySelector("script[src='/search.js'], script[src$='search.js']")) return;
+  const script = document.createElement("script");
+  script.src = "/search.js";
+  document.head.appendChild(script);
 })();
