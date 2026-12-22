@@ -5,6 +5,14 @@
 
   const catalog = [
     {
+      href: "/que-es-wellness-beneficios-tratamientos",
+      title: "¿Qué es Wellness? Beneficios y tratamientos esenciales",
+      excerpt: "Qué significa wellness, qué beneficios aporta y qué tratamientos y prácticas ayudan a cuidar el bienestar físico y mental.",
+      cat: "Hoteles wellness",
+      image: "/assets/blog/que-es-wellness-beneficios-tratamientos/cover.webp",
+      terms: "wellness bienestar aromaterapia masajes yoga meditación spa baños termales turismo wellness",
+    },
+    {
       href: "/hoteles-spa-sierra-madrid",
       title: "Los 5 mejores hoteles con spa en la Sierra de Madrid",
       excerpt: "Qué incluye cada circuito, cuánto cuesta el acceso y qué plan combinar con la estancia.",

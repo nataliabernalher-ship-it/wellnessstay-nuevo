@@ -23,6 +23,7 @@
     "los-mejores-balnearios-en-espana": "spa",
     "mejores-spa-espana": "spa",
     "diferencia-balneario-spa-talasoterapia": "spa",
+    "que-es-wellness-beneficios-tratamientos": "hoteles",
     "hoteles-spa-sierra-madrid": "spa",
     "retiros-yoga-cerca-barcelona": "yoga",
     "retiros-yoga-cerca-madrid": "yoga",
